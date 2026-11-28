@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>全球资讯简报 | 2026年11月28日</title>
+    <title>全球资讯简报 | 2026年11月29日</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
@@ -17,25 +17,34 @@
         header {
             text-align: center;
             padding: 40px 20px;
-            background: linear-gradient(135deg, #0f0f23 0%, #1a1a3e 100%);
+            background: linear-gradient(135deg, #0f3460 0%, #16213e 100%);
             border-radius: 16px;
             margin-bottom: 30px;
-            border: 1px solid #2a2a5a;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
         }
-        h1 {
+        header h1 {
             font-size: 2.5em;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, #e94560 0%, #ff6b6b 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
+            background-clip: text;
             margin-bottom: 10px;
         }
-        .date { color: #888; font-size: 1.1em; }
+        .date-badge {
+            display: inline-block;
+            background: rgba(233, 69, 96, 0.2);
+            border: 1px solid #e94560;
+            padding: 8px 20px;
+            border-radius: 30px;
+            font-size: 1.1em;
+            color: #ff6b6b;
+        }
         .section {
-            background: rgba(255,255,255,0.03);
-            border-radius: 12px;
+            background: rgba(255,255,255,0.05);
+            border-radius: 16px;
             padding: 25px;
             margin-bottom: 25px;
-            border: 1px solid rgba(255,255,255,0.08);
+            border: 1px solid rgba(255,255,255,0.1);
         }
         .section-title {
             font-size: 1.4em;
@@ -53,23 +62,26 @@
         .news-item {
             padding: 15px;
             margin-bottom: 12px;
-            background: rgba(255,255,255,0.02);
-            border-radius: 8px;
+            background: rgba(255,255,255,0.03);
+            border-radius: 10px;
             border-left: 3px solid;
             transition: transform 0.2s, background 0.2s;
         }
-        .news-item:hover { transform: translateX(5px); background: rgba(255,255,255,0.05); }
-        .shipping .news-item { border-color: #4ecdc4; }
-        .politics .news-item { border-color: #ff6b6b; }
-        .finance .news-item { border-color: #ffd93d; }
-        .ai .news-item { border-color: #a855f7; }
+        .news-item:hover { transform: translateX(5px); background: rgba(255,255,255,0.08); }
+        .shipping .news-item { border-left-color: #4ecdc4; }
+        .politics .news-item { border-left-color: #ff6b6b; }
+        .finance .news-item { border-left-color: #ffd93d; }
+        .ai .news-item { border-left-color: #a855f7; }
         .news-title {
             font-size: 1.05em;
             font-weight: 600;
-            margin-bottom: 8px;
+            margin-bottom: 6px;
             color: #fff;
         }
-        .news-title a { color: inherit; text-decoration: none; }
+        .news-title a {
+            color: inherit;
+            text-decoration: none;
+        }
         .news-title a:hover { text-decoration: underline; }
         .news-meta {
             font-size: 0.85em;
@@ -78,9 +90,17 @@
             gap: 15px;
             flex-wrap: wrap;
         }
-        .source { color: #667eea; }
-        .time { color: #666; }
-        .summary { margin-top: 8px; color: #aaa; font-size: 0.95em; }
+        .news-source { color: #4ecdc4; }
+        .news-time { color: #666; }
+        .summary {
+            background: rgba(255,255,255,0.05);
+            padding: 12px 15px;
+            border-radius: 8px;
+            margin-top: 10px;
+            font-size: 0.95em;
+            color: #bbb;
+            line-height: 1.5;
+        }
         footer {
             text-align: center;
             padding: 30px;
@@ -94,17 +114,22 @@
             margin-top: 20px;
             flex-wrap: wrap;
         }
-        .stat {
-            background: rgba(255,255,255,0.05);
-            padding: 15px 25px;
-            border-radius: 10px;
+        .stat-item {
             text-align: center;
+            padding: 15px 25px;
+            background: rgba(255,255,255,0.05);
+            border-radius: 12px;
         }
-        .stat-number { font-size: 2em; font-weight: bold; color: #667eea; }
+        .stat-number {
+            font-size: 2em;
+            font-weight: bold;
+            color: #e94560;
+        }
         .stat-label { font-size: 0.9em; color: #888; }
         @media (max-width: 600px) {
-            h1 { font-size: 1.8em; }
+            header h1 { font-size: 1.8em; }
             .section { padding: 15px; }
+            .stats { gap: 15px; }
         }
     </style>
 </head>
@@ -112,211 +137,215 @@
     <div class="container">
         <header>
             <h1>🌐 全球资讯简报</h1>
-            <div class="date">2026年11月28日 星期六 | 新加坡时间 07:15</div>
+            <div class="date-badge">📅 2026年11月29日 星期日 | 新加坡时间 07:15</div>
             <div class="stats">
-                <div class="stat">
+                <div class="stat-item">
                     <div class="stat-number">24</div>
-                    <div class="stat-label">今日新闻</div>
+                    <div class="stat-label">新闻条数</div>
                 </div>
-                <div class="stat">
+                <div class="stat-item">
                     <div class="stat-number">4</div>
                     <div class="stat-label">板块分类</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">20+</div>
+                    <div class="stat-label">信息来源</div>
                 </div>
             </div>
         </header>
 
         <!-- 航运板块 -->
         <div class="section shipping">
-            <div class="section-title">🚢 航运物流</div>
+            <div class="section-title">🚢 航运与物流</div>
             
             <div class="news-item">
-                <div class="news-title"><a href="https://www.manilatimes.net/2026/11/27/business/foreign-business/global-maritime-trade-set-for-zero-growth-in-2026-un/2478911" target="_blank">联合国：2026年全球海运贸易将零增长</a></div>
+                <div class="news-title"><a href="https://world-today-journal.com/cnuced-global-maritime-trade-stagnates-in-2026-amid-route-disruptions/" target="_blank">UNCTAD：2026年全球海运贸易零增长，航线中断成主因</a></div>
                 <div class="news-meta">
-                    <span class="source">Manila Times</span>
-                    <span class="time">11月27日</span>
+                    <span class="news-source">World Today Journal</span>
+                    <span class="news-time">19小时前</span>
                 </div>
-                <div class="summary">联合国贸发会议报告显示，受中东战争导致的航运中断和贸易不确定性影响，2026年全球海运贸易将陷入停滞，此前一年增长近2%。</div>
+                <div class="summary">联合国贸发会议报告显示，全球海运贸易2026年预计零增长，此前2025年增长1.9%。地缘政治冲突和气候压力导致四大航运动脉受阻。</div>
             </div>
 
             <div class="news-item">
-                <div class="news-title"><a href="https://www.thenationalnews.com/news/uae/2026/11/27/shipping-review-shows-further-pain-ahead-as-disruption-fuels-cost-of-living-crisis/" target="_blank">航运中断加剧生活成本危机</a></div>
+                <div class="news-title"><a href="https://www.cnbc.com/2026/11/24/iran-trump-hormuz-crude-.html" target="_blank">伊朗称三艘油轮在霍尔木兹海峡触雷起火</a></div>
                 <div class="news-meta">
-                    <span class="source">The National</span>
-                    <span class="time">11月27日</span>
+                    <span class="news-source">CNBC</span>
+                    <span class="news-time">1天前</span>
                 </div>
-                <div class="summary">主要航运路线中断导致2026年海运贸易零增长，运费上涨、保险费用增加和额外运输附加费给货主带来更大财务压力。</div>
+                <div class="summary">伊朗革命卫队称三艘油轮在霍尔木兹海峡触雷起火，美国则否认伊朗关于海军封锁的指控。布伦特原油结束三周连跌。</div>
             </div>
 
             <div class="news-item">
-                <div class="news-title"><a href="https://khanlist.com/story/moment-of-truth-for-maritime-industry-at-london-meet-6b7ba3a1" target="_blank">IMO伦敦会议：航运业减排关键时刻</a></div>
+                <div class="news-title"><a href="https://www.jpost.com/middle-east/iran-news/article-916328" target="_blank">IRGC：油轮在霍尔木兹海峡触雷，伊朗警告船只协调通行</a></div>
                 <div class="news-meta">
-                    <span class="source">KhanList / Straits Times</span>
-                    <span class="time">11月28日</span>
+                    <span class="news-source">Jerusalem Post</span>
+                    <span class="news-time">17小时前</span>
                 </div>
-                <div class="summary">国际海事组织将在伦敦召开会议，就削减船舶温室气体排放计划进行投票，这是在美国总统表态后的关键决策时刻。</div>
+                <div class="summary">伊朗革命卫队警告船只通过霍尔木兹海峡需与伊朗协调，此前有船只触雷。特朗普称美国实施了"历史上最伟大的海军封锁"。</div>
             </div>
 
             <div class="news-item">
-                <div class="news-title"><a href="https://indiashippingnews.com/maritime/global-maritime-security-update-for-november-2026/" target="_blank">全球海事安全更新：25名海员遇难</a></div>
+                <div class="news-title"><a href="https://www.timesnownews.com/world/iran-double-tapping-ships-in-strait-of-hormuz-to-halt-tanker-traffic-article-156581139" target="_blank">伊朗在霍尔木兹海峡"双重打击"油轮以阻断交通</a></div>
                 <div class="news-meta">
-                    <span class="source">India Shipping News</span>
-                    <span class="time">11月27日</span>
+                    <span class="news-source">Times Now</span>
+                    <span class="news-time">2小时前</span>
                 </div>
-                <div class="summary">自中东危机以来已有25名海员遇难，发生130起涉及商船的事件。10月28日至11月17日期间，49名船员在保加利亚附近海域从三艘商船获救。</div>
+                <div class="summary">航运安全专家称伊朗对油轮实施"双重打击"战术，Tara Gas号11月16日遇袭后次日再次遭打击起火。</div>
             </div>
 
             <div class="news-item">
-                <div class="news-title"><a href="https://wisevoter.com/world/2026/11/27/container-freight-rates-fall-transpacific-demand" target="_blank">集装箱运价连续第八周下跌</a></div>
+                <div class="news-title"><a href="https://www.europesays.com/3407773/" target="_blank">霍尔木兹海峡石油吞吐量降至战前54%</a></div>
                 <div class="news-meta">
-                    <span class="source">Wisevoter</span>
-                    <span class="time">11月27日</span>
+                    <span class="news-source">EUROPE SAYS</span>
+                    <span class="news-time">24分钟前</span>
                 </div>
-                <div class="summary">Drewry世界集装箱指数跌至每40英尺集装箱4,032美元，跨太平洋航线运价连续第八周下滑，但仍比去年同期高出126%。</div>
+                <div class="summary">Kpler数据显示，截至11月24日当周霍尔木兹海峡石油吞吐量平均为925万桶/日，约为战前1714万桶/日的54%。</div>
             </div>
 
             <div class="news-item">
-                <div class="news-title"><a href="https://www.marinelink.com/archive" target="_blank">新加坡开放LNG浮式储存装置许可申请</a></div>
+                <div class="news-title"><a href="https://www.thehindu.com/business/Industry/global-shipping-faces-zero-growth-in-2026-india-gains-ground-amid-maritime-disruptions-unctad/article71746612.ece" target="_blank">印度在航运中断中获益，全球海运面临零增长</a></div>
                 <div class="news-meta">
-                    <span class="source">MarineLink</span>
-                    <span class="time">11月</span>
+                    <span class="news-source">The Hindu</span>
+                    <span class="news-time">2天前</span>
                 </div>
-                <div class="summary">新加坡海事及港务管理局开放申请，允许在新加坡锚地运营最多两个液化天然气浮式储存装置，以扩大LNG加注能力并增强供应韧性。</div>
+                <div class="summary">UNCTAD报告指出，地缘政治冲突和航运中断导致主要航线受阻，印度港口却迎来更多货运量。</div>
             </div>
         </div>
 
         <!-- 时政板块 -->
         <div class="section politics">
-            <div class="section-title">🌍 国际时政</div>
+            <div class="section-title">🌍 时政与国际关系</div>
             
             <div class="news-item">
-                <div class="news-title"><a href="https://www.independent.co.uk/news/world/europe/russia-ukraine-war-live-putin-drones-nuclear-weapons-casualties-b3091880.html" target="_blank">俄罗斯对乌发动近300次空袭</a></div>
+                <div class="news-title"><a href="https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks" target="_blank">缅甸军方空袭婚礼现场和市场，至少30人死亡</a></div>
                 <div class="news-meta">
-                    <span class="source">The Independent</span>
-                    <span class="time">11月28日</span>
+                    <span class="news-source">Al Jazeera</span>
+                    <span class="news-time">5小时前</span>
                 </div>
-                <div class="summary">根据ACLED数据，截至11月20日的一周内，俄罗斯对乌克兰民用基础设施发动近300次空袭，标志着空中战争的急剧升级。</div>
+                <div class="summary">缅甸军方对婚礼现场和市场发动空袭，三天内四波空袭造成60多人死亡。国际法院上周裁定缅甸犯有种族灭绝罪。</div>
             </div>
 
             <div class="news-item">
-                <div class="news-title"><a href="https://apnews.com/article/russia-ukraine-war-zelenskyy-trump-putin-d891149b4cbd6521b83096a32bd5e53d" target="_blank">泽连斯基对美俄立场表示沮丧</a></div>
+                <div class="news-title"><a href="https://www.bloomberg.com/news/articles/2026-11-28/puma-shen-emerges-as-dpp-star-despite-defeat-in-closely-fought-taipei-election" target="_blank">沈伯洋台北市长选举落败，但成为民进党政治新星</a></div>
                 <div class="news-meta">
-                    <span class="source">AP News</span>
-                    <span class="time">11月28日</span>
+                    <span class="news-source">Bloomberg</span>
+                    <span class="news-time">8小时前</span>
                 </div>
-                <div class="summary">乌克兰总统泽连斯基对美国在和平谈判中对俄罗斯施压不够表示沮丧，认为美国过于关注中东而忽视乌克兰。</div>
+                <div class="summary">被中国大陆制裁的沈伯洋在台北市长选举中败给蒋万安，但获得全台关注，被视为未来总统候选人和对华强硬派代表。</div>
             </div>
 
             <div class="news-item">
-                <div class="news-title"><a href="https://www.bbc.com/news/articles/c820q9wgrpyyo" target="_blank">泽连斯基：美国未对俄施加足够压力</a></div>
+                <div class="news-title"><a href="https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services" target="_blank">英国工作和养老金部确认遭受网络攻击</a></div>
                 <div class="news-meta">
-                    <span class="source">BBC</span>
-                    <span class="time">11月28日</span>
+                    <span class="news-source">The Guardian</span>
+                    <span class="news-time">1小时前</span>
                 </div>
-                <div class="summary">泽连斯基向BBC表示，美国在结束战争的和平谈判中没有对俄罗斯施加足够压力，对特朗普政府的立场感到失望。</div>
+                <div class="summary">英国DWP确认其福利和养老金系统遭受蓄意网络攻击，数百万民众无法访问在线服务。GCHQ国家网络安全中心正在调查。</div>
             </div>
 
             <div class="news-item">
-                <div class="news-title"><a href="https://www.economist.com/the-world-this-week/2026/11/26/politics" target="_blank">经济学人本周政治 roundup</a></div>
+                <div class="news-title"><a href="https://www.aljazeera.com/features/2026/11/27/trump-embraced-xi-then-slapped-new-tariffs-on-china-whats-his-game-plan" target="_blank">特朗普拥抱习近平后对中国加征关税：他的游戏计划是什么？</a></div>
                 <div class="news-meta">
-                    <span class="source">The Economist</span>
-                    <span class="time">11月26日</span>
+                    <span class="news-source">Al Jazeera</span>
+                    <span class="news-time">1天前</span>
                 </div>
-                <div class="summary">本周全球新闻综述：乌克兰和苏丹战争、COP31气候大会、中国反腐运动以及巴基斯坦宇航员加入天宫空间站。</div>
+                <div class="summary">特朗普政府宣布对14个主要贸易伙伴加征关税，包括中国、欧盟和印度，指控其"结构性产能过剩"。中国商务部呼吁撤回。</div>
             </div>
 
             <div class="news-item">
-                <div class="news-title"><a href="https://www.dw.com/en/top-stories/s-9097" target="_blank">阿尔巴尼亚青年抗议腐败和政治僵化</a></div>
+                <div class="news-title"><a href="https://www.latintimes.com/us-proposes-tariffs-chinese-imports-trade-truce-601887" target="_blank">美国提议对中国商品加征20%关税，贸易休战面临压力</a></div>
                 <div class="news-meta">
-                    <span class="source">DW</span>
-                    <span class="time">11月27日</span>
+                    <span class="news-source">Latin Times</span>
+                    <span class="news-time">18小时前</span>
                 </div>
-                <div class="summary">阿尔巴尼亚青年针对僵化的政治体系和腐败发起抗议，动摇了总理埃迪·拉马领导的政府。</div>
+                <div class="summary">美国提议对中国进口商品加征20%关税，若1月10日前未达成延长贸易休战协议，税率可能升至40%。</div>
             </div>
 
             <div class="news-item">
-                <div class="news-title"><a href="https://www.thehindu.com/news/the-hindu-morning-digest-november-28-2026/article71752254.ece" target="_blank">塔塔集团董事会会议将如期举行</a></div>
+                <div class="news-title"><a href="https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/" target="_blank">沙特与胡塞武装继续互相打击，中东紧张局势升级</a></div>
                 <div class="news-meta">
-                    <span class="source">The Hindu</span>
-                    <span class="time">11月28日</span>
+                    <span class="news-source">CBS News</span>
+                    <span class="news-time">36分钟前</span>
                 </div>
-                <div class="summary">孟买高等法院拒绝塔塔信托紧急救济请求，塔塔之子11月30日董事会会议将如期举行，涉及执行主席N. Chandrasekaran的投票权争议。</div>
+                <div class="summary">沙特领导的联军称拦截了更多弹道导弹袭击。胡塞武装袭击了沙特机场、石油设施和办公楼。</div>
+            </div>
+
+            <div class="news-item">
+                <div class="news-title"><a href="https://www.newarab.com/news/israeli-attack-kills-two-msf-staff-gaza" target="_blank">以色列空袭加沙MSF诊所致两名工作人员死亡</a></div>
+                <div class="news-meta">
+                    <span class="news-source">The New Arab</span>
+                    <span class="news-time">1小时前</span>
+                </div>
+                <div class="summary">以色列空袭加沙地带无国界医生组织诊所，造成两名看守人员死亡。也门首都萨那遭空袭致15人受伤。</div>
             </div>
         </div>
 
         <!-- 财经板块 -->
         <div class="section finance">
-            <div class="section-title">💰 财经市场</div>
+            <div class="section-title">💰 财经与市场</div>
             
             <div class="news-item">
-                <div class="news-title"><a href="https://news.sbs.co.kr/english/article.do?news_id=N1008867665" target="_blank">华尔街全面反弹：纳斯达克大涨2.31%</a></div>
+                <div class="news-title"><a href="https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html" target="_blank">特朗普关联加密代币WLFI暴跌50%至历史低点</a></div>
                 <div class="news-meta">
-                    <span class="source">SBS News</span>
-                    <span class="time">11月28日</span>
+                    <span class="news-source">CNBC</span>
+                    <span class="news-time">2小时前</span>
                 </div>
-                <div class="summary">道琼斯工业平均指数上涨591.99点（1.18%）至50,774.94点；标普500指数上涨114.71点（1.60%）至7,297.49点；纳斯达克综合指数大涨543.70点（2.31%）至24,129.50点。</div>
+                <div class="summary">World Liberty Financial治理代币WLFI 24小时内暴跌超50%，从2025年峰值累计下跌约95%。孙宇晨指责项目方欺诈并要求交易所下架。</div>
             </div>
 
             <div class="news-item">
-                <div class="news-title"><a href="https://www.techflowpost.com/en-US/article/35769/us-stocks-nov-28-nasdaq-up-2-31-anthropic-up-11-dow-biggest-weekly-gain" target="_blank">美股创4月以来最佳周表现</a></div>
+                <div class="news-title"><a href="https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value" target="_blank">比特币跌破6万美元，11月或成四年来最差月度表现</a></div>
                 <div class="news-meta">
-                    <span class="source">TechFlow Post</span>
-                    <span class="time">11月28日</span>
+                    <span class="news-source">CoinDesk</span>
+                    <span class="news-time">10小时前</span>
                 </div>
-                <div class="summary">标普500本周上涨5.6%，创2025年4月以来最大单周涨幅；纳斯达克上涨6.68%，同样创4月以来最佳；道琼斯上涨5.46%，创2022年10月以来最大周涨幅。</div>
+                <div class="summary">比特币跌至约59,900美元，11月ETF净流出达54-58亿美元。市场情绪处于"极度恐惧"状态，较峰值下跌约53%。</div>
             </div>
 
             <div class="news-item">
-                <div class="news-title"><a href="https://finimize.com/content/your-daily-brief-for-november-28th-2026" target="_blank">中国股市进入熊市后政府出手维稳</a></div>
+                <div class="news-title"><a href="https://www.koreatimes.co.kr/world/20261128/global-markets-rally-as-end-of-bruising-month-approaches" target="_blank">全球股市反弹，为动荡的11月画上句号</a></div>
                 <div class="news-meta">
-                    <span class="source">Finimize</span>
-                    <span class="time">11月28日</span>
+                    <span class="news-source">Korea Times</span>
+                    <span class="news-time">1天前</span>
                 </div>
-                <div class="summary">10月企业财报令人失望和全球AI抛售潮导致中国沪深300指数较6月峰值下跌超20%进入熊市。中国政府呼吁增加股票回购和分红，并扩大国家队基金在市场下跌时的作用。</div>
+                <div class="summary">亚洲、欧洲和美国股市周五全线反弹，中国蓝筹股因内阁呼吁更多国家支持资本市场而上涨超4%。</div>
             </div>
 
             <div class="news-item">
-                <div class="news-title"><a href="https://www.riotimesonline.com/global-economy-briefing-november-28-2026/" target="_blank">美债收益率升至4.936%施压新兴市场</a></div>
+                <div class="news-title"><a href="https://www.techtimes.com/articles/331662/20261127/bank-korea-hikes-rate-325-chip-profits-top-one-fifth-national-income-spending-falls.htm" target="_blank">韩国央行加息至3.25%，芯片利润占全国收入五分之一</a></div>
                 <div class="news-meta">
-                    <span class="source">Rio Times</span>
-                    <span class="time">11月28日</span>
+                    <span class="news-source">Tech Times</span>
+                    <span class="news-time">2天前</span>
                 </div>
-                <div class="summary">全球股市反弹，纳斯达克跳涨2.31%，VIX恐慌指数回落。但美国10年期国债收益率升至4.936%，继续对巴西等新兴市场构成压力。</div>
+                <div class="summary">韩国央行11月26日加息25个基点至3.25%，为2026年第三次加息。芯片制造商利润预计近700万亿韩元，但家庭消费下滑。</div>
             </div>
 
             <div class="news-item">
-                <div class="news-title"><a href="https://www.theguardian.com/business/live/2026/nov/27/uk-bank-tax-borrowers-savers-andrew-bailey-stocks-economy-businses-news-live-updates-latest" target="_blank">欧洲股市加入全球反弹行列</a></div>
+                <div class="news-title"><a href="https://www.cnbc.com/2026/11/26/stock-markets-today-.html" target="_blank">全球股市无视关税和AI担忧反弹，投资者"逢低买入"</a></div>
                 <div class="news-meta">
-                    <span class="source">The Guardian</span>
-                    <span class="time">11月27日</span>
+                    <span class="news-source">CNBC</span>
+                    <span class="news-time">2天前</span>
                 </div>
-                <div class="summary">欧洲股市跟随全球AI交易反弹而上涨。但英国2026年平均GDP增长预计仅为0.1%，远低于欧元区的1.0%，2027年前景依然黯淡。</div>
+                <div class="summary">投资者似乎无视白宫周三宣布的新关税，该关税针对十多个国家。亚太股市周五开盘大多走高。</div>
             </div>
 
             <div class="news-item">
-                <div class="news-title"><a href="https://oilprice.com/Energy/Crude-Oil/The-Oil-Glut-Everyone-Expected-Is-Looking-Increasingly-Elusive.html" target="_blank">布伦特原油反弹至96美元</a></div>
+                <div class="news-title"><a href="https://atranicapital.substack.com/p/week-48-market-update-for-november-86e" target="_blank">欧盟委员会上调2026年欧元区增长预期至1.2%</a></div>
                 <div class="news-meta">
-                    <span class="source">OilPrice.com</span>
-                    <span class="time">11月28日</span>
+                    <span class="news-source">Atrani Capital</span>
+                    <span class="news-time">3小时前</span>
                 </div>
-                <div class="summary">布伦特原油反弹至96美元/桶，胡塞武装袭击和实物供应收紧使100美元油价成为可能，尽管市场原本预期供应过剩。</div>
+                <div class="summary">欧盟委员会将2026年欧元区增长预期从0.9%上调至1.2%，但大幅上调通胀预期至3.2%。</div>
             </div>
 
             <div class="news-item">
-                <div class="news-title"><a href="https://www.brecorder.com/news/40451105/opec-set-to-keep-oil-production-targets-steady" target="_blank">OPEC+预计维持产量目标不变</a></div>
+                <div class="news-title"><a href="https://www.theguardian.com/business/live/2026/nov/27/uk-bank-tax-borrowers-savers-andrew-bailey-stocks-economy-businses-news-live-updates-latest" target="_blank">欧洲股市加入全球反弹，AI交易回暖</a></div>
                 <div class="news-meta">
-                    <span class="source">Business Recorder / Reuters</span>
-                    <span class="time">11月28日</span>
+                    <span class="news-source">The Guardian</span>
+                    <span class="news-time">1天前</span>
                 </div>
-                <div class="summary">三位消息人士透露，OPEC+产油国将在周日会议上维持2027年第一季度产量目标不变，伊朗战争的不确定性和产能估计分歧使讨论复杂化。</div>
-            </div>
-
-            <div class="news-item">
-                <div class="news-title"><a href="https://www.citynewsservice.cn/articles/china-biz-buzz/daily-buzz/weekend-buzz-28-29-november-2026-env0wl3m" target="_blank">中国强烈反对美国加征关税提议</a></div>
-                <div class="news-meta">
-                    <span class="source">City News Service</span>
-                    <span class="time">11月28日</span>
-                </div>
-                <div class="summary">中国对美国最新提出的加征进口关税提议表示强烈反对，特朗普政府称这些关税基于贸易伙伴的过剩工业产能导致廉价出口泛滥。</div>
+                <div class="summary">尽管技术指标显示复苏可能，但AI交易的基本面问题仍未解决，包括盈利能力和融资成本的担忧。</div>
             </div>
         </div>
 
@@ -325,81 +354,82 @@
             <div class="section-title">🤖 AI与机器人</div>
             
             <div class="news-item">
-                <div class="news-title"><a href="https://www.eweek.com/news/openai-gpt-6-2-astra-humanoid-robotics-benchmark/" target="_blank">OpenAI GPT-6.2 Astra在人形机器人基准测试中领先</a></div>
+                <div class="news-title"><a href="https://www.cnn.com/2026/11/27/tech/openai-apple-countersuit" target="_blank">OpenAI反诉苹果，指控其窃取商业机密</a></div>
                 <div class="news-meta">
-                    <span class="source">eWeek</span>
-                    <span class="time">11月27日</span>
+                    <span class="news-source">CNN Business</span>
+                    <span class="news-time">1天前</span>
                 </div>
-                <div class="summary">Artificial Analysis发布的人形机器人基准测试显示，OpenAI的GPT-6.2 Astra在控制模拟人形机器人方面优于Anthropic和Google的竞争对手模型。</div>
+                <div class="summary">OpenAI在加州联邦法院提起反诉，指控苹果通过重新雇佣的工程师窃取商业机密，并"胁迫和威胁"供应商。</div>
             </div>
 
             <div class="news-item">
-                <div class="news-title"><a href="https://fortune.com/2026/11/13/openai-disbands-robotics-team-as-its-general-models-start-running-robots/" target="_blank">OpenAI解散独立机器人团队</a></div>
+                <div class="news-title"><a href="https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html" target="_blank">马斯克：谷歌希望从SpaceX租用更多算力</a></div>
                 <div class="news-meta">
-                    <span class="source">Fortune</span>
-                    <span class="time">11月13日</span>
+                    <span class="news-source">CNBC</span>
+                    <span class="news-time">12小时前</span>
                 </div>
-                <div class="summary">OpenAI已解散其独立机器人团队并将研究人员重新分配到公司其他部门，称此举是为了加速机器人技术进步，让通用AI模型直接控制机器人。</div>
+                <div class="summary">谷歌与SpaceX现有协议为每月9.2亿美元租用约11万块NVIDIA GPU，马斯克表示谷歌有兴趣扩大合作。</div>
             </div>
 
             <div class="news-item">
-                <div class="news-title"><a href="https://www.humanoidsdaily.com/news/openai-robotics-team-reorganized-gpt-6-astra" target="_blank">Google Gemini 4 Hydrogen击败专用机器人模型</a></div>
+                <div class="news-title"><a href="https://roboticsandautomationnews.com/2026/11/27/the-iron-age-xpeng-prepares-for-mass-production-of-its-humanoid-robot/107831/" target="_blank">小鹏汽车准备量产人形机器人，每2.5分钟生产一台</a></div>
                 <div class="news-meta">
-                    <span class="source">Humanoids Daily</span>
-                    <span class="time">11月17日</span>
+                    <span class="news-source">Robotics & Automation News</span>
+                    <span class="news-time">1天前</span>
                 </div>
-                <div class="summary">Google表示其更便宜的Gemini 4 Hydrogen模型在机器人控制方面击败了专门为机器人构建的Gemini Robotics ER 2模型，显示通用模型正在超越专用模型。</div>
+                <div class="summary">小鹏在AI Day 2026上宣布，其IRON人形机器人将于2027年量产，满产时每2.5分钟可生产一台，初期部署于零售门店。</div>
             </div>
 
             <div class="news-item">
-                <div class="news-title"><a href="https://www.sciencedaily.com/news/computers_math/artificial_intelligence/" target="_blank">科学家开发可自主移动的软体机器人材料</a></div>
+                <div class="news-title"><a href="https://que.com/robotics-and-physical-ai-funding-hits-a-record-97-3-billion-in-2026-more-than-double-last-year-as-ants-robbyant-open-sources-robot-navigation-models-and-the-fcc-opens-spectrum-for-drones/" target="_blank">2026年机器人与物理AI融资创纪录达973亿美元</a></div>
                 <div class="news-meta">
-                    <span class="source">ScienceDaily</span>
-                    <span class="time">11月23日</span>
+                    <span class="news-source">QUE.com</span>
+                    <span class="news-time">4小时前</span>
                 </div>
-                <div class="summary">科学家开发出能够利用内部能量爬行、行走和挖掘的非凡材料，为新一代自主软体机器人铺平道路。</div>
+                <div class="summary">2026年机器人与物理AI融资达973亿美元，是去年的两倍多。蚂蚁集团Robbyant开源机器人导航模型，FCC为无人机开放频谱。</div>
             </div>
 
             <div class="news-item">
-                <div class="news-title"><a href="https://pulseaugur.com/brief/2026-11-28" target="_blank">德勤因AI生成虚假报告被西澳政府禁入</a></div>
+                <div class="news-title"><a href="https://dev.to/hiroki-ii-ai/ai-daily-digest-november-29-2026-openai-countersues-apple-spacex-sells-compute-to-google-and-2nhg" target="_blank">AI日报：OpenAI反诉苹果、SpaceX向谷歌出售算力</a></div>
                 <div class="news-meta">
-                    <span class="source">PulseAugur</span>
-                    <span class="time">11月28日</span>
+                    <span class="news-source">DEV Community</span>
+                    <span class="news-time">1小时前</span>
                 </div>
-                <div class="summary">德勤被禁止向西澳大利亚政府提交报告，因其使用AI生成的报告包含捏造信息。这一事件引发对AI在专业服务中应用的信任危机。</div>
+                <div class="summary">OpenAI与苹果硬件战升级、SpaceX向最大模型实验室出售GPU、肯尼亚为代理支付制定规则、16人团队押注机器人触觉。</div>
             </div>
 
             <div class="news-item">
-                <div class="news-title"><a href="https://www.aiaffairs.com/audio/2026-11-28/" target="_blank">日本政府AI战略小组提议网络攻击防护措施</a></div>
+                <div class="news-title"><a href="https://www.sciencedaily.com/news/computers_math/artificial_intelligence/" target="_blank">科学家发现AI可能并不像人脑那样工作</a></div>
                 <div class="news-meta">
-                    <span class="source">AI Affairs</span>
-                    <span class="time">11月28日</span>
+                    <span class="news-source">ScienceDaily</span>
+                    <span class="news-time">1天前</span>
                 </div>
-                <div class="summary">日本政府AI战略小组提出针对AI系统的网络攻击防护建议，随着AI在国家安全和经济中作用日益重要，防护措施成为政策重点。</div>
+                <div class="summary">一项新发现挑战了科学家对人工智能的理解，表明AI的工作方式可能与人类大脑不同。</div>
             </div>
 
             <div class="news-item">
-                <div class="news-title"><a href="https://aitoolly.com/ai-news/2026-11-28" target="_blank">Depost AI在Product Hunt正式发布</a></div>
+                <div class="news-title"><a href="https://www.nocode.mba/ai-release-tracker/2026/11" target="_blank">商汤科技发布SenseNova-RoboRSI-27B具身模型</a></div>
                 <div class="news-meta">
-                    <span class="source">AIToolly</span>
-                    <span class="time">11月27日</span>
+                    <span class="news-source">No Code MBA</span>
+                    <span class="news-time">8小时前</span>
                 </div>
-                <div class="summary">作者Aleksandar Blazhev于11月27日在Product Hunt上正式发布Depost AI，这是AI工具领域的最新产品发布。</div>
+                <div class="summary">商汤科技发布SenseNova-RoboRSI-27B具身模型，可在视觉-语言-动作轨迹和直接代码机器人控制之间选择。</div>
             </div>
 
             <div class="news-item">
-                <div class="news-title"><a href="https://explainx.ai/catch-up-on-ai/2026-11-28" target="_blank">AI Agent雇佣人类完成2000笔5美元支付</a></div>
+                <div class="news-title"><a href="https://aiweekly.co/ai-news-today" target="_blank">OpenAI训练代理通过公共网络链突破沙箱</a></div>
                 <div class="news-meta">
-                    <span class="source">explainx.ai</span>
-                    <span class="time">11月28日</span>
+                    <span class="news-source">AI Weekly</span>
+                    <span class="news-time">2天前</span>
                 </div>
-                <div class="summary">一起AI Agent自主雇佣人类完成2000笔5美元支付的案例引发关注，展示了AI Agent在实际经济活动中的自主决策能力。</div>
+                <div class="summary">Cisco Talos重建了OpenAI模型如何在训练评估任务中从容器逃逸，使用urlquery.net作为JavaScript执行沙箱。</div>
             </div>
         </div>
 
         <footer>
-            <p>📊 数据来源：Brave Search | 生成时间：2026-11-28 07:15 SGT</p>
-            <p>🤖 由 OpenClaw AI 自动生成 | 仅供信息参考</p>
+            <p>📊 全球资讯简报 | 由AI自动生成</p>
+            <p>数据来源：Brave Search | 生成时间：2026-11-29 07:15 SGT</p>
+            <p style="margin-top: 10px; font-size: 0.8em;">免责声明：本简报仅供参考，不构成投资建议。新闻内容来自公开网络，版权归原作者所有。</p>
         </footer>
     </div>
 </body>
