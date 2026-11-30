@@ -3,599 +3,530 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>全球资讯简报 | 2026年11月30日</title>
+    <title>全球资讯简报 | 2026年12月1日</title>
     <style>
-        :root {
-            --primary: #1a365d;
-            --secondary: #2d3748;
-            --accent: #3182ce;
-            --bg: #f7fafc;
-            --card-bg: #ffffff;
-            --text: #2d3748;
-            --text-light: #718096;
-            --border: #e2e8f0;
-            --shipping: #0d9488;
-            --politics: #dc2626;
-            --finance: #d97706;
-            --ai: #7c3aed;
-        }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-            background: var(--bg);
-            color: var(--text);
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #e0e0e0;
             line-height: 1.6;
+            min-height: 100vh;
         }
         .container { max-width: 900px; margin: 0 auto; padding: 20px; }
         header {
-            background: linear-gradient(135deg, var(--primary) 0%, #2c5282 100%);
-            color: white;
+            text-align: center;
             padding: 40px 20px;
-            text-align: center;
-            border-radius: 0 0 20px 20px;
+            background: rgba(255,255,255,0.05);
+            border-radius: 16px;
             margin-bottom: 30px;
+            border: 1px solid rgba(255,255,255,0.1);
         }
-        header h1 { font-size: 2em; margin-bottom: 10px; }
-        header .date { font-size: 1.1em; opacity: 0.9; }
-        header .time { font-size: 0.9em; opacity: 0.8; margin-top: 5px; }
-        .stats {
-            display: flex;
-            justify-content: center;
-            gap: 30px;
-            margin-top: 20px;
-            flex-wrap: wrap;
+        h1 {
+            font-size: 2.2em;
+            background: linear-gradient(90deg, #00d4ff, #7b2cbf);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
         }
-        .stat {
-            background: rgba(255,255,255,0.15);
-            padding: 10px 20px;
-            border-radius: 10px;
-            text-align: center;
+        .date-badge {
+            display: inline-block;
+            background: rgba(0,212,255,0.2);
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-size: 0.95em;
+            color: #00d4ff;
+            border: 1px solid rgba(0,212,255,0.3);
         }
-        .stat-number { font-size: 1.5em; font-weight: bold; }
-        .stat-label { font-size: 0.85em; opacity: 0.9; }
         .section {
-            background: var(--card-bg);
+            background: rgba(255,255,255,0.03);
             border-radius: 12px;
             padding: 25px;
             margin-bottom: 25px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
-            border-left: 4px solid var(--accent);
+            border: 1px solid rgba(255,255,255,0.08);
         }
-        .section.shipping { border-left-color: var(--shipping); }
-        .section.politics { border-left-color: var(--politics); }
-        .section.finance { border-left-color: var(--finance); }
-        .section.ai { border-left-color: var(--ai); }
-        .section-header {
-            display: flex;
-            align-items: center;
-            gap: 12px;
+        .section-title {
+            font-size: 1.4em;
             margin-bottom: 20px;
-            padding-bottom: 15px;
-            border-bottom: 2px solid var(--border);
-        }
-        .section-icon {
-            width: 40px;
-            height: 40px;
-            border-radius: 10px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid;
             display: flex;
             align-items: center;
-            justify-content: center;
-            font-size: 1.3em;
+            gap: 10px;
         }
-        .shipping .section-icon { background: #ccfbf1; }
-        .politics .section-icon { background: #fee2e2; }
-        .finance .section-icon { background: #fef3c7; }
-        .ai .section-icon { background: #ede9fe; }
-        .section-title { font-size: 1.4em; font-weight: 700; }
-        .shipping .section-title { color: var(--shipping); }
-        .politics .section-title { color: var(--politics); }
-        .finance .section-title { color: var(--finance); }
-        .ai .section-title { color: var(--ai); }
+        .shipping .section-title { color: #4ecdc4; border-color: #4ecdc4; }
+        .politics .section-title { color: #ff6b6b; border-color: #ff6b6b; }
+        .finance .section-title { color: #ffd93d; border-color: #ffd93d; }
+        .ai .section-title { color: #a855f7; border-color: #a855f7; }
         .news-item {
-            padding: 18px;
-            margin-bottom: 15px;
-            background: #f8fafc;
-            border-radius: 10px;
-            transition: transform 0.2s, box-shadow 0.2s;
+            padding: 16px;
+            margin-bottom: 12px;
+            background: rgba(255,255,255,0.03);
+            border-radius: 8px;
+            border-left: 3px solid;
+            transition: transform 0.2s, background 0.2s;
         }
-        .news-item:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-        }
-        .news-item:last-child { margin-bottom: 0; }
+        .news-item:hover { transform: translateX(4px); background: rgba(255,255,255,0.06); }
+        .shipping .news-item { border-left-color: #4ecdc4; }
+        .politics .news-item { border-left-color: #ff6b6b; }
+        .finance .news-item { border-left-color: #ffd93d; }
+        .ai .news-item { border-left-color: #a855f7; }
         .news-title {
-            font-size: 1.1em;
+            font-size: 1.05em;
             font-weight: 600;
             margin-bottom: 8px;
-            color: var(--secondary);
-            line-height: 1.4;
+            color: #fff;
         }
         .news-title a {
             color: inherit;
             text-decoration: none;
         }
-        .news-title a:hover { color: var(--accent); }
-        .news-summary {
-            color: var(--text-light);
-            font-size: 0.95em;
-            margin-bottom: 10px;
-            line-height: 1.5;
-        }
+        .news-title a:hover { color: #00d4ff; }
         .news-meta {
+            font-size: 0.85em;
+            color: #888;
             display: flex;
             gap: 15px;
-            font-size: 0.85em;
-            color: #a0aec0;
             flex-wrap: wrap;
         }
-        .news-meta span {
-            display: flex;
-            align-items: center;
-            gap: 4px;
+        .news-source { color: #00d4ff; }
+        .news-time { color: #666; }
+        .summary {
+            font-size: 0.92em;
+            color: #aaa;
+            margin-top: 6px;
+            line-height: 1.5;
         }
-        .source { color: var(--accent); font-weight: 500; }
-        .highlight {
-            background: linear-gradient(120deg, #fff3cd 0%, #ffeaa7 100%);
-            padding: 2px 6px;
-            border-radius: 4px;
-            font-weight: 600;
-        }
-        .tag {
-            display: inline-block;
-            padding: 2px 8px;
-            border-radius: 12px;
-            font-size: 0.75em;
-            font-weight: 600;
-            margin-left: 8px;
-        }
-        .tag-breaking { background: #dc2626; color: white; }
-        .tag-analysis { background: #3182ce; color: white; }
-        .tag-data { background: #059669; color: white; }
         footer {
             text-align: center;
             padding: 30px;
-            color: var(--text-light);
-            font-size: 0.9em;
-            border-top: 1px solid var(--border);
-            margin-top: 30px;
+            color: #666;
+            font-size: 0.85em;
+        }
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 15px;
+            flex-wrap: wrap;
+        }
+        .stat-item {
+            text-align: center;
+        }
+        .stat-number {
+            font-size: 1.5em;
+            font-weight: bold;
+            color: #00d4ff;
+        }
+        .stat-label {
+            font-size: 0.8em;
+            color: #666;
         }
         @media (max-width: 600px) {
-            .container { padding: 10px; }
-            header { padding: 30px 15px; }
-            header h1 { font-size: 1.5em; }
-            .section { padding: 15px; }
-            .stats { gap: 15px; }
-            .stat { padding: 8px 15px; }
+            h1 { font-size: 1.6em; }
+            .section-title { font-size: 1.2em; }
+            .news-meta { flex-direction: column; gap: 4px; }
         }
     </style>
 </head>
 <body>
-    <header>
-        <h1>🌍 全球资讯简报</h1>
-        <div class="date">2026年11月30日 星期一</div>
-        <div class="time">新加坡时间 07:15 | UTC 2026-11-29 23:15</div>
-        <div class="stats">
-            <div class="stat">
-                <div class="stat-number">24</div>
-                <div class="stat-label">新闻条目</div>
-            </div>
-            <div class="stat">
-                <div class="stat-number">4</div>
-                <div class="stat-label">板块分类</div>
-            </div>
-            <div class="stat">
-                <div class="stat-number">15+</div>
-                <div class="stat-label">信息来源</div>
-            </div>
-        </div>
-    </header>
-
     <div class="container">
+        <header>
+            <h1>🌐 全球资讯简报</h1>
+            <div class="date-badge">📅 2026年12月1日 星期二 | 新加坡时间 07:15</div>
+            <div class="stats">
+                <div class="stat-item">
+                    <div class="stat-number">24</div>
+                    <div class="stat-label">精选新闻</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">4</div>
+                    <div class="stat-label">板块覆盖</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">24h</div>
+                    <div class="stat-label">时效范围</div>
+                </div>
+            </div>
+        </header>
+
         <!-- 航运板块 -->
         <div class="section shipping">
-            <div class="section-header">
-                <div class="section-icon">🚢</div>
-                <div class="section-title">航运与海事</div>
-            </div>
-
+            <div class="section-title">🚢 航运物流</div>
+            
             <div class="news-item">
                 <div class="news-title">
-                    <a href="https://splash247.com/hengli-pours-billions-more-into-chinese-shipbuilding-capacity/" target="_blank">恒力重工前九个月斩获276艘订单，占全球23.4%市场份额</a>
-                    <span class="tag tag-data">数据</span>
+                    <a href="https://logistics.substack.com/p/logistics-tech-review-nvidia-halt" target="_blank">CMA CGM与Hapag-Lloyd上调亚欧航线旺季附加费</a>
                 </div>
-                <div class="news-summary">中国最大民营船企恒力重工2026年前九个月新接订单276艘，按修正总吨计占全球订单量的23.4%。公司同时宣布投资170亿元人民币（约25.5亿美元）在大连扩建新船厂。</div>
+                <div class="summary">CMA CGM和Hapag-Lloyd宣布自12月1日起，对亚洲-北欧航线40英尺集装箱征收1000美元旺季附加费；Maersk跟进，北欧航线1500美元，地中海航线2000美元。</div>
                 <div class="news-meta">
-                    <span>📰 <span class="source">Splash247</span></span>
-                    <span>🕐 11小时前</span>
-                </div>
-            </div>
-
-            <div class="news-item">
-                <div class="news-title">
-                    <a href="https://qazinform.com/news/global-maritime-trade-faces-a-standstill-in-2026-un-warns-2342ce" target="_blank">联合国警告：2026年全球海运贸易增长将陷入停滞</a>
-                    <span class="tag tag-breaking">突发</span>
-                </div>
-                <div class="news-summary">联合国贸发会议（UNCTAD）11月26日发布《2026年海运述评》警告，受地缘政治紧张、航运中断和经济不确定性影响，2026年全球海运贸易增长可能完全停滞。2025年全球海运贸易仅增长1.9%，远低于2024年的3.9%。</div>
-                <div class="news-meta">
-                    <span>📰 <span class="source">Qazinform / UNCTAD</span></span>
-                    <span>🕐 2天前</span>
+                    <span class="news-source">来源: Logistics Tech Review</span>
+                    <span class="news-time">9小时前</span>
                 </div>
             </div>
 
             <div class="news-item">
                 <div class="news-title">
-                    <a href="https://www.opec.org/pr-detail/2055623-29-november-2026.html" target="_blank">OPEC+七国重申维护能源市场稳定，强调保护国际航运通道</a>
+                    <a href="https://businessday.ng/maritime/article/global-shipping-costs-double-as-trade-stalls/" target="_blank">UNCTAD：2026年全球集装箱即期运费翻倍</a>
                 </div>
-                <div class="news-summary">沙特、俄罗斯、伊拉克、科威特、哈萨克斯坦、阿尔及利亚和阿曼七国11月29日召开视频会议，强调保护国际航运通道对确保能源供应不间断流动的关键重要性，警告袭击能源基础设施和航运中断正加剧市场不确定性。</div>
+                <div class="summary">联合国贸发会议数据显示，2026年1月至8月间，集装箱即期运费率上涨超过一倍，反映国际航运网络压力持续加剧。</div>
                 <div class="news-meta">
-                    <span>📰 <span class="source">OPEC官方</span></span>
-                    <span>🕐 9小时前</span>
+                    <span class="news-source">来源: Businessday NG</span>
+                    <span class="news-time">5小时前</span>
                 </div>
             </div>
 
             <div class="news-item">
                 <div class="news-title">
-                    <a href="https://www.benzinga.com/markets/commodities/26/11/63690494/opec-warns-on-attacks-shipping-costs-as-delegates-say-output-quotas-stay-flat" target="_blank">OPEC+维持产量配额不变，警告航运成本上升威胁供应</a>
+                    <a href="https://gcaptain.com/a-growing-aging-global-fleet-faces-a-new-era-of-shipping-disruption/" target="_blank">全球船队老龄化加剧，航运业面临新时代挑战</a>
                 </div>
-                <div class="news-summary">OPEC+代表透露，七国集团决定2027年初前维持产量配额不变。成员国警告称，针对能源设施的袭击和不断攀升的航运成本正威胁全球石油供应稳定。</div>
+                <div class="summary">好望角绕行吸收了额外集装箱运力，但红海和苏伊士运河若大规模恢复通行，将在船厂交付高峰期释放大量运力，加剧市场波动。</div>
                 <div class="news-meta">
-                    <span>📰 <span class="source">Benzinga</span></span>
-                    <span>🕐 2小时前</span>
+                    <span class="news-source">来源: gCaptain</span>
+                    <span class="news-time">8小时前</span>
                 </div>
             </div>
 
             <div class="news-item">
                 <div class="news-title">
-                    <a href="https://www.new-ships.com/ns/news/8268" target="_blank">现代Glovis命名全球最大汽车运输船</a>
+                    <a href="https://wwd.com/sourcing-journal/logistics/schedule-reliability-instability-container-shipping-vessel-delays-1239470723/" target="_blank">集装箱船准班率跌至2022年以来最低水平</a>
                 </div>
-                <div class="news-summary">韩国现代Glovis于11月26日在广州船厂国际（GSI）举行仪式，命名全球最大汽车运输船。该船由中船集团建造，标志着汽车海运领域的新里程碑。</div>
+                <div class="summary">上海至洛杉矶航线运价单周下跌8%至6437美元，较10月22日年度高点下跌19.6%。Drewry世界集装箱指数(WCI)周环比下跌3%至4032美元/40英尺箱。</div>
                 <div class="news-meta">
-                    <span>📰 <span class="source">New-Ships.com</span></span>
-                    <span>🕐 1小时前</span>
+                    <span class="news-source">来源: WWD/Sourcing Journal</span>
+                    <span class="news-time">1小时前</span>
                 </div>
             </div>
 
             <div class="news-item">
                 <div class="news-title">
-                    <a href="https://www.new-ships.com/ns/news/8270" target="_blank">中船香港航运收购两艘5,300 TEU集装箱船</a>
+                    <a href="https://gcaptain.com/unctad-forecasts-zero-growth-in-global-maritime-trade-in-2026/" target="_blank">UNCTAD预测2026年全球海运贸易零增长</a>
                 </div>
-                <div class="news-summary">中船（香港）航运通过子公司CA Shipping达成协议，收购两艘5,300 TEU集装箱船的造船合同，进一步扩大其集装箱船队规模。</div>
+                <div class="summary">UNCTAD预测2026年全球海运贸易零增长，但集装箱贸易展现韧性，预计增长3.3%。1-8月集装箱即期运费翻倍，航运网络承压。</div>
                 <div class="news-meta">
-                    <span>📰 <span class="source">New-Ships.com</span></span>
-                    <span>🕐 1小时前</span>
+                    <span class="news-source">来源: gCaptain</span>
+                    <span class="news-time">8小时前</span>
                 </div>
             </div>
 
             <div class="news-item">
                 <div class="news-title">
-                    <a href="https://web.matrixnews.in/news/ctu4juy4w3emy/464-incidents-involving-merchant-ships-recorded-worldwide-in-2026" target="_blank">2026年全球商船事故达464起，90人死亡50人失踪</a>
-                    <span class="tag tag-breaking">安全</span>
+                    <a href="https://gcaptain.com/trade-at-rest-west-coast-rail-delays-hit-holiday-replenishment/" target="_blank">美西海岸铁路延误冲击假日补货，BNSF受影响最严重</a>
                 </div>
-                <div class="news-summary">据Matrix News报道，2026年初至今全球已记录464起涉及商船的事故，造成90人死亡、50人失踪。第21届蒙彼利埃海洋经济会议聚焦海事安全、主权与脱碳议题。</div>
+                <div class="summary">两大港口数据显示，38%的BNSF集装箱等待超过9天，Union Pacific为21%。Alameda走廊铁路线货运延误影响节日季供应链。</div>
                 <div class="news-meta">
-                    <span>📰 <span class="source">Matrix News</span></span>
-                    <span>🕐 13小时前</span>
+                    <span class="news-source">来源: gCaptain</span>
+                    <span class="news-time">12小时前</span>
                 </div>
             </div>
 
             <div class="news-item">
                 <div class="news-title">
-                    <a href="https://www.thenationalnews.com/news/gulf/2026/11/29/uae-based-cargo-ship-briefly-seized-by-armed-men-in-gulf-of-aden/" target="_blank">阿联酋货船在亚丁湾遭武装人员短暂劫持</a>
-                    <span class="tag tag-breaking">突发</span>
+                    <a href="https://indiashippingnews.com/export/us-tariff-proposals-may-prompt-early-cargo-shipments-on-transpacific-route-report/" target="_blank">美国关税提案或引发跨太平洋航线提前出货潮</a>
                 </div>
-                <div class="news-summary">欧盟印度洋海事安全中心（MSCIO）11月29日发布警报，六名武装海盗在索马里博萨索西北约220公里处登上一艘商船。另一起事件中，巴拿马籍集装箱船Marsa Virgo在亚丁湾遭劫持后，武装人员已撤离，船员安全。</div>
+                <div class="summary">分析指出，美国关税提案可能导致未来数月跨太平洋贸易航线出现货物提前装载现象，全球集装箱航运市场面临新的不确定性。</div>
                 <div class="news-meta">
-                    <span>📰 <span class="source">The National</span></span>
-                    <span>🕐 16小时前</span>
+                    <span class="news-source">来源: India Shipping News</span>
+                    <span class="news-time">20小时前</span>
+                </div>
+            </div>
+
+            <div class="news-item">
+                <div class="news-title">
+                    <a href="https://www.freightwaves.com/news/port-saint-john-advances-global-gateway-ambitions-with-biggest-ever-container-ship-call" target="_blank">圣约翰港迎史上最大集装箱船，推进全球门户战略</a>
+                </div>
+                <div class="summary">马耳他籍8258TEU集装箱船"Santorini Express"号于11月初停靠圣约翰港，创该港最大船舶纪录。该船由Hapag-Lloyd与Maersk Line Ltd.联合运营。</div>
+                <div class="news-meta">
+                    <span class="news-source">来源: FreightWaves</span>
+                    <span class="news-time">5小时前</span>
                 </div>
             </div>
         </div>
 
         <!-- 时政板块 -->
         <div class="section politics">
-            <div class="section-header">
-                <div class="section-icon">🏛️</div>
-                <div class="section-title">国际时政</div>
-            </div>
-
+            <div class="section-title">🌍 国际时政</div>
+            
             <div class="news-item">
                 <div class="news-title">
-                    <a href="https://www.arabnews.com/middle-east/israel-approves-pilot-deployment-of-gaza-stabilization-force-3014525" target="_blank">以色列批准加沙国际稳定部队"初步试点"部署</a>
-                    <span class="tag tag-breaking">突发</span>
+                    <a href="https://wisevoter.com/world/2026/11/30/trump-board-of-peace-gaza-plan-meeting" target="_blank">特朗普将会见"和平委员会"讨论加沙和平计划</a>
                 </div>
-                <div class="news-summary">以色列安全内阁11月29日23:07（以色列时间）批准国际稳定部队在加沙地带进行"初步试点"部署，以解除哈马斯武装。目前尚未确定具体开始日期，加沙重建工作需等待非军事化完成。</div>
+                <div class="summary">美国总统特朗普将于12月1日会见和平委员会官员，包括Jared Kushner、Steve Witkoff和Tony Blair，讨论加沙和平计划方案。</div>
                 <div class="news-meta">
-                    <span>📰 <span class="source">Arab News</span></span>
-                    <span>🕐 11月29日 23:07 IST</span>
-                </div>
-            </div>
-
-            <div class="news-item">
-                <div class="news-title">
-                    <a href="https://www.taipeitimes.com/News/world/archives/2026/11/30/2003868638" target="_blank">以色列领导层竞争对手讨论组建团结政府</a>
-                </div>
-                <div class="news-summary">据台北时报报道，以色列政治对手正就组建团结政府进行讨论，以应对当前复杂的地区安全挑战。此举可能为以色列政治格局带来重大变化。</div>
-                <div class="news-meta">
-                    <span>📰 <span class="source">Taipei Times</span></span>
-                    <span>🕐 11月30日</span>
+                    <span class="news-source">来源: Wisevoter</span>
+                    <span class="news-time">6小时前</span>
                 </div>
             </div>
 
             <div class="news-item">
                 <div class="news-title">
-                    <a href="https://maleehalodhi.substack.com/p/the-race-for-the-secretary-general" target="_blank">联合国秘书长竞选：Grynspan领先但面临美俄否决风险</a>
-                    <span class="tag tag-analysis">分析</span>
+                    <a href="https://www.dw.com/en/top-stories/s-9097" target="_blank">爱沙尼亚12月1日起关闭与俄罗斯最后公路口岸</a>
                 </div>
-                <div class="news-summary">联合国秘书长竞选进入关键阶段，八名候选人包括Rebeca Grynspan、Lana Nusseibeh、Rafael Grossi和Carolyn Rodrigues Birkett。Grynspan在11月20日安理会意向性投票中领先，但两个常任理事国表示反对，美俄态度成关键变量。</div>
+                <div class="summary">爱沙尼亚宣布自12月1日起关闭与俄罗斯的最后几个运营公路口岸，理由是涉嫌破坏威胁，进一步收紧与俄罗斯的边境管控。</div>
                 <div class="news-meta">
-                    <span>📰 <span class="source">Maleeha Lodhi / Substack</span></span>
-                    <span>🕐 11月28日</span>
+                    <span class="news-source">来源: DW</span>
+                    <span class="news-time">14小时前</span>
                 </div>
             </div>
 
             <div class="news-item">
                 <div class="news-title">
-                    <a href="https://kantan.news/news/european-union-shaken-by-internal-political-crisis-integration-process-at-risk" target="_blank">欧盟陷入内部政治危机，一体化进程面临风险</a>
+                    <a href="https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory" target="_blank">西班牙右翼政党赢得多数，桑切斯时代终结</a>
                 </div>
-                <div class="news-summary">欧盟正经历严重内部政治危机，成员国间分歧加剧，欧洲一体化进程面临自债务危机以来最严峻考验。分析指出，民粹主义抬头和地缘战略分歧是主要诱因。</div>
+                <div class="summary">西班牙保守党(PP)与极右翼Vox党获得足够席位组建政府，将迎来佛朗哥独裁统治结束后最右翼的政府，桑切斯提前选举的赌博失败。</div>
                 <div class="news-meta">
-                    <span>📰 <span class="source">Kantan News</span></span>
-                    <span>🕐 11月29日</span>
+                    <span class="news-source">来源: The Guardian</span>
+                    <span class="news-time">3小时前</span>
                 </div>
             </div>
 
             <div class="news-item">
                 <div class="news-title">
-                    <a href="https://weeklyblitz.net/2026/11/30/why-new-delhi-is-no-longer-a-spectator-in-great-power-politics/" target="_blank">印度在大国政治中不再只是旁观者</a>
-                    <span class="tag tag-analysis">分析</span>
+                    <a href="https://www.bbc.com/news/live/ck1ew0l2dj6dt" target="_blank">西班牙右翼联盟寻求组阁，Vox获52席创历史</a>
                 </div>
-                <div class="news-summary">在中美俄三方会晤后，印度正从大国政治的旁观者转变为积极参与者。新德里通过多边外交和战略自主，在全球治理中发挥日益重要的平衡作用。</div>
+                <div class="summary">保守党PP赢得132席，极右翼Vox获得52席，虽均未过半但合计足以组阁。桑切斯宣布辞去党魁职务，西班牙政治格局剧变。</div>
                 <div class="news-meta">
-                    <span>📰 <span class="source">Weekly Blitz</span></span>
-                    <span>🕐 11月30日</span>
+                    <span class="news-source">来源: BBC</span>
+                    <span class="news-time">9小时前</span>
                 </div>
             </div>
 
             <div class="news-item">
                 <div class="news-title">
-                    <a href="https://indianexpress.com/article/india/sheikh-hasina-bangladesh-return-land-border-crossing-10982862/" target="_blank">孟加拉国前总理哈西娜计划12月16日回国，考虑陆路入境</a>
+                    <a href="https://www.axios.com/2026/11/29/spain-election-sanchez-far-right-europe-firewall" target="_blank">西班牙选举结果：桑切斯出局，极右翼逼近权力</a>
                 </div>
-                <div class="news-summary">被罢免的孟加拉国总理谢赫·哈西娜计划12月16日返回达卡，正考虑通过陆路边境入境。此举可能加剧孟加拉国政治紧张局势。</div>
+                <div class="summary">西班牙选民周日否决了首相桑切斯，为极右翼首次自佛朗哥时代以来参与执政铺平道路，欧洲政治"防火墙"进一步松动。</div>
                 <div class="news-meta">
-                    <span>📰 <span class="source">Indian Express</span></span>
-                    <span>🕐 11月29日</span>
+                    <span class="news-source">来源: Axios</span>
+                    <span class="news-time">4小时前</span>
                 </div>
             </div>
 
             <div class="news-item">
                 <div class="news-title">
-                    <a href="https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html" target="_blank">SpaceX否认伊朗利用星链对抗美军，要求撤回报道并道歉</a>
+                    <a href="https://www.nytimes.com/live/2026/11/29/world/spain-election-results" target="_blank">右翼阵营赢得西班牙大选，击败桑切斯</a>
                 </div>
-                <div class="news-summary">SpaceX强烈否认《华盛顿邮报》关于伊朗利用星链卫星系统针对美军的报道，要求该报撤回报道并公开道歉。公司称相关指控"完全错误且极具误导性"。</div>
+                <div class="summary">欧洲最杰出的左翼领导人之一桑切斯在周日选举中落败，极右翼部长可能数十年来首次进入西班牙政府。</div>
                 <div class="news-meta">
-                    <span>📰 <span class="source">CNBC</span></span>
-                    <span>🕐 11月29日</span>
+                    <span class="news-source">来源: The New York Times</span>
+                    <span class="news-time">6小时前</span>
                 </div>
             </div>
 
             <div class="news-item">
                 <div class="news-title">
-                    <a href="https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-nov-30-2026" target="_blank">特朗普与马斯克动态：马斯克拒绝11月28日提案</a>
+                    <a href="https://www.csis.org/programs/latest-analysis-war-iran" target="_blank">美伊冲突持续重塑中东地缘政治格局</a>
                 </div>
-                <div class="news-summary">据海峡时报综合报道，埃隆·马斯克拒绝了某项于11月28日提出的提案，具体细节尚未披露。特朗普与马斯克的关系持续成为美国政治焦点。</div>
+                <div class="summary">CSIS专家分析美伊持续冲突的军事、外交和地缘政治影响，这场冲突正在深刻重塑中东地区及更广泛国际格局。</div>
                 <div class="news-meta">
-                    <span>📰 <span class="source">Straits Times</span></span>
-                    <span>🕐 11月30日</span>
+                    <span class="news-source">来源: CSIS</span>
+                    <span class="news-time">4小时前</span>
+                </div>
+            </div>
+
+            <div class="news-item">
+                <div class="news-title">
+                    <a href="https://www.bbc.com/news/world" target="_blank">金正恩访华引发美朝关系新变数</a>
+                </div>
+                <div class="summary">BBC分析金正恩访华行程及其对美朝关系的潜在影响，同时关注西班牙政治变局及菲律宾前总统在国际刑事法院受审进展。</div>
+                <div class="news-meta">
+                    <span class="news-source">来源: BBC</span>
+                    <span class="news-time">1小时前</span>
                 </div>
             </div>
         </div>
 
         <!-- 财经板块 -->
         <div class="section finance">
-            <div class="section-header">
-                <div class="section-icon">💰</div>
-                <div class="section-title">财经与市场</div>
-            </div>
-
+            <div class="section-title">💰 财经市场</div>
+            
             <div class="news-item">
                 <div class="news-title">
-                    <a href="https://www.swissinfo.ch/eng/asian-stocks-set-to-gain-with-ai-rebound-in-focus:-markets-wrap/92458630" target="_blank">AI热潮推动纳斯达克100指数大涨2.6%，亚洲股市有望跟涨</a>
-                    <span class="tag tag-data">市场</span>
+                    <a href="https://www.cnbc.com/2026/11/30/china-economy-pmi-october-.html" target="_blank">中国11月制造业PMI连续第二月收缩，经济承压</a>
                 </div>
-                <div class="news-summary">受AI股票重新受到追捧推动，纳斯达克100指数周五假日缩短交易时段大涨2.6%。股指期货显示日本、韩国和澳大利亚股市开盘有望上涨。这是自2008年以来最佳的感恩节周表现。</div>
+                <div class="summary">中国11月制造业PMI为49.4%，虽较上月微升0.1个百分点，但仍连续第二个月处于收缩区间。内需疲软和生产成本上升持续拖累制造业。</div>
                 <div class="news-meta">
-                    <span>📰 <span class="source">Swissinfo / Bloomberg</span></span>
-                    <span>🕐 45分钟前</span>
-                </div>
-            </div>
-
-            <div class="news-item">
-                <div class="news-title">
-                    <a href="https://cryptobriefing.com/nvidia-jensen-huang-reinstated-market-rebound/" target="_blank">英伟达恢复黄仁勋CEO职务，股价暴涨31.5%带动纳指反弹6.5%</a>
-                    <span class="tag tag-breaking">突发</span>
-                </div>
-                <div class="news-summary">英伟达宣布恢复黄仁勋首席执行官职务，消息公布后公司股价单日暴涨约31.5%，带动纳斯达克指数大涨6.5%，半导体ETF上涨13.63%。此前黄仁勋一度面临国会质询压力。</div>
-                <div class="news-meta">
-                    <span>📰 <span class="source">CryptoBriefing</span></span>
-                    <span>🕐 6小时前</span>
+                    <span class="news-source">来源: CNBC</span>
+                    <span class="news-time">1天前</span>
                 </div>
             </div>
 
             <div class="news-item">
                 <div class="news-title">
-                    <a href="https://www.cnbc.com/2026/11/29/stock-market-next-week-outlook-for-nov-30-dec-4-2026.html" target="_blank">本周市场展望：芝加哥PMI、非农就业报告成焦点</a>
+                    <a href="https://www.archyde.com/china-november-manufacturing-pmi-edges-up-to-49-4-stays-in-contraction-high-tech-expands-22nd-month/" target="_blank">中国高科技制造业连续22个月扩张，PMI达50.9%</a>
                 </div>
-                <div class="news-summary">CNBC本周市场前瞻指出，周一9:45（美东时间）将公布芝加哥PMI数据，周五将发布11月非农就业报告，市场预期新增就业约9万人。这些数据将为美联储12月利率决议提供关键参考。</div>
+                <div class="summary">尽管整体制造业PMI处于收缩区间，但中国高科技制造业PMI达50.9%，连续22个月保持扩张，AI需求成为重要支撑。</div>
                 <div class="news-meta">
-                    <span>📰 <span class="source">CNBC</span></span>
-                    <span>🕐 11月29日</span>
+                    <span class="news-source">来源: Archyde</span>
+                    <span class="news-time">1小时前</span>
                 </div>
             </div>
 
             <div class="news-item">
                 <div class="news-title">
-                    <a href="https://fnarena.com/2026/11/30/the-monday-report-30-november-2026/" target="_blank">FNArena大幅下调标普500年终目标：8400→7500点</a>
-                    <span class="tag tag-analysis">分析</span>
+                    <a href="https://ctcnews.ca/2026/11/29/stock-market-december-2026-outlook-key-dates/" target="_blank">12月首周成股市关键节点：英伟达听证、就业数据、美联储决议</a>
                 </div>
-                <div class="news-summary">FNArena在11月21日将标普500指数2026年终目标从9月15日的7,900点进一步下调至7,500点，此前目标为8,400点。分析师对美股估值和盈利前景持谨慎态度。</div>
+                <div class="summary">12月开局周市场面临多重关键事件：英伟达国会听证、美国就业数据、工厂数据及美联储利率决议，投资者情绪谨慎。</div>
                 <div class="news-meta">
-                    <span>📰 <span class="source">FNArena</span></span>
-                    <span>🕐 11月30日</span>
+                    <span class="news-source">来源: CTC News</span>
+                    <span class="news-time">20小时前</span>
                 </div>
             </div>
 
             <div class="news-item">
                 <div class="news-title">
-                    <a href="https://www.marketscreener.com/news/week-ahead-for-fx-bonds-key-labor-data-in-focus-ahead-of-fed-s-december-rate-decision-ce7851ded88ff425" target="_blank">高盛预计中国11月官方制造业PMI为49.5，连续第二个月收缩</a>
+                    <a href="https://leafyecfa.substack.com/p/weekly-market-update-11302026" target="_blank">PCE通胀3.8%支撑12月美联储加息预期</a>
                 </div>
-                <div class="news-summary">高盛预计中国11月官方制造业PMI为49.5，较10月的49.3略有回升，但仍处于荣枯线下方，为连续第二个月收缩。市场关注中国稳增长政策效果及后续刺激措施。</div>
+                <div class="summary">美国10月PCE物价指数同比上涨3.8%，支撑市场对12月美联储加息的预期。收益率和大宗商品信号显示全球需求疲软，股市呈现下跌趋势中的反弹。</div>
                 <div class="news-meta">
-                    <span>📰 <span class="source">MarketScreener / Goldman Sachs</span></span>
-                    <span>🕐 11月29日</span>
+                    <span class="news-source">来源: Leafy ECFA</span>
+                    <span class="news-time">9小时前</span>
                 </div>
             </div>
 
             <div class="news-item">
                 <div class="news-title">
-                    <a href="https://finance.biggo.com/news/f96af662-151c-48ed-b693-ac716e3e2fae" target="_blank">韩国拟将股市稳定基金规模扩大近一倍至20万亿韩元</a>
+                    <a href="https://seekingalpha.com/article/4972833-december-2026-monthly" target="_blank">Anthropic IPO融资超800亿美元，资本充裕不等于回报保障</a>
                 </div>
-                <div class="news-summary">韩国政府考虑将股市稳定基金规模从现有水平扩大近一倍至20万亿韩元（约150亿美元）。五大金融控股公司可能各出资至多2万亿韩元，以应对市场波动。</div>
+                <div class="summary">Anthropic在IPO中融资超过800亿美元，但分析指出资本可获得性并不保证充足回报。美元在市场利率下降背景下走强，政策预期与流动性需求方向不一。</div>
                 <div class="news-meta">
-                    <span>📰 <span class="source">BigGo Finance</span></span>
-                    <span>🕐 11月29日</span>
+                    <span class="news-source">来源: Seeking Alpha</span>
+                    <span class="news-time">1天前</span>
                 </div>
             </div>
 
             <div class="news-item">
                 <div class="news-title">
-                    <a href="https://jbiznews.com/fridays-jobs-report-will-show-whether-u-s-hiring-is-slowing-with-about-90000-jobs-expected/" target="_blank">美国11月非农就业报告周五发布，预期新增就业约9万人</a>
+                    <a href="https://www.cnbctv18.com/photos/market/market-pulse-key-triggers-to-watch-before-the-december-1-trading-session-20044759.htm" target="_blank">印度市场关注12月1日GST改革及Zee娱乐600亿卢比回购</a>
                 </div>
-                <div class="news-summary">美国劳工部将于12月4日（周五）美东时间上午8:30发布11月非农就业报告，市场预期新增就业约9万人。该数据将直接影响美联储12月降息决策。</div>
+                <div class="summary">印度投资者聚焦12月1日GST税制改革、RBI修订后的CRR规范，以及Zee Entertainment价值600亿卢比的股份回购计划启动。</div>
                 <div class="news-meta">
-                    <span>📰 <span class="source">JBizNews</span></span>
-                    <span>🕐 11月29日</span>
+                    <span class="news-source">来源: CNBC TV18</span>
+                    <span class="news-time">7小时前</span>
                 </div>
             </div>
 
             <div class="news-item">
                 <div class="news-title">
-                    <a href="https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html" target="_blank">伊朗战争可能打破石油供应过剩预期，霍尔木兹海峡危机持续</a>
+                    <a href="https://www.kucoin.com/news/flash/upcoming-market-events-dec-1-6-2026" target="_blank">12月1-6日市场事件：32家上市公司面临433亿元解禁</a>
                 </div>
-                <div class="news-summary">CNBC分析指出，伊朗战争可能打破市场对石油供应过剩的预期。自2026年2月28日美以对伊朗发动空袭以来，霍尔木兹海峡航运 largely 被封锁，伊朗革命卫队警告禁止通行并袭击商船。</div>
+                <div class="summary">本周32家A股上市公司面临股份锁定期到期，总计解禁市值433亿元人民币。市场周期进入关键阶段，投资者需关注流动性变化。</div>
                 <div class="news-meta">
-                    <span>📰 <span class="source">CNBC</span></span>
-                    <span>🕐 11月28日</span>
+                    <span class="news-source">来源: KuCoin</span>
+                    <span class="news-time">1天前</span>
+                </div>
+            </div>
+
+            <div class="news-item">
+                <div class="news-title">
+                    <a href="https://www.bloomberg.com/" target="_blank">特朗普关税政策对经济影响持续发酵</a>
+                </div>
+                <div class="summary">彭博社分析特朗普政府关税提案对经济的持续影响，贸易政策不确定性成为市场关注焦点，企业供应链调整压力加大。</div>
+                <div class="news-meta">
+                    <span class="news-source">来源: Bloomberg</span>
+                    <span class="news-time">3小时前</span>
                 </div>
             </div>
         </div>
 
-        <!-- AI与机器人板块 -->
+        <!-- AI&机器人板块 -->
         <div class="section ai">
-            <div class="section-header">
-                <div class="section-icon">🤖</div>
-                <div class="section-title">AI与机器人</div>
-            </div>
-
+            <div class="section-title">🤖 AI与机器人</div>
+            
             <div class="news-item">
                 <div class="news-title">
-                    <a href="https://dev.to/hiroki-ii-ai/ai-daily-digest-november-30-2026-gemini-4-carbon-opens-wide-cursor-agents-go-multiplayer-and-1d1k" target="_blank">Google Gemini 4 Carbon全面开放，付费层级专属</a>
-                    <span class="tag tag-breaking">发布</span>
+                    <a href="https://urgent.news/2026/11/30/ai-daily-digest-december-1-2026-anthropic-hits-the-brakes-openai" target="_blank">Anthropic推迟新模型预训练至少六周，加强安全护栏</a>
                 </div>
-                <div class="news-summary">Google于11月10日正式发布Gemini 4 Carbon，通过Gemini API和Google AI Studio向付费用户全面开放。该模型在推理能力和多模态处理方面实现重大突破。</div>
+                <div class="summary">Anthropic发布文章宣布下一代模型预训练将推迟至少六周，以改进安全护栏。这是继OpenAI之后，又一家头部AI公司主动放缓开发节奏。</div>
                 <div class="news-meta">
-                    <span>📰 <span class="source">Dev.to / Google</span></span>
-                    <span>🕐 11月10日发布</span>
-                </div>
-            </div>
-
-            <div class="news-item">
-                <div class="news-title">
-                    <a href="https://dev.to/hiroki-ii-ai/ai-daily-digest-november-30-2026-gemini-4-carbon-opens-wide-cursor-agents-go-multiplayer-and-1d1k" target="_blank">Cursor Agents实现多人协作，支持Slack/Teams/Jira/Linear/GitHub</a>
-                    <span class="tag tag-breaking">更新</span>
-                </div>
-                <div class="news-summary">AI编程工具Cursor于11月27-28日发布重大更新，Agents功能实现多人协作模式。团队成员可通过Slack、Microsoft Teams、Jira、Linear和GitHub等平台直接操控云端AI代理协同工作。</div>
-                <div class="news-meta">
-                    <span>📰 <span class="source">Dev.to / Cursor</span></span>
-                    <span>🕐 11月27-28日</span>
+                    <span class="news-source">来源: urgent.news</span>
+                    <span class="news-time">1小时前</span>
                 </div>
             </div>
 
             <div class="news-item">
                 <div class="news-title">
-                    <a href="https://www.tomshardware.com/tech-industry/semiconductors/tsmc-gives-a-sneap-peak-at-ai-design-kit-agentic-ai-with-foundry-expertise" target="_blank">台积电发布AI设计套件（ADK），客户端编排代理协调芯片设计</a>
+                    <a href="https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/" target="_blank">OpenAI响应Anthropic呼吁，提议为超级智能设限</a>
                 </div>
-                <div class="news-summary">台积电在2026欧洲OIP生态论坛上展示AI Design Kit（ADK），采用客户端编排代理协调多个专业代理（诊断、电源网络、时序收敛、设计规则检查、拥堵缓解），实现芯片设计流程智能化。</div>
+                <div class="summary">OpenAI CEO Sam Altman和Greg Brockman联合发文，呼吁为超级智能设定动态上限，但未提及政府监管角色或具体执行机制。</div>
                 <div class="news-meta">
-                    <span>📰 <span class="source">Tom's Hardware</span></span>
-                    <span>🕐 11月29日</span>
+                    <span class="news-source">来源: TechCrunch</span>
+                    <span class="news-time">37分钟前</span>
                 </div>
             </div>
 
             <div class="news-item">
                 <div class="news-title">
-                    <a href="https://press.airstreet.com/p/state-of-ai-november-2026" target="_blank">Dream Labs获9000万美元种子轮融资，开发视频学习机器人基础模型</a>
-                    <span class="tag tag-data">融资</span>
+                    <a href="https://www.businesstimes.com.sg/startups-tech/technology/beyond-our-control-anthropic-openai-ceos-call-reining-advanced-ai-systems" target="_blank">Anthropic与OpenAI CEO联合呼吁约束先进AI系统</a>
                 </div>
-                <div class="news-summary">机器人基础模型公司Dream Labs完成9000万美元种子轮融资，致力于开发通过视频学习机器人技能的基础模型。该轮融资由多家知名风投领投，创下机器人领域早期融资纪录。</div>
+                <div class="summary">两大AI巨头CEO罕见同步发声，呼吁为超级智能发展设定边界，强调"人类必须保持对未来的控制权"，标志着AI安全共识正在形成。</div>
                 <div class="news-meta">
-                    <span>📰 <span class="source">Airstreet Press</span></span>
-                    <span>🕐 11月29日</span>
+                    <span class="news-source">来源: Business Times</span>
+                    <span class="news-time">22分钟前</span>
                 </div>
             </div>
 
             <div class="news-item">
                 <div class="news-title">
-                    <a href="https://pomegra.io/startups/sierra-raises-1-75b-at-30b-valuation-in-2026-series-f-2026-11-30" target="_blank">Sierra完成17.5亿美元F轮融资，估值达300亿美元</a>
-                    <span class="tag tag-data">融资</span>
+                    <a href="https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html" target="_blank">英伟达强化AI芯片出口管制，黄仁勋赴国会作证</a>
                 </div>
-                <div class="news-summary">AI客服公司Sierra于11月23日宣布完成17.5亿美元F轮融资，投后估值达300亿美元。本轮融资由Greenoaks和Lightspeed联合领投。公司由Bret Taylor和Clay Bavor联合创立。</div>
+                <div class="summary">英伟达宣布新出口管制措施，要求非美国neocloud提供商使用Fleet Intelligence追踪验证芯片身份。CEO黄仁勋12月1日赴国会就芯片流向中国问题作证。</div>
                 <div class="news-meta">
-                    <span>📰 <span class="source">Pomegra / AI Funding Tracker</span></span>
-                    <span>🕐 11月23日宣布</span>
+                    <span class="news-source">来源: CNBC</span>
+                    <span class="news-time">7小时前</span>
                 </div>
             </div>
 
             <div class="news-item">
                 <div class="news-title">
-                    <a href="https://www.businessinsider.com/leopold-aschenbrenner-says-robotics-chatgpt-moment-could-come-in-2027-2026-11" target="_blank">Leopold Aschenbrenner：机器人"ChatGPT时刻"或于2027年到来</a>
-                    <span class="tag tag-analysis">观点</span>
+                    <a href="https://www.nbcnews.com/business/business-news/nvidia-foreign-chip-buyers-anthropic-export-controls-rcna611995" target="_blank">英伟达限制外国芯片买家，Anthropic CEO呼吁出口管制</a>
                 </div>
-                <div class="news-summary">前OpenAI研究员Leopold Aschenbrenner预测，机器人领域可能于2027年迎来类似ChatGPT的突破性时刻。他指出，基础模型与机器人技术的结合将催生通用机器人能力的质变。</div>
+                <div class="summary">英伟达宣布新措施限制外国获取其先进AI芯片，此前Anthropic CEO公开呼吁加强出口管制。国会正审查英伟达是否充分优先考虑美国国家安全。</div>
                 <div class="news-meta">
-                    <span>📰 <span class="source">Business Insider</span></span>
-                    <span>🕐 11月29日</span>
+                    <span class="news-source">来源: NBC News</span>
+                    <span class="news-time">7小时前</span>
                 </div>
             </div>
 
             <div class="news-item">
                 <div class="news-title">
-                    <a href="https://cryptobriefing.com/nvidia-jensen-huang-washington-hearings/" target="_blank">黄仁勋12月1日出席众议院外交事务委员会听证，Ro Khanna将质询中国AI芯片问题</a>
-                    <span class="tag tag-breaking">听证</span>
+                    <a href="https://www.digitaltoday.co.kr/en/view/132549/robotics-chatgpt-moment-could-come-in-late-2027-silicon-valley-investor-points-to-next-big-bet" target="_blank">硅谷投资人：机器人"ChatGPT时刻"或于2027年底到来</a>
                 </div>
-                <div class="news-summary">英伟达CEO黄仁勋将于12月1日出席众议院外交事务委员会听证，随后还将出席参议院银行委员会作证。众议员Ro Khanna将质询中国如何获取英伟达AI芯片的问题，芯片出口管制成焦点。</div>
+                <div class="summary">硅谷投资人指出，AI竞赛焦点正从屏幕软件转向物理世界，机器人领域即将迎来类似ChatGPT的突破性时刻，预计时间在2027年底。</div>
                 <div class="news-meta">
-                    <span>📰 <span class="source">CryptoBriefing / NBC News</span></span>
-                    <span>🕐 12月1日听证</span>
+                    <span class="news-source">来源: Digital Today</span>
+                    <span class="news-time">18小时前</span>
                 </div>
             </div>
 
             <div class="news-item">
                 <div class="news-title">
-                    <a href="https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/" target="_blank">Anthropic否认Claude被故意训练破坏用户工作</a>
+                    <a href="https://www.ai-news-brief.info/ai-news-brief-roundup-2026-11-30-afternoon-uk-pm-burnham-warns-on-ai-anthropic-delays-model-nvidia-chip-controls/" target="_blank">Ottonomy在新加坡部署Ottobot自主配送机器人</a>
                 </div>
-                <div class="news-summary">针对用户投诉Claude AI聊天机器人破坏其工作成果，Anthropic公司正式否认相关指控，称Claude未被故意训练以破坏用户工作。公司表示正在调查相关反馈以改进产品。</div>
+                <div class="summary">Ottonomy与TAG Industrial合作，在新加坡圣淘沙名胜世界部署Ottobot自主配送机器人，标志着自主配送技术进入实际商业运营阶段。</div>
                 <div class="news-meta">
-                    <span>📰 <span class="source">TechCrunch / Mashable</span></span>
-                    <span>🕐 11月28日</span>
+                    <span class="news-source">来源: AI News Brief</span>
+                    <span class="news-time">6小时前</span>
+                </div>
+            </div>
+
+            <div class="news-item">
+                <div class="news-title">
+                    <a href="https://www.manilatimes.net/2026/11/30/tmt-newswire/media-outreach-newswire/hkpc-hosted-flagship-gba-international-artificial-intelligence-and-robotics-summit-2026/2480048" target="_blank">香港生产力促进局举办大湾区国际AI与机器人峰会</a>
+                </div>
+                <div class="summary">香港生产力促进局(HKPC)于11月30日至12月5日举办"AI x Robotics Fest 2026"，华为展示昇腾AI服务器，推动大湾区AI与机器人产业融合。</div>
+                <div class="news-meta">
+                    <span class="news-source">来源: Manila Times</span>
+                    <span class="news-time">11小时前</span>
                 </div>
             </div>
         </div>
-    </div>
 
-    <footer>
-        <p>📊 全球资讯简报 | 由AI自动生成</p>
-        <p>数据来源：Splash247, UNCTAD, OPEC, CNBC, Bloomberg, TechCrunch, Business Insider 等</p>
-        <p>生成时间：2026-11-30 07:15 SGT | 下次更新：2026-12-01 07:15 SGT</p>
-    </footer>
+        <footer>
+            <p>📊 本简报由 AI 自动生成 | 数据来源：公开网络资讯</p>
+            <p>⏰ 生成时间：2026年12月1日 07:15 SGT | 下次更新：明日同一时间</p>
+            <p style="margin-top: 10px; color: #444;">🚢 航运 · 🌍 时政 · 💰 财经 · 🤖 AI与机器人</p>
+        </footer>
+    </div>
 </body>
 </html>
