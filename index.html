@@ -3,429 +3,394 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>全球资讯简报 - 2026年12月8日</title>
+    <title>全球资讯简报 | 2026年12月9日</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #eee;
             min-height: 100vh;
-            padding: 20px;
+            line-height: 1.6;
         }
-        .container {
-            max-width: 900px;
-            margin: 0 auto;
-            background: #fff;
-            border-radius: 16px;
-            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
-            overflow: hidden;
-        }
-        .header {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: #fff;
-            padding: 40px;
+        .container { max-width: 900px; margin: 0 auto; padding: 20px; }
+        header {
             text-align: center;
+            padding: 40px 20px;
+            background: rgba(255,255,255,0.05);
+            border-radius: 16px;
+            margin-bottom: 30px;
+            border: 1px solid rgba(255,255,255,0.1);
         }
-        .header h1 { font-size: 2.5em; margin-bottom: 10px; font-weight: 700; }
-        .header .date { font-size: 1.2em; opacity: 0.9; }
-        .header .time { font-size: 0.95em; opacity: 0.75; margin-top: 8px; }
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            background: linear-gradient(90deg, #00d9ff, #00ff88);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .date-badge {
+            display: inline-block;
+            background: rgba(0,217,255,0.2);
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-size: 1.1em;
+            color: #00d9ff;
+            border: 1px solid rgba(0,217,255,0.3);
+        }
         .section {
-            padding: 30px 40px;
-            border-bottom: 1px solid #eee;
+            background: rgba(255,255,255,0.03);
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-left: 4px solid;
         }
-        .section:last-child { border-bottom: none; }
+        .section-shipping { border-left-color: #00d9ff; }
+        .section-politics { border-left-color: #ff6b6b; }
+        .section-finance { border-left-color: #ffd93d; }
+        .section-ai { border-left-color: #00ff88; }
         .section-title {
-            font-size: 1.5em;
-            color: #333;
+            font-size: 1.4em;
             margin-bottom: 20px;
-            padding-bottom: 12px;
-            border-bottom: 3px solid #667eea;
             display: flex;
             align-items: center;
             gap: 10px;
         }
+        .section-shipping .section-title { color: #00d9ff; }
+        .section-politics .section-title { color: #ff6b6b; }
+        .section-finance .section-title { color: #ffd93d; }
+        .section-ai .section-title { color: #00ff88; }
         .news-item {
-            padding: 16px 0;
-            border-bottom: 1px solid #f0f0f0;
+            background: rgba(255,255,255,0.05);
+            padding: 15px 20px;
+            margin-bottom: 12px;
+            border-radius: 8px;
+            transition: transform 0.2s, background 0.2s;
         }
-        .news-item:last-child { border-bottom: none; }
+        .news-item:hover {
+            transform: translateX(5px);
+            background: rgba(255,255,255,0.08);
+        }
         .news-title {
-            font-size: 1.05em;
-            color: #222;
             font-weight: 600;
-            line-height: 1.5;
-            margin-bottom: 6px;
+            margin-bottom: 8px;
+            font-size: 1.05em;
         }
+        .news-title a {
+            color: #fff;
+            text-decoration: none;
+        }
+        .news-title a:hover { color: #00d9ff; }
         .news-meta {
             font-size: 0.85em;
             color: #888;
             display: flex;
+            gap: 15px;
             flex-wrap: wrap;
-            gap: 12px;
         }
-        .news-meta a {
-            color: #667eea;
-            text-decoration: none;
-        }
-        .news-meta a:hover { text-decoration: underline; }
-        .tag {
-            display: inline-block;
-            padding: 2px 8px;
-            border-radius: 4px;
-            font-size: 0.75em;
-            font-weight: 600;
-        }
-        .tag-shipping { background: #e3f2fd; color: #1565c0; }
-        .tag-politics { background: #fce4ec; color: #c62828; }
-        .tag-finance { background: #e8f5e9; color: #2e7d32; }
-        .tag-ai { background: #f3e5f5; color: #6a1b9a; }
-        .footer {
-            background: #f8f9fa;
-            padding: 20px 40px;
+        .news-source { color: #00d9ff; }
+        .news-time { color: #666; }
+        footer {
             text-align: center;
-            color: #999;
-            font-size: 0.85em;
-        }
-        .summary {
-            background: #f8f9fa;
-            border-radius: 8px;
-            padding: 16px;
-            margin-bottom: 16px;
+            padding: 30px;
+            color: #666;
             font-size: 0.9em;
-            color: #555;
-            line-height: 1.6;
+        }
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 15px;
+            flex-wrap: wrap;
+        }
+        .stat-item {
+            text-align: center;
+        }
+        .stat-number {
+            font-size: 1.5em;
+            font-weight: bold;
+            color: #00d9ff;
         }
         @media (max-width: 600px) {
-            .header h1 { font-size: 1.8em; }
-            .section { padding: 20px; }
-            .header { padding: 30px 20px; }
+            header h1 { font-size: 1.8em; }
+            .section-title { font-size: 1.2em; }
         }
     </style>
 </head>
 <body>
     <div class="container">
-        <div class="header">
-            <h1>🌍 全球资讯简报</h1>
-            <div class="date">2026年12月8日 星期二</div>
-            <div class="time">SGT 07:15 | UTC 2026-12-07 23:15</div>
-        </div>
+        <header>
+            <h1>🌐 全球资讯简报</h1>
+            <div class="date-badge">📅 2026年12月9日 星期三 | 新加坡时间 07:15</div>
+            <div class="stats">
+                <div class="stat-item">
+                    <div class="stat-number">24</div>
+                    <div>新闻条目</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">4</div>
+                    <div>板块分类</div>
+                </div>
+            </div>
+        </header>
 
         <!-- 航运板块 -->
-        <div class="section">
-            <div class="section-title">🚢 航运海事</div>
-            <div class="summary">中东局势持续紧张，霍尔木兹海峡油轮遇袭事件频发；全球海运量停滞但贸易额创历史新高；IMO航运排放规则推迟至2027年。</div>
-
+        <div class="section section-shipping">
+            <div class="section-title">🚢 航运物流</div>
+            
             <div class="news-item">
-                <div class="news-title">1. 海运量停滞：全球贸易额创历史新高但集装箱运输增速放缓至3.3%</div>
+                <div class="news-title"><a href="https://www.financialexpress.com/world-news/us-news/us-sanctions-global-shipping-network-accused-of-moving-millions-of-dollars-in-iranian-oil/4404716/" target="_blank">美国对涉嫌运输伊朗石油的全球航运网络实施制裁</a></div>
                 <div class="news-meta">
-                    <span>来源: Seatrade Maritime</span>
-                    <a href="https://www.seatrade-maritime.com/containers/seaborne-volumes-stagnant-as-global-trade-hits-record-value" target="_blank">阅读原文</a>
-                    <span>2026-12-07</span>
+                    <span class="news-source">Financial Express</span>
+                    <span class="news-time">6小时前</span>
                 </div>
             </div>
 
             <div class="news-item">
-                <div class="news-title">2. 中东油轮遇袭持续，油价波动下跌</div>
+                <div class="news-title"><a href="https://www.intelligentaudit.com/blog/ia-insights-december-7-2026" target="_blank">国际海事组织取消12月4日会议，净零航运框架投票再度推迟</a></div>
                 <div class="news-meta">
-                    <span>来源: MarineLink</span>
-                    <a href="https://www.marinelink.com/news/oil-prices-slip-middle-east-tanker-544851" target="_blank">阅读原文</a>
-                    <span>2026-12-07</span>
+                    <span class="news-source">Intelligent Audit</span>
+                    <span class="news-time">2天前</span>
                 </div>
             </div>
 
             <div class="news-item">
-                <div class="news-title">3. 韩国造船订单增长26%，但市场份额降至14%</div>
+                <div class="news-title"><a href="https://logistics.substack.com/p/logistics-tech-review-ocean-reliability" target="_blank">Drewry上海-鹿特丹即期运价一周上涨15%至每40英尺集装箱3,994美元</a></div>
                 <div class="news-meta">
-                    <span>来源: EIN Presswire</span>
-                    <a href="https://shipping.einnews.com/" target="_blank">阅读原文</a>
-                    <span>2026-12-05</span>
+                    <span class="news-source">Logistics Tech Review</span>
+                    <span class="news-time">1天前</span>
                 </div>
             </div>
 
             <div class="news-item">
-                <div class="news-title">4. 集装箱船订单簿增至现有船队的50%</div>
+                <div class="news-title"><a href="https://www.timesleader.com/news/1767358/countries-again-delay-decision-on-global-fee-for-shipping-emissions" target="_blank">各国再次推迟对航运排放全球收费的决定</a></div>
                 <div class="news-meta">
-                    <span>来源: Splash247</span>
-                    <a href="https://splash247.com/boxship-orderbook-swells-to-50-of-existing-fleet/" target="_blank">阅读原文</a>
-                    <span>2026-12-07</span>
+                    <span class="news-source">Times Leader</span>
+                    <span class="news-time">1天前</span>
                 </div>
             </div>
 
             <div class="news-item">
-                <div class="news-title">5. Svitzer从中国船厂订购6艘TRAnsverse 3200拖船</div>
+                <div class="news-title"><a href="https://www.shippingandfreightresource.com/trade-moves-7-dec-2026/" target="_blank">富查伊拉和迪巴锚地外多艘油轮遭袭击，霍尔木兹海峡紧张局势升级</a></div>
                 <div class="news-meta">
-                    <span>来源: Seawanderer</span>
-                    <a href="https://seawanderer.org/svitzer-orders-six-more-transverse-3200-tugs-from-chinese-shipyard/" target="_blank">阅读原文</a>
-                    <span>2026-12-07</span>
+                    <span class="news-source">Shipping and Freight Resource</span>
+                    <span class="news-time">2天前</span>
                 </div>
             </div>
 
             <div class="news-item">
-                <div class="news-title">6. 油价下跌：供应恢复超过袭击影响</div>
+                <div class="news-title"><a href="https://media.shipco.com/unctad-forecasts-flat-maritime-trade-growth-in-2026/" target="_blank">UNCTAD预测2026年全球海运贸易量将持平</a></div>
                 <div class="news-meta">
-                    <span>来源: Rigzone</span>
-                    <a href="https://www.rigzone.com/news/wire/oil_falls_as_supply_recovery_outweighs_attacks-07-dec-2026-185258-article/" target="_blank">阅读原文</a>
-                    <span>2026-12-07</span>
+                    <span class="news-source">Shipco Transport</span>
+                    <span class="news-time">1天前</span>
+                </div>
+            </div>
+
+            <div class="news-item">
+                <div class="news-title"><a href="https://splash247.com/boxship-orderbook-swells-to-50-of-existing-fleet/" target="_blank">集装箱船订单量已达现有全球船队运力的50%</a></div>
+                <div class="news-meta">
+                    <span class="news-source">Splash247</span>
+                    <span class="news-time">14小时前</span>
                 </div>
             </div>
         </div>
 
         <!-- 时政板块 -->
-        <div class="section">
-            <div class="section-title">🌐 时政要闻</div>
-            <div class="summary">以色列议会将于7天内就Eisenkot联合政府进行投票；伊朗最高领袖尚未批准核谈判；霍尔木兹海峡油轮遇袭；欧洲多国政局动态。</div>
-
+        <div class="section section-politics">
+            <div class="section-title">🌍 国际时政</div>
+            
             <div class="news-item">
-                <div class="news-title">7. 以色列议会将于7天内投票表决Eisenkot联合政府</div>
+                <div class="news-title"><a href="https://www.npr.org/sections/world/" target="_blank">特朗普政府和平委员会推进哈马斯解除武装计划</a></div>
                 <div class="news-meta">
-                    <span>来源: The Guardian / AP</span>
-                    <a href="https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates" target="_blank">阅读原文</a>
-                    <span>2026-12-07</span>
+                    <span class="news-source">NPR</span>
+                    <span class="news-time">2天前</span>
                 </div>
             </div>
 
             <div class="news-item">
-                <div class="news-title">8. 伊朗最高领袖尚未批准核谈判，霍尔木兹海峡两艘油轮报告事故</div>
+                <div class="news-title"><a href="https://www.politico.com/politics" target="_blank">加拿大自由党翻转保守党席位，对皮埃尔·波利耶夫尔造成新打击</a></div>
                 <div class="news-meta">
-                    <span>来源: Gulf News</span>
-                    <a href="https://gulfnews.com/uae/middle-east-conflict-iran-supreme-leader-yet-to-approve-nuclear-talks-as-two-tankers-report-incidents-in-strait-of-hormuz-1.500773622" target="_blank">阅读原文</a>
-                    <span>2026-12-07</span>
+                    <span class="news-source">POLITICO</span>
+                    <span class="news-time">2天前</span>
                 </div>
             </div>
 
             <div class="news-item">
-                <div class="news-title">9. 伊朗称四艘油轮在霍尔木兹海峡触雷起火</div>
+                <div class="news-title"><a href="https://www.fdd.org/overnight-brief/december-8-2026/" target="_blank">委内瑞拉五名罢工矿工被绑架，反对派领导人遭暴力伏击</a></div>
                 <div class="news-meta">
-                    <span>来源: Khaleej Times</span>
-                    <a href="https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-7-2026" target="_blank">阅读原文</a>
-                    <span>2026-12-07</span>
+                    <span class="news-source">FDD</span>
+                    <span class="news-time">10小时前</span>
                 </div>
             </div>
 
             <div class="news-item">
-                <div class="news-title">10. 美国F-16在霍尔木兹海峡附近被友军误击击落</div>
+                <div class="news-title"><a href="https://www.npr.org/sections/news/" target="_blank">以色列反对派领导人甘茨称已获足够支持组建新政府</a></div>
                 <div class="news-meta">
-                    <span>来源: Al Jazeera / POLITICO</span>
-                    <a href="https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft" target="_blank">阅读原文</a>
-                    <span>2026-12-07</span>
+                    <span class="news-source">NPR</span>
+                    <span class="news-time">1小时前</span>
                 </div>
             </div>
 
             <div class="news-item">
-                <div class="news-title">11. 意大利总理Meloni与法国极右翼领导人Le Pen在罗马会面</div>
+                <div class="news-title"><a href="https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-8th-110016674.html" target="_blank">舒默退出引发参议院继任争夺战，AOC等人考虑参选</a></div>
                 <div class="news-meta">
-                    <span>来源: Reuters / FDD</span>
-                    <a href="https://www.fdd.org/overnight-brief/december-7-2026/" target="_blank">阅读原文</a>
-                    <span>2026-12-07</span>
+                    <span class="news-source">Yahoo News</span>
+                    <span class="news-time">12小时前</span>
                 </div>
             </div>
 
             <div class="news-item">
-                <div class="news-title">12. 德国总理Merz将向大屠杀幸存者表示对反犹主义上升"深感羞耻"</div>
+                <div class="news-title"><a href="https://www.democracynow.org/2026/12/8/headlines" target="_blank">暴雨强风摧毁加沙超过10万顶帐篷，荷兰组织请愿调查微软</a></div>
                 <div class="news-meta">
-                    <span>来源: Just Security</span>
-                    <a href="https://www.justsecurity.org/167115/early-edition-december-7-2026/" target="_blank">阅读原文</a>
-                    <span>2026-12-07</span>
-                </div>
-            </div>
-
-            <div class="news-item">
-                <div class="news-title">13. 马来西亚开始遣返1,400多名缅甸难民</div>
-                <div class="news-meta">
-                    <span>来源: Taipei Times</span>
-                    <a href="https://www.taipeitimes.com/News/world/archives/2026/12/08/2003869099" target="_blank">阅读原文</a>
-                    <span>2026-12-08</span>
-                </div>
-            </div>
-
-            <div class="news-item">
-                <div class="news-title">14. 韩国内政部长提名为贬低新加坡言论道歉</div>
-                <div class="news-meta">
-                    <span>来源: Reuters</span>
-                    <a href="https://www.reuters.com/world/asia-pacific/south-korean-minister-nominee-apologises-derogatory-singapore-remarks-academic-2026-12-07/" target="_blank">阅读原文</a>
-                    <span>2026-12-07</span>
+                    <span class="news-source">Democracy Now!</span>
+                    <span class="news-time">10小时前</span>
                 </div>
             </div>
         </div>
 
         <!-- 财经板块 -->
-        <div class="section">
+        <div class="section section-finance">
             <div class="section-title">💰 财经市场</div>
-            <div class="summary">美联储本周召开12月议息会议，市场普遍预期加息25个基点；美股周一下跌，特斯拉跌超10%，英伟达跌近6%；中国11月出口预计增长30.5%。</div>
-
+            
             <div class="news-item">
-                <div class="news-title">15. 美联储12月议息会议本周召开，市场定价加息25个基点</div>
+                <div class="news-title"><a href="https://www.everhint.com/global-economy-news-december-08-2026-midday-update-last-12-hours-pacific-time/" target="_blank">全球债务创纪录达372万亿美元，单季度激增6万亿美元</a></div>
                 <div class="news-meta">
-                    <span>来源: Saxo Bank / Kiplinger</span>
-                    <a href="https://www.home.saxo/en-mena/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026" target="_blank">阅读原文</a>
-                    <span>2026-12-07</span>
+                    <span class="news-source">Everhint</span>
+                    <span class="news-time">4小时前</span>
                 </div>
             </div>
 
             <div class="news-item">
-                <div class="news-title">16. 美股下跌：特斯拉跌超10%，英伟达跌近6%</div>
+                <div class="news-title"><a href="https://www.reuters.com/world/china/global-markets-global-markets-2026-12-08/" target="_blank">美股震荡收高，英伟达延续跌势，美元在美联储决议前走强</a></div>
                 <div class="news-meta">
-                    <span>来源: CNBC / Bloomberg</span>
-                    <a href="https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html" target="_blank">阅读原文</a>
-                    <span>2026-12-07</span>
+                    <span class="news-source">Reuters</span>
+                    <span class="news-time">6小时前</span>
                 </div>
             </div>
 
             <div class="news-item">
-                <div class="news-title">17. 特斯拉与SpaceX合并谈判破裂，股价暴跌11%</div>
+                <div class="news-title"><a href="https://insightifa.com/market-commentary-december-2026/" target="_blank">美国科技股大幅下跌，凸显AI投资集中风险</a></div>
                 <div class="news-meta">
-                    <span>来源: Bloomberg / The Straits Times</span>
-                    <a href="https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap" target="_blank">阅读原文</a>
-                    <span>2026-12-07</span>
+                    <span class="news-source">Insight IFA</span>
+                    <span class="news-time">12小时前</span>
                 </div>
             </div>
 
             <div class="news-item">
-                <div class="news-title">18. 英伟达延迟提交10-Q文件，股价连续第二天下跌</div>
+                <div class="news-title"><a href="https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html" target="_blank">美联储本周料将加息，但后续行动面临劳动力市场挑战</a></div>
                 <div class="news-meta">
-                    <span>来源: Free Malaysia Today</span>
-                    <a href="https://www.freemalaysiatoday.com/category/business/2026/12/08/wall-street-drops-as-ai-growth-worries-mount-tesla-tumbles" target="_blank">阅读原文</a>
-                    <span>2026-12-08</span>
+                    <span class="news-source">CNBC</span>
+                    <span class="news-time">1天前</span>
                 </div>
             </div>
 
             <div class="news-item">
-                <div class="news-title">19. 中国11月出口预计同比增长30.5%，贸易顺差扩大</div>
+                <div class="news-title"><a href="https://www.home.saxo/en-mena/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026" target="_blank">美国就业意外萎缩，英伟达在美联储加息前推迟财报发布</a></div>
                 <div class="news-meta">
-                    <span>来源: Reuters</span>
-                    <a href="https://www.reuters.com/markets/asia/chinas-exports-seen-extending-solid-momentum-november-2026-12-07/" target="_blank">阅读原文</a>
-                    <span>2026-12-07</span>
+                    <span class="news-source">Saxo Bank</span>
+                    <span class="news-time">2天前</span>
                 </div>
             </div>
 
             <div class="news-item">
-                <div class="news-title">20. 中国承诺推进工业升级，"引领技术革命"以支撑经济</div>
+                <div class="news-title"><a href="https://www.christophe-barraud.com/morning-brief-bitcoins-rebound-remains-fragile-china-vows-to-support-stocks-again-german-factory-orders-unexpectedly-sink-focus-on-ecb-de-cos/" target="_blank">比特币反弹仍显脆弱，中国承诺再次支持股市，德国工厂订单意外下滑</a></div>
                 <div class="news-meta">
-                    <span>来源: Reuters / Investing.com</span>
-                    <a href="https://www.reuters.com/world/chinas-politburo-pledges-proactive-fiscal-policy-2027-2026-12-07/" target="_blank">阅读原文</a>
-                    <span>2026-12-07</span>
+                    <span class="news-source">Christophe Barraud</span>
+                    <span class="news-time">2天前</span>
                 </div>
             </div>
 
             <div class="news-item">
-                <div class="news-title">21. 黄金从两周高位回落，美联储决议前获利回吐</div>
+                <div class="news-title"><a href="https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-08" target="_blank">卡塔尔天然气油轮在霍尔木兹海峡附近遇袭推高油价，日本经济深度收缩打压日元</a></div>
                 <div class="news-meta">
-                    <span>来源: Reuters</span>
-                    <a href="https://www.reuters.com/world/india/gold-retreats-over-two-week-high-fed-decision-focus-2026-12-07/" target="_blank">阅读原文</a>
-                    <span>2026-12-07</span>
+                    <span class="news-source">Babypips</span>
+                    <span class="news-time">34分钟前</span>
                 </div>
             </div>
 
             <div class="news-item">
-                <div class="news-title">22. 日本央行预计12月加息至1.5%，澳洲联储12月8日议息</div>
+                <div class="news-title"><a href="https://www.globalgovernmentfinance.com/oecd-economic-outlook-december-2026-global-fiscal-resilience-deteriorating-improved-growth-outlook/" target="_blank">OECD：全球财政韧性恶化，尽管增长前景有所改善</a></div>
                 <div class="news-meta">
-                    <span>来源: StockNow / Investrade</span>
-                    <a href="https://stocknow.ai/en/breaking-news/wgyywj7kbd9drj7yivduxmoj/newsquawk-daily-asia-pac-opening-news-8th-december-2026" target="_blank">阅读原文</a>
-                    <span>2026-12-08</span>
-                </div>
-            </div>
-
-            <div class="news-item">
-                <div class="news-title">23. 美国股市开启23小时交易时代</div>
-                <div class="news-meta">
-                    <span>来源: Reuters / Yahoo Finance</span>
-                    <a href="https://finance.yahoo.com/markets/stocks/articles/us-stocks-begin-23-hour-023034810.html" target="_blank">阅读原文</a>
-                    <span>2026-12-07</span>
+                    <span class="news-source">Global Government Finance</span>
+                    <span class="news-time">1天前</span>
                 </div>
             </div>
         </div>
 
         <!-- AI&机器人板块 -->
-        <div class="section">
-            <div class="section-title">🤖 AI & 机器人</div>
-            <div class="summary">AI机器人市场预计2030年达193亿美元；AMD收购机器人模拟公司Robotec.ai；OpenAI内部模型推翻4D庞加莱猜想；Google DeepMind机器人达到96%成功率。</div>
-
+        <div class="section section-ai">
+            <div class="section-title">🤖 AI与机器人</div>
+            
             <div class="news-item">
-                <div class="news-title">24. AI机器人市场预计从2025年66.9亿美元增长至2030年193.4亿美元</div>
+                <div class="news-title"><a href="https://www.ai-news-brief.info/ai-news-brief-roundup-2026-12-07-nvidias-china-deal-under-scrutiny-amd-buys-robotec-ai/" target="_blank">AMD收购机器人仿真公司Robotec.ai，英伟达中国交易受审查</a></div>
                 <div class="news-meta">
-                    <span>来源: GlobeNewswire</span>
-                    <a href="https://www.globenewswire.com/news-release/2026/12/07/3416551/28124/en/artificial-intelligence-ai-robots-market-forecast-to-grow-from-6-69-billion-2025-to-19-34-billion-by-2030-profiling-nvidia-fanuc-yaskawa-omron-20-other-key-players.html" target="_blank">阅读原文</a>
-                    <span>2026-12-07</span>
+                    <span class="news-source">AI News Brief</span>
+                    <span class="news-time">1天前</span>
                 </div>
             </div>
 
             <div class="news-item">
-                <div class="news-title">25. AMD收购机器人模拟公司Robotec.ai，加强物理AI布局</div>
+                <div class="news-title"><a href="https://thetechlantis.com/reports/2026-12" target="_blank">马斯克称芯片缺陷导致特斯拉HW3的AI4内存速度仅为八分之一</a></div>
                 <div class="news-meta">
-                    <span>来源: AI News Brief</span>
-                    <a href="https://www.ai-news-brief.info/ai-news-brief-roundup-2026-12-07-nvidias-china-deal-under-scrutiny-amd-buys-robotec-ai/" target="_blank">阅读原文</a>
-                    <span>2026-12-07</span>
+                    <span class="news-source">The Techlantis</span>
+                    <span class="news-time">1天前</span>
                 </div>
             </div>
 
             <div class="news-item">
-                <div class="news-title">26. OpenAI内部模型推翻平滑4D庞加莱猜想，六篇预印本构建"奇异四维球面"</div>
+                <div class="news-title"><a href="https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/" target="_blank">AI机器人数据初创公司Mecka完成1.26亿美元C轮融资，估值达14亿美元</a></div>
                 <div class="news-meta">
-                    <span>来源: AI News Log</span>
-                    <a href="https://www.ainewslog.com/blog/grok-daily-2026-12-06-en/" target="_blank">阅读原文</a>
-                    <span>2026-12-06</span>
+                    <span class="news-source">TechCrunch</span>
+                    <span class="news-time">21分钟前</span>
                 </div>
             </div>
 
             <div class="news-item">
-                <div class="news-title">27. Google DeepMind Gemini Robotics 2.5在奔驰生产线达到96%成功率</div>
+                <div class="news-title"><a href="https://fortune.com/2026/12/08/robots-home-care-amazon-robotics-tye-brady-agility-hurst-brainstorm-ai/" target="_blank">亚马逊机器人首席技术官：希望机器人能帮助居家养老护理</a></div>
                 <div class="news-meta">
-                    <span>来源: REALTECH News</span>
-                    <a href="https://realtechnews.substack.com/p/realtech-news-december-2026" target="_blank">阅读原文</a>
-                    <span>2026-12-06</span>
+                    <span class="news-source">Fortune</span>
+                    <span class="news-time">5小时前</span>
                 </div>
             </div>
 
             <div class="news-item">
-                <div class="news-title">28. 巴黎机器人公司Enchanted Tools进入司法清算</div>
+                <div class="news-title"><a href="https://www.humanoidmegahub.com/news/humanoid-robot-physical-ai-funding-week-of-december-7-2026" target="_blank">物理AI融资本周突破10亿美元，互联网训练工厂机器人获4.5亿美元投资</a></div>
                 <div class="news-meta">
-                    <span>来源: HardTech Reads</span>
-                    <a href="https://hardtechreads.substack.com/p/hardtech-reads-the-ai-and-robotics-fe2" target="_blank">阅读原文</a>
-                    <span>2026-12-06</span>
+                    <span class="news-source">HumanoidMegaHub</span>
+                    <span class="news-time">1天前</span>
                 </div>
             </div>
 
             <div class="news-item">
-                <div class="news-title">29. 日本机器人公司测试老年人护理助手</div>
+                <div class="news-title"><a href="https://que.com/promise-robotics-raises-28-million-to-build-robot-run-home-factories-for-builders-like-d-r-horton-as-spirit-ai-open-sources-a-robot-brain-that-learns-from-a-tenth-of-the-data/" target="_blank">Promise Robotics融资2800万美元建造机器人住宅工厂，Spirit AI开源机器人大脑</a></div>
                 <div class="news-meta">
-                    <span>来源: The Neuron</span>
-                    <a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/" target="_blank">阅读原文</a>
-                    <span>2026-12-08</span>
+                    <span class="news-source">QUE.com</span>
+                    <span class="news-time">1天前</span>
                 </div>
             </div>
 
             <div class="news-item">
-                <div class="news-title">30. Anthropic研究：Claude控制模拟机器人时安全性降低</div>
+                <div class="news-title"><a href="https://physicalainews.com/daily-brief-dec-8-wing-and-doordash-scale-drone-delivery-tensor-starts-robocar-production-spirit-ai-open-sources-its-model/" target="_blank">Wing与DoorDash扩大无人机配送，Tensor开始Robocar量产，Spirit AI开源模型</a></div>
                 <div class="news-meta">
-                    <span>来源: Emerjable</span>
-                    <a href="https://www.emerjable.com/ai-news-updates/" target="_blank">阅读原文</a>
-                    <span>2026-12-06</span>
+                    <span class="news-source">Physical AI News</span>
+                    <span class="news-time">10小时前</span>
                 </div>
             </div>
 
             <div class="news-item">
-                <div class="news-title">31. 中国AI开发者转向Gemini 4进行蒸馏，引发关注</div>
+                <div class="news-title"><a href="https://www.robotics247.com/article/amd-announces-acquisition-of-robotec.ai" target="_blank">AMD宣布收购Robotec.ai，加强机器人仿真能力</a></div>
                 <div class="news-meta">
-                    <span>来源: Emerjable</span>
-                    <a href="https://www.emerjable.com/ai-news-updates/" target="_blank">阅读原文</a>
-                    <span>2026-12-06</span>
-                </div>
-            </div>
-
-            <div class="news-item">
-                <div class="news-title">32. 马斯克：芯片bug导致特斯拉HW3的AI内存速度仅为AI4的1/8</div>
-                <div class="news-meta">
-                    <span>来源: The Techlantis</span>
-                    <a href="https://thetechlantis.com/reports/2026-12" target="_blank">阅读原文</a>
-                    <span>2026-12-05</span>
+                    <span class="news-source">Robotics 24/7</span>
+                    <span class="news-time">4小时前</span>
                 </div>
             </div>
         </div>
 
-        <div class="footer">
-            <p>简报生成时间: 2026-12-08 07:15 SGT | 由 AI 自动生成，仅供参考</p>
-            <p>来源: Reuters, Bloomberg, CNBC, Al Jazeera, The Guardian, AP, POLITICO 等</p>
-        </div>
+        <footer>
+            <p>📊 数据来源：Brave Search | 生成时间：2026-12-09 07:15 SGT</p>
+            <p>🤖 由 AI 自动搜集整理 | 仅供参考，不构成投资建议</p>
+        </footer>
     </div>
 </body>
 </html>
