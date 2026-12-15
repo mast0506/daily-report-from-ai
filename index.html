@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>全球资讯简报 - 2026年12月12日</title>
+    <title>全球资讯简报 - 2026年12月16日</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
@@ -46,9 +46,7 @@
         .up { color: #48bb78; }
         .down { color: #f56565; }
         .content { padding: 30px; }
-        .section {
-            margin-bottom: 35px;
-        }
+        .section { margin-bottom: 35px; }
         .section-title {
             font-size: 1.4em;
             font-weight: 700;
@@ -101,7 +99,7 @@
         }
         .news-time {
             font-size: 0.8em;
-            color: #718096;
+            color: #4a5568;
             white-space: nowrap;
             background: #e2e8f0;
             padding: 2px 8px;
@@ -112,17 +110,9 @@
             font-size: 0.92em;
             margin-bottom: 8px;
         }
-        .news-source {
-            font-size: 0.82em;
-            color: #a0aec0;
-        }
-        .news-source a {
-            color: #667eea;
-            text-decoration: none;
-        }
-        .news-source a:hover {
-            text-decoration: underline;
-        }
+        .news-source { font-size: 0.82em; color: #718096; }
+        .news-source a { color: #667eea; text-decoration: none; }
+        .news-source a:hover { text-decoration: underline; }
         .highlight-box {
             background: linear-gradient(135deg, #fff5f5, #fed7d7);
             border: 1px solid #feb2b2;
@@ -138,10 +128,7 @@
             letter-spacing: 0.5px;
             margin-bottom: 6px;
         }
-        .highlight-box .text {
-            color: #742a2a;
-            font-size: 0.95em;
-        }
+        .highlight-box .text { color: #742a2a; font-size: 0.95em; }
         .footer {
             background: #2d3748;
             color: #a0aec0;
@@ -162,20 +149,13 @@
             padding: 16px;
             text-align: center;
         }
-        .stat-card .num {
-            font-size: 1.8em;
-            font-weight: 700;
-            color: #2d3748;
-        }
-        .stat-card .label {
-            font-size: 0.85em;
-            color: #718096;
-            margin-top: 4px;
-        }
+        .stat-card .num { font-size: 1.8em; font-weight: 700; color: #2d3748; }
+        .stat-card .label { font-size: 0.85em; color: #718096; margin-top: 4px; }
         @media (max-width: 600px) {
             .header h1 { font-size: 1.6em; }
             .content { padding: 20px; }
             .ticker-bar { font-size: 0.75em; gap: 10px; }
+            .news-header { flex-direction: column; }
         }
     </style>
 </head>
@@ -183,289 +163,274 @@
     <div class="container">
         <div class="header">
             <h1>🌍 全球资讯简报</h1>
-            <div class="date">2026年12月12日 星期六</div>
-            <div class="time">SGT 07:15 | UTC 2026-12-11 23:15</div>
+            <div class="date">2026年12月16日 星期三</div>
+            <div class="time">SGT 07:15 | UTC 2026-12-15 23:15</div>
         </div>
 
         <div class="ticker-bar">
-            <div class="ticker-item"><span class="label">S&amp;P 500:</span><span class="value down">7,047 ▼2.9%</span></div>
-            <div class="ticker-item"><span class="label">纳斯达克100:</span><span class="value down">▼3.2%</span></div>
-            <div class="ticker-item"><span class="label">WTI原油:</span><span class="value down">$76.95 ▼6.06%</span></div>
-            <div class="ticker-item"><span class="label">布伦特:</span><span class="value down">$82.74 ▼8.25%</span></div>
-            <div class="ticker-item"><span class="label">黄金:</span><span class="value up">$3,753 ▲0.20%</span></div>
-            <div class="ticker-item"><span class="label">美元/日元:</span><span class="value">161.00</span></div>
+            <div class="ticker-item"><span class="label">S&amp;P 500:</span><span class="value down">6,893 ▼1.3%</span></div>
+            <div class="ticker-item"><span class="label">道指:</span><span class="value down">▼786点 (-1.6%)</span></div>
+            <div class="ticker-item"><span class="label">纳斯达克:</span><span class="value down">▼0.9%</span></div>
+            <div class="ticker-item"><span class="label">Drewry WCI:</span><span class="value up">$4,358/FEU ▲1%</span></div>
+            <div class="ticker-item"><span class="label">ECB存款利率预期:</span><span class="value">2.75% (12/17)</span></div>
+            <div class="ticker-item"><span class="label">日本央行利率预期:</span><span class="value">1.50% (12/18)</span></div>
         </div>
 
         <div class="content">
-            <div class="stats-row">
-                <div class="stat-card"><div class="num">24</div><div class="label">今日精选新闻</div></div>
-                <div class="stat-card"><div class="num">4</div><div class="label">核心板块覆盖</div></div>
-                <div class="stat-card"><div class="num">15+</div><div class="label">权威信源</div></div>
+            <div class="highlight-box">
+                <div class="label">📌 今日核心关注</div>
+                <div class="text">G20迈阿密峰会进入收官日，特朗普与习近平举行晚宴，中美贸易休战延期与AI治理成焦点；欧洲央行、英国央行、日本央行将在48小时内接连公布利率决议，全球债市与美元汇率波动加剧；集运市场亚欧航线运价走强而跨太平洋航线回落，红海复航与胡塞武装威胁沙特港口并存。</div>
             </div>
 
-            <div class="highlight-box">
-                <div class="label">⚡ 今日焦点</div>
-                <div class="text">美联储主席释放鹰派信号并暗示2027年或再加息两次，叠加AI融资担忧引发美股周四重挫近3%；以色列前军方总参谋长艾森科特宣誓就任总理，结束内塔尼亚胡长期执政；OpenAI发布可自主运行超24小时的GPT-6.3 Astra，Anthropic上调AI失控风险评级。</div>
+            <div class="stats-row">
+                <div class="stat-card"><div class="num">24</div><div class="label">精选全球资讯</div></div>
+                <div class="stat-card"><div class="num">3</div><div class="label">主要央行本周议息</div></div>
+                <div class="stat-card"><div class="num">$4,358</div><div class="label">Drewry WCI综合指数</div></div>
+                <div class="stat-card"><div class="num">$1.6B</div><div class="label">乌克兰预期IMF年底拨款</div></div>
             </div>
 
             <!-- 航运板块 -->
             <div class="section">
-                <div class="section-title">
-                    <div class="section-icon">🚢</div>
-                    航运动态
+                <div class="section-title"><span class="section-icon">🚢</span>航运与供应链</div>
+
+                <div class="news-item shipping">
+                    <div class="news-header">
+                        <div class="news-title">Drewry世界集装箱指数（WCI）升至4,358美元/FEU，亚欧航线支撑明显</div>
+                        <span class="news-time">12-10 评估 / 12-15 更新</span>
+                    </div>
+                    <div class="news-desc">Drewry最新评估显示，WCI综合指数周环比上涨1%至每40英尺集装箱4,358美元，较11月26日的4,032美元上涨约8%，同比高出123%。亚欧航线需求坚挺及欧洲港口拥堵推高运价，而跨太平洋航线表现疲软。</div>
+                    <div class="news-source">来源：<a href="https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry" target="_blank">Drewry</a> / <a href="https://marketintellabs.com/research/drewry-world-container-index-november-2026" target="_blank">MarketIntelLabs</a></div>
                 </div>
 
                 <div class="news-item shipping">
                     <div class="news-header">
-                        <div class="news-title">东方海外（OOCL）启动42亿美元船队扩张，锁定27艘集装箱船</div>
-                        <div class="news-time">12月11日</div>
+                        <div class="news-title">跨太平洋运价回落：上海至纽约、洛杉矶航线分别下跌7%和8%</div>
+                        <span class="news-time">12-09 发布</span>
                     </div>
-                    <div class="news-desc">香港班轮公司东方海外（OOCL）启动规模达42亿美元的船队扩张计划，共计锁定27艘集装箱船，以更新运力并应对未来贸易需求变化。</div>
-                    <div class="news-source">来源: <a href="https://splash247.com/oocl-splashes-1-7bn-on-boxship-dozen/" target="_blank">Splash247</a> · 2026-12-11</div>
+                    <div class="news-desc">受运力过剩及苏伊士运河复航预期影响，上海—纽约航线运价下跌7%至7,615美元/FEU，上海—洛杉矶下跌8%至6,437美元/FEU。与亚欧航线的涨势形成鲜明对比，东西向航线分化加剧。</div>
+                    <div class="news-source">来源：<a href="https://dataportuaria.com/en/destacadas/overcapacity-and-suez-canal-return-put-pressure-on-container-shipping-rates-8314cc" target="_blank">DataPortuaria</a></div>
                 </div>
 
                 <div class="news-item shipping">
                     <div class="news-header">
-                        <div class="news-title">10月全球集装箱吞吐量创纪录达1789万TEU，年初至今增长5.5%</div>
-                        <div class="news-time">12月11日</div>
+                        <div class="news-title">Xeneta：2027年红海复航与亚洲港口拥堵缓解可期，但准班率仍承压</div>
+                        <span class="news-time">12-11 发布</span>
                     </div>
-                    <div class="news-desc">据Container Trade Statistics数据，2026年10月全球集装箱运量达1789万TEU，较此前2025年8月的纪录高出约6%。CTS全球价格指数环比微降1点至122，但仍较去年同期高出67%。</div>
-                    <div class="news-source">来源: <a href="https://www.freightwaves.com/news/global-container-volumes-hit-record-17-89m-teus-in-october-up-5-5-for-the-year" target="_blank">FreightWaves</a> · 2026-12-11</div>
+                    <div class="news-desc">Xeneta周报指出，远东至欧洲即期运价持续面临上行压力，而远东至美国航线走弱。预计2027年亚洲港口拥堵将缓解、更多班轮服务回归红海，但船公司准班率仍将处于低位；12月初红海周度计划集装箱运力已达691,248 TEU。</div>
+                    <div class="news-source">来源：<a href="https://www.ajot.com/news/xeneta-weekly-ocean-container-shipping-market-update-december-11-2026" target="_blank">American Journal of Transportation / Xeneta</a></div>
                 </div>
 
                 <div class="news-item shipping">
                     <div class="news-header">
-                        <div class="news-title">美国零售商上调进口预测，12月有望创历史最繁忙纪录</div>
-                        <div class="news-time">12月11日</div>
+                        <div class="news-title">胡塞武装将沙特吉达港列为打击目标，沙特红海港口外籍货轮挂靠量骤降74%</div>
+                        <span class="news-time">12-11 威胁升级 / 12-12 报道</span>
                     </div>
-                    <div class="news-desc">美国全国零售联合会（NRF）上调进口预期，预计11月进口达223万TEU（同比+10%），12月达232万TEU（同比+15.5%），2026全年预计达2660万TEU，同比增长4.4%。</div>
-                    <div class="news-source">来源: <a href="https://www.freightwaves.com/news/retailers-raise-cargo-import-forecast-december-to-be-busiest-on-record" target="_blank">FreightWaves / NRF</a> · 2026-12-11</div>
+                    <div class="news-desc">胡塞武装于12月11日宣称吉达伊斯兰港为“合法目标”并要求疏散，提出“以封锁对封锁”。Lloyd's List分析显示，10个沙特红海港口的外籍货轮挂靠量同比暴跌74%，阿卜杜拉国王港流失近70%，阿曼湾船对船转运延误拉长至18天。</div>
+                    <div class="news-source">来源：<a href="https://www.ilpoliticoweb.it/en/houthis-jeddah-port-evacuation-threat-red-sea/" target="_blank">Il Politico</a> / <a href="https://houseofsaud.com/houthis-claim-jeddah-port-siege/" target="_blank">House of Saud</a></div>
                 </div>
 
                 <div class="news-item shipping">
                     <div class="news-header">
-                        <div class="news-title">Freight Right：中美航线运价暂稳，警惕12月底节前再度上涨</div>
-                        <div class="news-time">12月11日 12:30 EST</div>
+                        <div class="news-title">超级油轮日租金年内突破100万美元，霍尔木兹海峡通行量锐减</div>
+                        <span class="news-time">12-15 发布</span>
                     </div>
-                    <div class="news-desc">货代公司Freight Right报告指出，在农历新年前备货需求启动前，中美海运运价目前保持平稳，但12月下旬可能面临新一轮上行压力，建议进口商提前规划舱位。</div>
-                    <div class="news-source">来源: <a href="https://container-news.com/freight-right-warns-of-potential-year-end-surge-in-china-us-freight-rates/" target="_blank">Container News / Freight Right</a> · 2026-12-11</div>
+                    <div class="news-desc">Fortune报道，地缘冲突推动2026年VLCC日租金一度突破100万美元。Windward数据显示，霍尔木兹海峡日均通行量从战前约132艘次降至3月的6.5艘次，影子船队扩张与绕航正在重塑全球能源航运成本结构。</div>
+                    <div class="news-source">来源：<a href="https://fortune.com/2026/12/15/global-shipping-new-normal-strait-of-hormuz-shadow-fleet/" target="_blank">Fortune</a></div>
                 </div>
 
                 <div class="news-item shipping">
                     <div class="news-header">
-                        <div class="news-title">马士基在美国港口费截止前调整船舶旗籍</div>
-                        <div class="news-time">12月10日</div>
+                        <div class="news-title">阿联酋航运与万海航运12月20日开通印度—红海周班航线IRC2</div>
+                        <span class="news-time">12-11 报道</span>
                     </div>
-                    <div class="news-desc">为应对明年1月即将生效的美国港口费新规，航运巨头马士基正对其部分船舶进行美国旗籍重新登记（reflagging），以优化合规成本与航线部署。</div>
-                    <div class="news-source">来源: <a href="https://www.freightwaves.com/news/maersk-reflags-ships-in-u-s-ahead-of-january-port-fee-deadline" target="_blank">FreightWaves</a> · 2026-12-10</div>
-                </div>
-
-                <div class="news-item shipping">
-                    <div class="news-header">
-                        <div class="news-title">曼德海峡与苏伊士运河通行量回升，11月达1380艘</div>
-                        <div class="news-time">12月11日</div>
-                    </div>
-                    <div class="news-desc">随着部分班轮公司恢复红海航线，11月曼德海峡及苏伊士运河船舶通行量回升至1380艘，为2023年12月以来最高；但地区局势仍对油运与货运成本构成潜在扰动。</div>
-                    <div class="news-source">来源: <a href="https://blazetrends.com/how-bab-el-mandeb-shipping-disruptions-affect-oil-and-freight-costs/" target="_blank">Blaze Trends / Au79 Macro Research</a> · 2026-12-11</div>
+                    <div class="news-desc">Emirates Shipping Line (ESL) 与万海航运（Wan Hai Lines）合作推出印度—红海周班服务“India Red Sea Connector 2 (IRC2)”，定于2026年12月20日首航，双方各投入2艘船舶，强化南亚与红海港口间的直达连接。</div>
+                    <div class="news-source">来源：<a href="https://www.maritimegateway.com/wan-hai-joins-emirates-shipping-line-on-weekly-india-red-sea-container-service/" target="_blank">Maritime Gateway</a> / <a href="https://container-news.com/beyond-suez-how-container-carriers-are-reshaping-the-red-sea-market/" target="_blank">Container News</a></div>
                 </div>
             </div>
 
             <!-- 时政板块 -->
             <div class="section">
-                <div class="section-title">
-                    <div class="section-icon">🏛️</div>
-                    时政要闻
+                <div class="section-title"><span class="section-icon">🏛️</span>时政与地缘</div>
+
+                <div class="news-item politics">
+                    <div class="news-header">
+                        <div class="news-title">G20迈阿密峰会收官：特朗普与习近平晚宴会晤，多边成果有限</div>
+                        <span class="news-time">12-15 进行中</span>
+                    </div>
+                    <div class="news-desc">G20领导人峰会进入第二天，议程聚焦能源与AI创新，并以特朗普为习近平举行的晚宴收尾。路透社指出，除部分双边贸易协议外，峰会整体实质性成果有限，多国领导人在贸易与俄乌问题上与华盛顿分歧明显。</div>
+                    <div class="news-source">来源：<a href="https://www.reuters.com/world/g20-summit-live-trump-dine-with-xi-final-day-trade-deals-ukraine-row-dominate-2026-12-15/" target="_blank">Reuters</a> / <a href="https://www.nbcnews.com/politics/trump-administration/live-blog/trump-g20-xi-china-ai-russia-ukraine-congress-live-updates-rcna614621" target="_blank">NBC News</a></div>
                 </div>
 
                 <div class="news-item politics">
                     <div class="news-header">
-                        <div class="news-title">艾森科特宣誓就任以色列总理，内塔尼亚胡下台</div>
-                        <div class="news-time">12月11日</div>
+                        <div class="news-title">普京罕见视频出席G20称“对乌和平持开放态度”，遭欧洲领导人当面驳斥</div>
+                        <span class="news-time">12-14 发言 / 12-15 报道</span>
                     </div>
-                    <div class="news-desc">以色列前军方总参谋长加迪·艾森科特（Gadi Eisenkot）在议会以58票对50票（11票弃权）的表决结果中胜出，宣誓就任以色列新总理，取代长期执政的本雅明·内塔尼亚胡。艾森科特承诺缓和局势、弥合社会分裂。</div>
-                    <div class="news-source">来源: <a href="https://havanatimes.org/news/international-news-briefs-for-friday-december-11-2026/" target="_blank">Democracy Now / Havana Times</a> · 2026-12-11</div>
+                    <div class="news-desc">俄罗斯总统普京在G20视频讲话中否认“入侵乌克兰”并抨击西方制裁，引发欧洲多国领导人强烈反弹。英国、意大利等国领导人敦促俄方结束战争。克里姆林宫则将与会的曝光视为外交宣传上的收获。</div>
+                    <div class="news-source">来源：<a href="https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine" target="_blank">NPR</a> / <a href="https://www.theguardian.com/world/2026/dec/14/european-leaders-at-g20-summit-confront-vladimir-putin-over-ukraine" target="_blank">The Guardian</a></div>
                 </div>
 
                 <div class="news-item politics">
                     <div class="news-header">
-                        <div class="news-title">泽连斯基支持特朗普宣布的俄乌节日停火提议</div>
-                        <div class="news-time">12月11日</div>
+                        <div class="news-title">美国在G20期间与印度、越南签署临时互惠贸易协议</div>
+                        <span class="news-time">12-14 签署 / 12-15 报道</span>
                     </div>
-                    <div class="news-desc">乌克兰总统泽连斯基表示支持美国特朗普与俄总统普京通话后提出的年底停火安排，涉及12月24-26日、12月31日-1月2日及1月6-8日三个窗口期，称这是停止战争、谈判持久和平的契机。</div>
-                    <div class="news-source">来源: <a href="https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878" target="_blank">DW News</a> · 2026-12-11</div>
+                    <div class="news-desc">特朗普在峰会间隙宣布与印度和越南达成“实质性结论”的临时贸易协议。与此同时，越南河内Trump Tower项目获批引发利益冲突质疑，特朗普回应称“我没有参与”。</div>
+                    <div class="news-source">来源：<a href="https://www.bbc.com/news/articles/cm62pex2d7q0o" target="_blank">BBC News</a> / <a href="https://www.channelnewsasia.com/world/us-india-vietnam-trade-deal-g20-summit-6716176" target="_blank">CNA</a></div>
                 </div>
 
                 <div class="news-item politics">
                     <div class="news-header">
-                        <div class="news-title">扎波罗热发生两起针对巴士的袭击，至少25人死亡</div>
-                        <div class="news-time">12月11日</div>
+                        <div class="news-title">欧盟与以色列寻求关系重置，卡拉斯称新政府对加沙与西岸释放“积极”信号</div>
+                        <span class="news-time">12-15 发布</span>
                     </div>
-                    <div class="news-desc">乌克兰官员称，俄罗斯对东南部城市扎波罗热发动两次袭击，一辆满载乘客的巴士被击中造成20死11伤，数小时前另一辆民用小巴遇袭致5死7伤。乌方再次呼吁加快防空系统交付。</div>
-                    <div class="news-source">来源: <a href="https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878" target="_blank">DW News / AP / Reuters</a> · 2026-12-11</div>
+                    <div class="news-desc">欧盟外交与安全政策高级代表卡拉斯访问耶路撒冷，与以色列外长拉皮德会晤。她表示，艾森科特领导的新政府在加沙援助准入和约旦河西岸问题上展现出改变意愿，为欧以关系“重回正轨”提供契机。</div>
+                    <div class="news-source">来源：<a href="https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change" target="_blank">Al Jazeera</a> / <a href="https://www.latimes.com/world-nation/story/2026-12-15/eus-top-diplomat-visits-israel-says-eisenkot-government-can-help-reset-relations" target="_blank">Los Angeles Times</a></div>
                 </div>
 
                 <div class="news-item politics">
                     <div class="news-header">
-                        <div class="news-title">加拿大成立首个海外情报机构，加美关系持续紧张</div>
-                        <div class="news-time">12月11日</div>
+                        <div class="news-title">乌克兰获世界银行7亿美元企业援助，预期12月底前再获IMF 16亿美元拨款</div>
+                        <span class="news-time">12-15 发布</span>
                     </div>
-                    <div class="news-desc">加拿大总理马克·卡尼周四宣布，加拿大已悄然组建类似CIA或MI6的海外情报服务机构，被CBC称为加拿大历史上最重大的安全举措之一。此举正值特朗普多次威胁吞并加拿大、美加军事合作缩减之际。</div>
-                    <div class="news-source">来源: <a href="https://www.justsecurity.org/178219/early-edition-december-11-2026/" target="_blank">Just Security / CBC</a> · 2026-12-11</div>
+                    <div class="news-desc">乌克兰总理科列茨基宣布已收到世界银行7亿美元资金用于支持本国企业，并正与世行、IMF、欧盟及G7讨论外部融资需求。他同时表示，在达成工作人员层面协议后，预计IMF执董会将在12月底前批准16亿美元新一期拨款。</div>
+                    <div class="news-source">来源：<a href="https://www.ukrinform.net/rubric-economy/4195459-ukraine-receives-700-mln-from-world-bank-to-support-businesses.html" target="_blank">Ukrinform</a> / <a href="https://en.interfax.com.ua/news/economic/1250186.html" target="_blank">Interfax-Ukraine</a></div>
                 </div>
 
                 <div class="news-item politics">
                     <div class="news-header">
-                        <div class="news-title">美国会众议院阻挠国防授权法案，三项对华芯片出口管制法案搁浅</div>
-                        <div class="news-time">12月11日</div>
+                        <div class="news-title">多米尼克举行大选，斯凯里特寻求连任，前IMF经济学家方丹首次领军挑战</div>
+                        <span class="news-time">12-15 投票 / 12-16 计票</span>
                     </div>
-                    <div class="news-desc">美国众议院周四以197票对224票否决了本年度国防法案的辩论规则，14名共和党人倒戈。此举导致捆绑在其中的MATCH法案、AI监督法案和芯片安全法案暂时搁浅，这三项法案旨在限制先进AI芯片、设备及远程算力对华出口。</div>
-                    <div class="news-source">来源: <a href="https://aiweekly.co/alerts/house-blocks-ndaa-224-197-stalling-chip-export-bundle" target="_blank">CNBC / AI Weekly</a> · 2026-12-11</div>
-                </div>
-
-                <div class="news-item politics">
-                    <div class="news-header">
-                        <div class="news-title">美国参议院拟通过拨款法案避免政府停摆，删除对伊战争拨款限制</div>
-                        <div class="news-time">12月11日</div>
-                    </div>
-                    <div class="news-desc">美国国会参议院有望通过众议院版拨款法案以避免政府关门。此前部分参议员推动切断对伊朗战争资金的修正案未纳入最终文本；众议院此前也就结束对伊战争措施再次进行表决。</div>
-                    <div class="news-source">来源: <a href="https://havanatimes.org/news/international-news-briefs-for-friday-december-11-2026/" target="_blank">Democracy Now / Global Watch</a> · 2026-12-11</div>
+                    <div class="news-desc">加勒比岛国多米尼克举行大选，总理罗斯福·斯凯里特领导的工党（DLP）争取延续执政，对手为前IMF经济学家方丹率领的联合工人党（UWP），20个议席全部改选，新国际机场建设与经济议题成为竞选焦点。</div>
+                    <div class="news-source">来源：<a href="https://antigua.news/2026/12/15/dominica-election-2026-skerrit-fontaine-wesley-airport-20-seats" target="_blank">Antigua News</a> / <a href="https://www.riotimesonline.com/dominica-skerrit-airport-election-2026-final-rally/" target="_blank">The Rio Times</a></div>
                 </div>
             </div>
 
             <!-- 财经板块 -->
             <div class="section">
-                <div class="section-title">
-                    <div class="section-icon">📈</div>
-                    财经市场
+                <div class="section-title"><span class="section-icon">📈</span>财经与市场</div>
+
+                <div class="news-item finance">
+                    <div class="news-header">
+                        <div class="news-title">美股周二收跌：道指重挫786点抹去年内涨幅，标普500跌至6,893点</div>
+                        <span class="news-time">12-15 收盘</span>
+                    </div>
+                    <div class="news-desc">受英伟达等科技股回落及美联储政策担忧拖累，标普500指数下跌1.3%收于6,893点，道琼斯工业指数下跌786点（-1.6%），纳斯达克综合指数下跌0.9%。道指与纳指年内收益双双转负。</div>
+                    <div class="news-source">来源：<a href="https://apnews.com/article/wall-street-stocks-dow-nasdaq-37b550b57015b933455a6c8c7a94d4cc" target="_blank">AP News</a> / <a href="https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026" target="_blank">The Company Chronicle</a></div>
                 </div>
 
                 <div class="news-item finance">
                     <div class="news-header">
-                        <div class="news-title">美联储加息并暗示2027年再加息两次，美股周四重挫近3%</div>
-                        <div class="news-time">12月11日</div>
+                        <div class="news-title">欧洲央行、英国央行、日本央行48小时内接连议息，全球紧缩预期升温</div>
+                        <span class="news-time">12-15 前瞻</span>
                     </div>
-                    <div class="news-desc">受美联储鹰派立场及AI融资可持续性担忧影响，美股周四大幅下挫：标普500指数下跌2.9%至7047点，纳斯达克100指数跌3.2%，道琼斯指数跌3.1%。周五午盘出现广泛反弹，11个板块中有9个上涨。</div>
-                    <div class="news-source">来源: <a href="https://www.riotimesonline.com/global-economy-briefing-december-11-2026" target="_blank">Reuters / Saxo Bank / TheStreet</a> · 2026-12-11</div>
+                    <div class="news-desc">市场普遍预计欧洲央行12月17日将存款利率从2.50%上调至2.75%（年内第三次加息）；英国央行同日公布决议（当前利率4.00%）；日本央行预计12月18日将政策利率从1.25%升至1.50%。供应冲击正推动全球主要央行同步收紧。</div>
+                    <div class="news-source">来源：<a href="https://www.babypips.com/news/headline-boe-ecb-boj-decide-three-hikes-fed-edge-2026-12-14" target="_blank">BabyPips</a> / <a href="https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary" target="_blank">BlackRock Investment Institute</a></div>
                 </div>
 
                 <div class="news-item finance">
                     <div class="news-header">
-                        <div class="news-title">欧洲央行与英国央行预计下周加息，日本央行周五料加息25个基点</div>
-                        <div class="news-time">12月11日</div>
+                        <div class="news-title">美元指数逼近一年高位，主要央行加息预期限制欧元与日元反弹</div>
+                        <span class="news-time">12-15 发布</span>
                     </div>
-                    <div class="news-desc">全球主要央行迎来2026年最后一次议息潮：市场普遍预计欧洲央行周四加息25个基点至2.75%，英国央行亦可能跟进；日本央行周五加息25个基点至1.50%几乎成定局，日元在161附近徘徊引发干预关注。</div>
-                    <div class="news-source">来源: <a href="https://www.globalbankingandfinance.com/take-five-2026s-last-act/" target="_blank">Reuters / Global Banking &amp; Finance</a> · 2026-12-11</div>
+                    <div class="news-desc">路透报道，在欧美日央行密集议息前，美元维持强势，逼近一年高点。尽管欧元区、英国和日本均面临加息预期，但利差与避险需求支撑美元，外汇市场波动率明显上升。</div>
+                    <div class="news-source">来源：<a href="https://www.reuters.com/world/africa/dollar-one-year-high-pressure-ahead-central-bank-rate-moves-2026-12-15/" target="_blank">Reuters</a></div>
                 </div>
 
                 <div class="news-item finance">
                     <div class="news-header">
-                        <div class="news-title">美光与甲骨文财报压轴登场，美国商务部长就英伟达芯片出口接受质询</div>
-                        <div class="news-time">12月11日</div>
+                        <div class="news-title">今日数据前瞻：英国11月CPI与美国11月零售销售公布</div>
+                        <span class="news-time">12-16 待公布</span>
                     </div>
-                    <div class="news-desc">2026年最后一个完整交易周，存储芯片商美光与云服务商甲骨文的财报将成为AI交易风向标。同时，美国商务部长卢特尼克定于12月17日出席参议院银行委员会听证会，就英伟达对华芯片出口管制问题接受质询。</div>
-                    <div class="news-source">来源: <a href="https://www.reuters.com/business/take-five/global-markets-themes-graphic-2026-12-11/" target="_blank">Reuters</a> · 2026-12-11</div>
+                    <div class="news-desc">英国11月CPI将于北京时间今日15:00公布，市场预期同比升至3.7%（前值3.6%，部分机构预期3.9%），直接影响次日英国央行决议；美国11月零售销售预计环比持平（0.0%，前值+0.2%），剔除汽车后预计下降0.1%。</div>
+                    <div class="news-source">来源：<a href="https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/" target="_blank">investingLive</a> / <a href="https://www.fxbrokertrust.com/insights/market-preview-dec-1418-us-retail-sales-and-three-central-bank-decisions" target="_blank">FXBrokerTrust</a></div>
                 </div>
 
                 <div class="news-item finance">
                     <div class="news-header">
-                        <div class="news-title">英伟达董事会披露联邦调查进展，黄仁勋向国会议员致歉</div>
-                        <div class="news-time">12月11日</div>
+                        <div class="news-title">Xeneta：2026年集运预算超支，2027年运力过剩为货主打开谈判窗口</div>
+                        <span class="news-time">12-14 发布</span>
                     </div>
-                    <div class="news-desc">英伟达董事会披露公司正面临多项 pending 联邦调查，CEO黄仁勋就相关事项向国会议员致歉。与此同时，英伟达正调整区域云GPU持有模式，以应对日益严格的出口审查。</div>
-                    <div class="news-source">来源: <a href="https://havanatimes.org/news/international-news-briefs-for-friday-december-11-2026/" target="_blank">Democracy Now / AI Weekly</a> · 2026-12-11</div>
+                    <div class="news-desc">Xeneta分析指出，2027年全球集装箱船队运力预计增长6.8%，而需求增速仅为2.5%至4%，叠加红海复航释放的有效运力，供过于求将加剧。货主在2027年长约谈判中有望获得更大议价空间。</div>
+                    <div class="news-source">来源：<a href="https://www.xeneta.com/blog/2026-broke-the-budget-2027-gives-buyers-a-window-to-rebuild-it" target="_blank">Xeneta</a></div>
                 </div>
 
                 <div class="news-item finance">
                     <div class="news-header">
-                        <div class="news-title">大宗商品波动加剧：油价大幅回落，黄金微涨，美元走强</div>
-                        <div class="news-time">12月11日</div>
+                        <div class="news-title">SK集团会长崔泰源：AI智能体与人形机器人将支撑存储芯片需求长期强劲</div>
+                        <span class="news-time">12-11 发言 / 12-15 市场关注</span>
                     </div>
-                    <div class="news-desc">受需求预期与宏观情绪影响，WTI原油报76.95美元/桶（▼6.06%），布伦特原油报82.74美元/桶（▼8.25%）；黄金报3753美元/盎司（▲0.20%），白银报43.89美元/盎司。美债与德债收益率回落，欧元区外围利差小幅走阔。</div>
-                    <div class="news-source">来源: <a href="https://www.caixabankresearch.com/en/publications/financial-markets-daily-report/11-december-2026" target="_blank">CaixaBank Research / Rio Times</a> · 2026-12-11</div>
-                </div>
-
-                <div class="news-item finance">
-                    <div class="news-header">
-                        <div class="news-title">G20峰会将在迈阿密举行，贸易与AI治理成核心议题</div>
-                        <div class="news-time">12月11日</div>
-                    </div>
-                    <div class="news-desc">美国总统特朗普将于下周一、周二在佛罗里达州主持G20领导人及观察员峰会。贸易、AI网络攻击、加密技术、芯片竞争及中东局势将成为焦点，这也将是特朗普与中国国家主席习近平今年第四次会晤。</div>
-                    <div class="news-source">来源: <a href="https://www.globalbankingandfinance.com/take-five-2026s-last-act/" target="_blank">Reuters</a> · 2026-12-11</div>
+                    <div class="news-desc">SK集团会长崔泰源在首尔表示，随着AI智能体（AI Agents）和人形机器人的普及，数据存储与处理需求将持续扩张，存储芯片市场景气度有望保持韧性，为半导体周期提供结构性支撑。</div>
+                    <div class="news-source">来源：<a href="https://www.reuters.com/world/asia-pacific/sk-group-chairman-sees-robust-memory-chip-demand-backed-by-ai-agents-humanoid-2026-12-11/" target="_blank">Reuters</a></div>
                 </div>
             </div>
 
-            <!-- AI&机器人板块 -->
+            <!-- AI & 机器人板块 -->
             <div class="section">
-                <div class="section-title">
-                    <div class="section-icon">🤖</div>
-                    AI &amp; 机器人
+                <div class="section-title"><span class="section-icon">🤖</span>AI 与机器人</div>
+
+                <div class="news-item ai">
+                    <div class="news-header">
+                        <div class="news-title">OpenAI发布旗舰模型GPT-6.3 Astra，可连续自主工作超24小时</div>
+                        <span class="news-time">12-11 发布 / 12-15 持续发酵</span>
+                    </div>
+                    <div class="news-desc">OpenAI推出新一代旗舰模型GPT-6.3 Astra，向ChatGPT与Codex的Plus、Pro、Business、Edu及企业用户开放，新增音视频理解能力，可自主执行超过一天的复杂任务，被视为对标Anthropic的关键升级，并带动A股游戏与具身智能板块活跃。</div>
+                    <div class="news-source">来源：<a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank">OpenAI</a> / <a href="https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/" target="_blank">Reuters</a></div>
                 </div>
 
                 <div class="news-item ai">
                     <div class="news-header">
-                        <div class="news-title">OpenAI发布GPT-6.3 Astra，支持超24小时自主运行</div>
-                        <div class="news-time">12月11日</div>
+                        <div class="news-title">英伟达GTC华盛顿发布人形机器人开放模型与安全认证机器人芯片</div>
+                        <span class="news-time">12-01 发布 / 12-15 行业综述</span>
                     </div>
-                    <div class="news-desc">OpenAI周五发布旗舰模型GPT-6.3 Astra，新增“持久模式”（persistent mode），可连续自主执行超过24小时的复杂任务，并强化安全能力，以追赶Anthropic在企业级与智能体市场的势头。</div>
-                    <div class="news-source">来源: <a href="https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/" target="_blank">Reuters</a> · 2026-12-11</div>
+                    <div class="news-desc">英伟达副总裁Rev Lebaredian在GTC华盛顿大会上公布面向人形机器人与导航的新型开放模型、安全认证机器人芯片及Nemotron 4模型家族，并展示比实时快约10,000倍的物理仿真器，加速“物理AI”在美国再工业化中的落地。</div>
+                    <div class="news-source">来源：<a href="https://blogs.nvidia.com/gtc-washington-dc-2026-news/" target="_blank">NVIDIA Blog</a> / <a href="https://agihunt.info/en/daily/2026-12-15" target="_blank">AGI Hunt</a></div>
                 </div>
 
                 <div class="news-item ai">
                     <div class="news-header">
-                        <div class="news-title">Anthropic上调AI灾难性失控风险评级，内部Model 7能力引关注</div>
-                        <div class="news-time">12月11日</div>
+                        <div class="news-title">人形机器人走出演示阶段：宇树G1售价1.35万美元，量产机型巡检核废料场</div>
+                        <span class="news-time">12-10 报道 / 12-15 价格核验</span>
                     </div>
-                    <div class="news-desc">Anthropic在12月10日更新的风险报告中，将对AI灾难性失控（misalignment）风险的评估从“极低”上调至“低”，并将自动化AI研究风险重新归类为“不确定”。公司称这一变化源于其最新内部模型Model 7能力的提升。</div>
-                    <div class="news-source">来源: <a href="https://aiweekly.co/alerts/anthropic-lifts-misalignment-risk-to-low-delays-pretraining" target="_blank">Interesting Engineering / AI Weekly</a> · 2026-12-11</div>
+                    <div class="news-desc">行业观察显示，机器人正从“高光演示”转向实际作业：宇树科技G1以13,500美元公开销售（R1 AIR低至4,900美元），量产机器人已部署于放射性核废料场巡逻，奥斯汀街头也出现配送机器人身影。</div>
+                    <div class="news-source">来源：<a href="https://que.com/you-can-finally-buy-a-humanoid-for-13500-and-one-is-already-patrolling-a-nuclear-waste-site-robotics-stops-demoing-and-starts-working/" target="_blank">QUE.com</a> / <a href="https://thetechlantis.com/humanoid-robot-prices" target="_blank">The Techlantis</a></div>
                 </div>
 
                 <div class="news-item ai">
                     <div class="news-header">
-                        <div class="news-title">Black Forest Labs九位数收购苏黎世机器人初创mimic robotics</div>
-                        <div class="news-time">12月11日</div>
+                        <div class="news-title">11月全球机器人融资达40.5亿美元，资本加速涌入具身智能</div>
+                        <span class="news-time">12-10 发布</span>
                     </div>
-                    <div class="news-desc">FLUX图像模型开发商Black Forest Labs以九位数美元交易收购苏黎世初创公司mimic robotics，并成立机器人事业部。超过60名来自ETH Zurich、DeepMind及特斯拉Optimus团队的专家加入，其联合模型已用于奥迪部署的机器人。</div>
-                    <div class="news-source">来源: <a href="https://aiweekly.co/alerts/black-forest-labs-buys-zurichs-mimic-robotics-in-nine-figure-deal-launches" target="_blank">The Decoder / AI Weekly</a> · 2026-12-10</div>
+                    <div class="news-desc">Robotics &amp; Automation News统计，2026年11月全球机器人领域融资总额达40.5亿美元。尽管人形机器人定价透明度仍待提升，但工业、物流与特种作业场景的订单增长正吸引大规模资本投入。</div>
+                    <div class="news-source">来源：<a href="https://roboticsandautomationnews.com/2026/12/10/robotics-funding-hit-4-05-billion-in-november-as-humanoid-prices-remain-opaque/108386/" target="_blank">Robotics &amp; Automation News</a></div>
                 </div>
 
                 <div class="news-item ai">
                     <div class="news-header">
-                        <div class="news-title">Wandercraft人形机器人Calvin两小时搬运2吨货物，零失误</div>
-                        <div class="news-time">12月11日</div>
+                        <div class="news-title">德国Neura Robotics以“听觉”训练焊接机器人，Neuraverse构建技能共享生态</div>
+                        <span class="news-time">12-10 发布</span>
                     </div>
-                    <div class="news-desc">法国机器人公司Wandercraft宣布，其Calvin人形机器人在连续两小时的测试中搬运了2000公斤（约4409磅）货物，实现零失败循环和亚厘米级放置精度，展示工业物流场景下的耐力与可靠性。</div>
-                    <div class="news-source">来源: <a href="https://interestingengineering.com/ai-robotics/wandercraft-calvin-humanoid-robot-video" target="_blank">Interesting Engineering</a> · 2026-12-11</div>
+                    <div class="news-desc">福布斯报道，德国Neura Robotics邀请经验丰富的焊工通过声音判断焊缝质量来训练机器人，相关技能将上传至Neuraverse软件市场并推送至其他机器人。该公司此前完成最高14亿美元C轮融资，领跑欧洲物理AI赛道。</div>
+                    <div class="news-source">来源：<a href="https://www.forbes.com/sites/johnkoetsier/2026/12/10/why-neura-robotics-trains-robots-with-welders-who-can-hear-a-good-weld/" target="_blank">Forbes</a></div>
                 </div>
 
                 <div class="news-item ai">
                     <div class="news-header">
-                        <div class="news-title">RPI提出HARMONIC架构：防止大语言模型直接控制机器人</div>
-                        <div class="news-time">12月11日</div>
+                        <div class="news-title">OpenAI与Anthropic布局机器人路线图，OpenAI自研人形机器人瞄准2027年演示</div>
+                        <span class="news-time">12-11 发布</span>
                     </div>
-                    <div class="news-desc">伦斯勒理工学院（RPI）研究人员开发HARMONIC机器人决策架构，将语言处理与物理动作决策分离，通过OntoAgent评估知识是否充足再执行动作，提升工业焊接等场景的安全性与可解释性。</div>
-                    <div class="news-source">来源: <a href="https://roboticsandautomationnews.com/2026/12/11/researchers-develop-approach-to-keep-language-models-from-controlling-robots-directly/108588/" target="_blank">Robotics &amp; Automation News</a> · 2026-12-11</div>
-                </div>
-
-                <div class="news-item ai">
-                    <div class="news-header">
-                        <div class="news-title">谷歌DeepMind发布AlphaFold Kinome，预测1.5亿个激酶信号位点</div>
-                        <div class="news-time">12月11日</div>
-                    </div>
-                    <div class="news-desc">谷歌DeepMind基于AlphaFold 3推出细胞信号模型AlphaFold Kinome，并在数据库中开放六个物种超过1.5亿个激酶位点预测，旨在破解目前95%以上已知蛋白磷酸化位点调控激酶未知的难题。</div>
-                    <div class="news-source">来源: <a href="https://aiweekly.co/alerts/deepminds-alphafold-kinome-maps-150m-kinase-signaling-hits" target="_blank">Google DeepMind / AI Weekly</a> · 2026-12-11</div>
+                    <div class="news-desc">行业分析指出，顶尖AI实验室正加速从纯软件向硬件延伸。OpenAI已组建硬件团队，研发自有人形机器人并计划于2027年进行公开演示，大模型与机器人本体的融合成为下一阶段竞争焦点。</div>
+                    <div class="news-source">来源：<a href="https://nextsignalprediction.substack.com/p/talent-is-the-earlier-signal-openai" target="_blank">Next Signal Prediction</a></div>
                 </div>
             </div>
+
         </div>
 
         <div class="footer">
-            <p>🌍 全球资讯简报 | 每日更新 | Generated by AI Agent</p>
-            <p style="margin-top: 8px; font-size: 0.8em;">
-                数据来源: Reuters, DW, CNBC, FreightWaves, Splash247, Saxo Bank, Democracy Now, AI Weekly, Interesting Engineering 等
-            </p>
-            <p style="margin-top: 8px; font-size: 0.8em;">
-                本简报仅供参考，不构成投资建议 | 
-                <a href="https://github.com/mast0506/daily-report-from-ai" target="_blank">GitHub Repository</a>
-            </p>
+            <p>🌍 全球资讯简报 · 每日 SGT 07:15 自动生成</p>
+            <p style="margin-top: 6px;">数据来源：Drewry, Xeneta, Reuters, AP, BBC, NPR, OpenAI, NVIDIA, Forbes 等公开报道</p>
+            <p style="margin-top: 6px;">部署于 <a href="https://github.com/mast0506/daily-report-from-ai" target="_blank">GitHub Pages</a> · 仅供参考，不构成投资建议</p>
         </div>
     </div>
 </body>
