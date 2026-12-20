@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>全球资讯简报 - 2026年12月18日</title>
+    <title>全球资讯简报 - 2026年12月21日</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
@@ -45,8 +45,26 @@
         .ticker-item .value { font-weight: 600; }
         .up { color: #48bb78; }
         .down { color: #f56565; }
+        .nav-bar {
+            background: #f7fafc;
+            border-bottom: 1px solid #e2e8f0;
+            padding: 10px 20px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            justify-content: center;
+            font-size: 0.88em;
+        }
+        .nav-bar a {
+            color: #4a5568;
+            text-decoration: none;
+            padding: 4px 12px;
+            border-radius: 16px;
+            transition: background 0.2s, color 0.2s;
+        }
+        .nav-bar a:hover { background: #667eea; color: #fff; }
         .content { padding: 30px; }
-        .section { margin-bottom: 35px; }
+        .section { margin-bottom: 35px; scroll-margin-top: 20px; }
         .section-title {
             font-size: 1.4em;
             font-weight: 700;
@@ -139,7 +157,7 @@
         .footer a { color: #667eea; text-decoration: none; }
         .stats-row {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
             gap: 15px;
             margin-bottom: 25px;
         }
@@ -149,9 +167,11 @@
             padding: 16px;
             text-align: center;
         }
-        .stat-card .num { font-size: 1.8em; font-weight: 700; color: #2d3748; }
+        .stat-card .num { font-size: 1.7em; font-weight: 700; color: #2d3748; }
         .stat-card .label { font-size: 0.85em; color: #718096; margin-top: 4px; }
         @media (max-width: 600px) {
+            body { padding: 10px; }
+            .header { padding: 28px 20px; }
             .header h1 { font-size: 1.6em; }
             .content { padding: 20px; }
             .ticker-bar { font-size: 0.75em; gap: 10px; }
@@ -163,266 +183,273 @@
     <div class="container">
         <div class="header">
             <h1>🌍 全球资讯简报</h1>
-            <div class="date">2026年12月18日 星期五</div>
-            <div class="time">SGT 07:15 | UTC 2026-12-17 23:15</div>
+            <div class="date">2026年12月21日 星期一</div>
+            <div class="time">SGT 07:15 | UTC 2026-12-20 23:15</div>
         </div>
 
         <div class="ticker-bar">
-            <div class="ticker-item"><span class="label">S&amp;P 500:</span><span class="value up">7,196.60 ▲3.19%</span></div>
-            <div class="ticker-item"><span class="label">纳斯达克:</span><span class="value up">24,420.18 ▲4.14%</span></div>
-            <div class="ticker-item"><span class="label">道指:</span><span class="value up">48,973.79 ▲2.21%</span></div>
-            <div class="ticker-item"><span class="label">Drewry WCI:</span><span class="value up">$4,609/FEU ▲6%</span></div>
-            <div class="ticker-item"><span class="label">WTI原油:</span><span class="value up">$80.64 ▲2.94%</span></div>
-            <div class="ticker-item"><span class="label">ECB存款利率:</span><span class="value">2.75% (已加息25bp)</span></div>
-            <div class="ticker-item"><span class="label">日本央行利率预期:</span><span class="value">1.50% (12/18待公布)</span></div>
+            <div class="ticker-item"><span class="label">S&amp;P 500:</span><span class="value up">7,301 ▲1.46%</span></div>
+            <div class="ticker-item"><span class="label">纳斯达克100:</span><span class="value up">27,827 ▲1.53%</span></div>
+            <div class="ticker-item"><span class="label">道指:</span><span class="value up">49,575 ▲1.23%</span></div>
+            <div class="ticker-item"><span class="label">上海—鹿特丹:</span><span class="value up">$4,869/FEU ▲15%</span></div>
+            <div class="ticker-item"><span class="label">WTI原油:</span><span class="value">$81.25 (周涨超5%)</span></div>
+            <div class="ticker-item"><span class="label">布伦特原油:</span><span class="value up">$90.01 ▲0.39%</span></div>
+            <div class="ticker-item"><span class="label">今日关注:</span><span class="value">中国12月LPR报价</span></div>
+        </div>
+
+        <div class="nav-bar">
+            <a href="#shipping">🚢 航运与供应链</a>
+            <a href="#politics">🏛️ 国际时政</a>
+            <a href="#finance">📈 财经与市场</a>
+            <a href="#ai">🤖 AI与机器人</a>
         </div>
 
         <div class="content">
             <div class="highlight-box">
                 <div class="label">📌 今日核心关注</div>
-                <div class="text">欧美央行决议分化：欧洲央行年内第三次加息25个基点至2.75%，英国央行则以5比4票意外维持4.00%不变；市场聚焦今日日本央行利率决议（预期加息25bp至1.50%，尚未公布）。美股芯片股强势反弹，标普500大涨3.19%、英伟达涨11.75%，但美光盘后财报后回落。中东航运安全再度恶化，多艘油轮遇袭及沙特关联油轮在亚丁湾沉没推高运价与油价。</div>
+                <div class="text">中东航运安全再度告急：伊朗革命卫队称周日两艘油轮在霍尔木兹海峡触雷起火，伊拉克法奥外海另有油轮遭抛射物击中，布伦特原油周五收于90.01美元/桶（周涨超5%）。美国参议院全票通过史上最严AI芯片出口管制法案（S.6088），众议院预计周一表决。集运市场呈现“近强远弱”：马士基、MSC、达飞宣布2027年1月1日大幅涨价，美东现货运价突破1万美元/FEU，但BIMCO警告2028年全球船队扩张24.7%及苏伊士复航将带来过剩压力。机器人领域，英伟达SuperSONIC单一视觉策略与宇树300小时G1开源数据集推动具身智能加速落地。</div>
             </div>
 
             <div class="stats-row">
                 <div class="stat-card"><div class="num">24</div><div class="label">精选全球资讯</div></div>
-                <div class="stat-card"><div class="num">+3.19%</div><div class="label">标普500单日涨幅</div></div>
-                <div class="stat-card"><div class="num">$4,609</div><div class="label">Drewry WCI综合指数</div></div>
-                <div class="stat-card"><div class="num">$133B</div><div class="label">三星德州芯片投资上限</div></div>
+                <div class="stat-card"><div class="num">$90.01</div><div class="label">布伦特原油收盘（美元/桶）</div></div>
+                <div class="stat-card"><div class="num">$7,000</div><div class="label">2027年1月欧线FAK运价/FEU</div></div>
+                <div class="stat-card"><div class="num">+24.7%</div><div class="label">2028年全球集装箱船队预计增幅</div></div>
             </div>
 
             <!-- 航运板块 -->
-            <div class="section">
+            <div class="section" id="shipping">
                 <div class="section-title"><span class="section-icon">🚢</span>航运与供应链</div>
 
                 <div class="news-item shipping">
                     <div class="news-header">
-                        <div class="news-title">Drewry世界集装箱指数（WCI）上涨6%至4,609美元/FEU，亚欧航线领涨</div>
-                        <span class="news-time">12-17 评估</span>
+                        <div class="news-title">霍尔木兹海峡两艘油轮周日触雷起火，伊拉克法奥外海油轮遭不明抛射物击中</div>
+                        <span class="news-time">12-20/21 报道</span>
                     </div>
-                    <div class="news-desc">Drewry 12月17日评估显示，WCI综合指数周环比上涨6%至每40英尺集装箱4,609美元，连续第三周上涨。受船公司附加费及春节前备货、欧线长约季需求推动，上海—鹿特丹上涨15%至4,869美元/FEU，上海—热那亚上涨15%至6,670美元/FEU；跨太平洋航线分化，上海—洛杉矶下跌3%至6,316美元/FEU，上海—纽约上涨4%至7,660美元/FEU。</div>
-                    <div class="news-source">来源：<a href="https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry" target="_blank">Drewry</a></div>
+                    <div class="news-desc">伊朗伊斯兰革命卫队（IRGC）周日宣布，两艘油轮在霍尔木兹海峡未经授权航线航行时触雷起火；伊朗海军另证实一艘油轮在海峡以东触雷。英国海上贸易行动办公室（UKMTO）通报，一艘油轮在伊拉克法奥以南22.5海里处被不明抛射物击中船体受损，无人员伤亡。伊朗副外长加里巴巴迪表示，只要当前局势持续，德黑兰将继续禁止军舰和军事装备通过霍尔木兹海峡。</div>
+                    <div class="news-source">来源：<a href="https://stocknow.ai/en/breaking-news/idrz1ewc5h6eywun55sn9vxg/daily-asia-pac-opening-news-21st-december-2026" target="_blank">StockNow / Newsquawk</a>（援引 IRGC、Mehr News、Tasnim、UKMTO）</div>
                 </div>
 
                 <div class="news-item shipping">
                     <div class="news-header">
-                        <div class="news-title">霍尔木兹海峡局势升级：伊朗称两艘油轮触雷，单日多达八艘油轮成袭击目标</div>
-                        <span class="news-time">12-17 报道</span>
+                        <div class="news-title">马士基、MSC、达飞宣布2027年元旦涨价：欧线FAK达7,000美元/FEU，美东现货突破1万美元</div>
+                        <span class="news-time">12-19 报道</span>
                     </div>
-                    <div class="news-desc">伊朗方面称两艘油轮在霍尔木兹海峡附近触雷；航运媒体Seatrade Maritime报道，12月17日阿拉伯湾、霍尔木兹海峡及阿曼湾有多达八艘油轮在一天内成为袭击目标，另有油轮在伊拉克巴士拉港附近领海因无人机袭击受损。中东航运危机进一步加深。</div>
-                    <div class="news-source">来源：<a href="https://www.seatrade-maritime.com/" target="_blank">Seatrade Maritime</a> / <a href="https://www.unitedagainstnucleariran.com/analysis/iran-shipping-update-december-17-2026" target="_blank">UANI</a></div>
+                    <div class="news-desc">受美国潜在关税提前备货与春节前订舱推动，MSC与达飞宣布2027年1月1日起亚洲—北欧FAK运价升至7,000美元/FEU，亚洲—西地中海分别达8,500和8,600美元/FEU；马士基同步征收2,000美元/FEU旺季附加费。Freight Right数据显示中国—美西现货运价突破7,000美元/FEU、美东突破10,000美元/FEU。截至12月18日当周，Drewry上海—鹿特丹运价周涨15%至4,869美元/FEU，上海—纽约涨4%至7,660美元/FEU。</div>
+                    <div class="news-source">来源：<a href="https://freightapis.dev/news/maersk-msc-and-cma-cgm-lead-ocean-carrier-rate-hikes-ahead-of-chinese-new-year" target="_blank">FreightAPIs</a> / The Loadstar / Drewry</div>
                 </div>
 
                 <div class="news-item shipping">
                     <div class="news-header">
-                        <div class="news-title">沙特关联油轮“Lilac”号在亚丁湾遇袭沉没，多名船员失踪</div>
-                        <span class="news-time">12-17 报道</span>
+                        <div class="news-title">洛杉矶/长滩港铁路拥堵致集装箱滞留达14天，耐克警告数亿美元营收压力延续至2027上半年</div>
+                        <span class="news-time">12-19 报道</span>
                     </div>
-                    <div class="news-desc">一艘悬挂多米尼克旗、与沙特航运利益相关的成品油轮“Lilac”号在吉布提附近亚丁湾水域遭不明抛射物击中后沉没，造成多名船员失踪、数人受伤。疑似胡塞武装发动的袭击令红海—亚丁湾航道风险溢价再度攀升。</div>
-                    <div class="news-source">来源：<a href="https://splash247.com/middle-east-shipping-crisis-deepens-with-tanker-sinking-and-missing-crews/" target="_blank">Splash247</a> / <a href="https://www.lloydslist.com/LL1159633/Saudilinked-tanker-sunk-in-Gulf-of-Aden-attack-four-crew-missing" target="_blank">Lloyd's List</a></div>
+                    <div class="news-desc">货代Zencargo报告称，洛杉矶港与长滩港铁路拥堵已将集装箱平均滞留时间推高至创纪录的14天；欧洲方面，汉堡港堆场利用率达98%—99%，不来梅港超过100%。Xeneta指出11月亚欧航线准班率仅约4%。耐克管理层在12月18日财报电话会上警告，北美港口拥堵将延续至2027年上半年，预计造成数亿美元营收压力。</div>
+                    <div class="news-source">来源：<a href="https://freightapis.dev/news/maersk-msc-and-cma-cgm-lead-ocean-carrier-rate-hikes-ahead-of-chinese-new-year" target="_blank">FreightAPIs</a> / Zencargo / Xeneta / The Loadstar</div>
                 </div>
 
                 <div class="news-item shipping">
                     <div class="news-header">
-                        <div class="news-title">苏伊士运河12月上半月通行量同比增36.7%，收入翻倍至3.73亿美元</div>
-                        <span class="news-time">12-16/17 报道</span>
+                        <div class="news-title">苏伊士运河集装箱船通行量创三年新高，年底绕行好望角船舶预计降至110艘以下</div>
+                        <span class="news-time">12-19 报道</span>
                     </div>
-                    <div class="news-desc">随着班轮公司逐步恢复通行，苏伊士运河12月1日至15日收入同比增长100.5%至3.73亿美元，船舶通行量同比增加36.7%。不过，红海集装箱航线重新部署虽在加速，部分长期合同运价仍较2026年水平高出200至500美元/FEU。</div>
-                    <div class="news-source">来源：<a href="https://container-news.com/suez-canal-revenues-double-as-vessel-traffic-surges-in-first-half-of-december/" target="_blank">Container News</a> / <a href="https://www.seatrade-maritime.com/containers/red-sea-container-line-redeployment-gathers-pace" target="_blank">Seatrade Maritime</a></div>
+                    <div class="news-desc">Linerlytica数据显示，绕行好望角的集装箱船数量预计从2026年初的350多艘降至年底不足110艘。因霍尔法坎港延误长达四周，MSC取消Shikra航线中东挂靠，改以6,000 TEU船舶部署Clanga航线；马士基与赫伯罗特Gemini网络新增香港东向挂靠，目标准班率超90%（9—10月实际为66.3%）；韩国HMM确认2027年4月起欧洲航线全面重返红海。</div>
+                    <div class="news-source">来源：<a href="https://see.news/suez-canal-container-ship-traffic-hits-three-year-high-as-shipping-lines-prepare-wider-return-in-2027" target="_blank">SEE News</a> / Linerlytica</div>
                 </div>
 
                 <div class="news-item shipping">
                     <div class="news-header">
-                        <div class="news-title">DP World在欧洲支线网络投入四艘甲醇双燃料集装箱船</div>
-                        <span class="news-time">12-16/17 报道</span>
+                        <div class="news-title">BIMCO：全球集装箱船队2028年将扩张24.7%至4,320万TEU，创纪录订单与苏伊士复航或压低运价</div>
+                        <span class="news-time">12-18 发布</span>
                     </div>
-                    <div class="news-desc">DP World旗下Shipping Solutions EAM在欧洲航运网络新增四艘甲醇双燃料集装箱船，合计增加5,000 TEU运力。其中“DP World London”“DP World Antwerp”和“DP World Rotterdam”号服务于北欧网络，推动区域支线船队低碳化。</div>
-                    <div class="news-source">来源：<a href="https://www.marinelink.com/news/dp-world-adds-four-methanolready-545119" target="_blank">MarineLink</a> / <a href="https://www.engine.online/news/four-methanol-capable-feeders-join-dp-worlds-european-network-85b7" target="_blank">ENGINE</a></div>
+                    <div class="news-desc">BIMCO最新展望预计，2027—2028年全球集装箱船队将新增860万TEU（+24.7%）至4,320万TEU，当前手持订单达创纪录的1,590万TEU（占现有船队46%）。随着2027年一季度苏伊士航线全面正常化，航程缩短将释放额外运力，而港口拥堵（2026年吸收约9%运力，近期超10%）与降速航行难以完全消化新船交付，运价、租金及二手船价面临下行压力，3,000 TEU以下支线船相对抗跌。</div>
+                    <div class="news-source">来源：<a href="https://www.maritimegateway.com/global-container-fleet-to-expand-25-by-2028-as-record-deliveries-and-suez-return-threaten-freight-rates/" target="_blank">Maritime Gateway</a> / BIMCO</div>
                 </div>
 
                 <div class="news-item shipping">
                     <div class="news-header">
-                        <div class="news-title">Premier Alliance公布2027年东西向航线网络，规划重返苏伊士运河</div>
-                        <span class="news-time">12-15/16 报道</span>
+                        <div class="news-title">胡塞武装称袭击沙特吉达港及燃气设施，伊拉克拟吸引美企建设绕开霍尔木兹的输油管道</div>
+                        <span class="news-time">12-20/21 报道</span>
                     </div>
-                    <div class="news-desc">由ONE、HMM和阳明海运组成的Premier Alliance公布2027年东西向服务网络，明确以“规划经苏伊士运河航线”为基础调整欧洲及地中海挂靠港序，并计划在2027年4月至5月全面恢复苏伊士通行，东西向集运网络重构加速。</div>
-                    <div class="news-source">来源：<a href="https://theloadstar.com/premier-alliance-unveils-2027-network-while-gemini-teases-changes/" target="_blank">The Loadstar</a> / <a href="https://splash247.com/container-alliances-redraw-port-call-maps-for-2027/" target="_blank">Splash247</a></div>
+                    <div class="news-desc">也门胡塞武装发言人称对沙特吉达港、燃气公司及私营工业设施发动三次行动，以报复沙特对Ras Isa港的袭击；沙特主导联军证实拦截了针对吉达的无人机。与此同时，伊拉克正加速与埃克森美孚、雪佛龙谈判，拟以优惠油田合同吸引美企投资，并筹资建设绕开霍尔木兹海峡的输油管道。中国海关数据显示，11月中国自沙特原油进口量同比增长60%。</div>
+                    <div class="news-source">来源：<a href="https://stocknow.ai/en/breaking-news/idrz1ewc5h6eywun55sn9vxg/daily-asia-pac-opening-news-21st-december-2026" target="_blank">StockNow / Newsquawk</a></div>
                 </div>
             </div>
 
             <!-- 时政板块 -->
-            <div class="section">
+            <div class="section" id="politics">
                 <div class="section-title"><span class="section-icon">🏛️</span>国际时政</div>
 
                 <div class="news-item politics">
                     <div class="news-header">
-                        <div class="news-title">欧盟正式通过对俄第22轮制裁方案，泽连斯基访问布鲁塞尔</div>
-                        <span class="news-time">12-17 报道</span>
+                        <div class="news-title">美参议院全票通过史上最严AI芯片出口管制法案，众议院预计周一表决</div>
+                        <span class="news-time">12-20/21 报道</span>
                     </div>
-                    <div class="news-desc">欧盟理事会12月17日正式通过对俄罗斯的第22轮制裁方案，并将相关经济制裁延长至2029年。新措施包括禁止俄罗斯运动员、作战人员入境及针对加密资产的限制。乌克兰总统泽连斯基同期访问布鲁塞尔，争取欧洲持续支持。</div>
-                    <div class="news-source">来源：<a href="https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates" target="_blank">The Guardian</a></div>
+                    <div class="news-desc">美国参议院周日凌晨以一致同意方式通过S.6088《出口管制现代化法案》，将《AI OVERWATCH法案》《MATCH法案》和《芯片安全法案》打包合并，被称为“史上最强出口管制组合”。美国商务部长卢特尼克承认“走私确实存在”。众议院预计周一依据暂停议事规则程序进行表决，需获得三分之二多数支持。</div>
+                    <div class="news-source">来源：<a href="https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html" target="_blank">Yahoo Finance</a> / <a href="https://aiweekly.co/ai-news-today" target="_blank">AI Weekly</a></div>
                 </div>
 
                 <div class="news-item politics">
                     <div class="news-header">
-                        <div class="news-title">菲律宾副总统莎拉·杜特尔特在弹劾审判中被定罪，终身禁止担任公职</div>
-                        <span class="news-time">12-17 报道</span>
+                        <div class="news-title">特朗普称两周内让伊朗“无油可出”，以色列总理艾森科特周二访美白宫</div>
+                        <span class="news-time">12-20/21 报道</span>
                     </div>
-                    <div class="news-desc">据Just Security 12月17日全球要闻汇总，菲律宾副总统莎拉·杜特尔特在弹劾审判中被定罪，并被终身禁止担任公职。这一裁决对菲律宾政坛格局及2028年大选选情产生深远影响。</div>
-                    <div class="news-source">来源：<a href="https://www.justsecurity.org/179308/early-edition-december-17-2026/" target="_blank">Just Security</a></div>
+                    <div class="news-desc">特朗普周五表示，美国需要一项允许其“完成对伊朗行动”的国防法案。以色列总理艾森科特定于周二（12月22日）在白宫会晤特朗普，将以防止伊朗获得核武器为首要任务，并承诺迅速推进特朗普的加沙计划（Axios）。伊朗总统佩泽希齐扬称正筹备替代石油出口路线以应对制裁与海上封锁；伊朗内阁批准12月22日全国政府机关放假一天以节约能源。</div>
+                    <div class="news-source">来源：<a href="https://stocknow.ai/en/breaking-news/idrz1ewc5h6eywun55sn9vxg/daily-asia-pac-opening-news-21st-december-2026" target="_blank">StockNow / Newsquawk</a> / Axios</div>
                 </div>
 
                 <div class="news-item politics">
                     <div class="news-header">
-                        <div class="news-title">特朗普否决《爱泼斯坦档案透明法案II》，国会将投票决定是否推翻</div>
-                        <span class="news-time">12-16/17 报道</span>
+                        <div class="news-title">俄称乌军再度袭击刻赤大桥，欧洲多国情报机构限制与美共享对俄打击情报</div>
+                        <span class="news-time">12-20/21 报道</span>
                     </div>
-                    <div class="news-desc">美国总统特朗普否决了《爱泼斯坦档案透明法案II》，国会即将就推翻总统否决进行投票。围绕爱泼斯坦案文件公开的立法博弈持续发酵，成为美国国内政治与司法透明度争议的焦点。</div>
-                    <div class="news-source">来源：<a href="https://www.justsecurity.org/179308/early-edition-december-17-2026/" target="_blank">Just Security</a></div>
+                    <div class="news-desc">俄罗斯称乌克兰在临时节日停火生效前不到一周，近日第二次袭击连接克里米亚的刻赤大桥。《华尔街日报》报道，部分欧洲情报机构已开始限制与美国共享乌克兰打击俄罗斯计划的情报，担忧特朗普政府反对相关行动或向莫斯科泄密。《金融时报》称，美国情报显示俄罗斯格鲁乌（GRU）是上周贝尔格莱德附近军工厂致命爆炸的幕后黑手；加拿大谴责俄无人机袭击罗马尼亚黑海领海内三艘商船。</div>
+                    <div class="news-source">来源：<a href="https://stocknow.ai/en/breaking-news/idrz1ewc5h6eywun55sn9vxg/daily-asia-pac-opening-news-21st-december-2026" target="_blank">StockNow / Newsquawk</a> / WSJ / FT</div>
                 </div>
 
                 <div class="news-item politics">
                     <div class="news-header">
-                        <div class="news-title">以色列总理艾森科特定于12月22日访问白宫会晤特朗普</div>
-                        <span class="news-time">12-17 报道</span>
+                        <div class="news-title">美加贸易谈判临近1月关税升级节点，卡尼称协议“几近达成”</div>
+                        <span class="news-time">12-20/21 报道</span>
                     </div>
-                    <div class="news-desc">以色列总理加迪·艾森科特（Gadi Eisenkot）将于12月22日在白宫与美国总统特朗普会晤。此前特朗普就俄乌战争发表相关言论，泽连斯基作出回应，美以及跨大西洋外交互动密集。</div>
-                    <div class="news-source">来源：<a href="https://www.justsecurity.org/179308/early-edition-december-17-2026/" target="_blank">Just Security</a></div>
+                    <div class="news-desc">特朗普此前威胁自2027年1月1日起将对加拿大产汽车及卡车的关税翻倍至50%，加拿大总理卡尼向Radio-Canada表示谈判“几近达成”，但仍有问题待解决。特朗普同时要求解决对韩贸易逆差，并举例称一家安大略企业因每周支付50万美元美国关税，正将两条生产线迁往得克萨斯州。</div>
+                    <div class="news-source">来源：<a href="https://stocknow.ai/en/breaking-news/idrz1ewc5h6eywun55sn9vxg/daily-asia-pac-opening-news-21st-december-2026" target="_blank">StockNow / Newsquawk</a> / Radio-Canada</div>
                 </div>
 
                 <div class="news-item politics">
                     <div class="news-header">
-                        <div class="news-title">四名尼泊尔籍联合国维和人员在戈兰高地遭以色列炮击身亡</div>
-                        <span class="news-time">12-16/17 报道</span>
+                        <div class="news-title">中国11月恢复向美国出口镓，商务部延长美欧韩三元乙丙橡胶反倾销税五年</div>
+                        <span class="news-time">12-20/21 报道</span>
                     </div>
-                    <div class="news-desc">四名来自尼泊尔的联合国维和人员在戈兰高地遭以色列炮兵火力袭击身亡，引发国际社会对维和人员安全及冲突外溢风险的强烈关切。</div>
-                    <div class="news-source">来源：<a href="https://www.justsecurity.org/179308/early-edition-december-17-2026/" target="_blank">Just Security</a></div>
+                    <div class="news-desc">中国海关数据显示，11月中国向美国出口镓，为2023年实施战略金属出口管制以来首次。中国商务部宣布，自12月20日起对原产于美国、欧盟和韩国的进口三元乙丙橡胶（EPDM）继续征收五年反倾销税，税率分别为：美国企业214.9%—222%，韩国企业12.5%—24.5%，欧盟企业14.7%—31.7%。</div>
+                    <div class="news-source">来源：<a href="https://stocknow.ai/en/breaking-news/idrz1ewc5h6eywun55sn9vxg/daily-asia-pac-opening-news-21st-december-2026" target="_blank">StockNow / Newsquawk</a> / 中国商务部</div>
                 </div>
 
                 <div class="news-item politics">
                     <div class="news-header">
-                        <div class="news-title">意大利出台未成年人社交媒体禁令，国际刑事法院公布委内瑞拉官员逮捕令</div>
-                        <span class="news-time">12-16/17 报道</span>
+                        <div class="news-title">美国会年末冲刺1.15万亿美元国防法案，参议院否决特朗普FTC提名人选</div>
+                        <span class="news-time">12-20/21 报道</span>
                     </div>
-                    <div class="news-desc">意大利通过针对未成年人的社交媒体限制措施，禁止13岁以下儿童使用社交媒体，并限制15岁以下青少年独立访问；与此同时，国际刑事法院（ICC）公布针对委内瑞拉安全官员的新逮捕令，聚焦人权问责。</div>
-                    <div class="news-source">来源：<a href="https://www.justsecurity.org/179308/early-edition-december-17-2026/" target="_blank">Just Security</a></div>
+                    <div class="news-desc">《金融时报》报道，美国会议员在年底前批准1.15万亿美元国防政策法案的窗口正在收窄，民主党推动限制特朗普对伊朗发动进攻性军事行动的权力，可能使该法案65年来首次受阻。参议院确认Brian Johnson执掌消费者金融保护局（CFPB）及多名SEC、CFTC委员，但以四名共和党参议员倒戈否决了特朗普提名的FTC委员Chris Mufarrige。</div>
+                    <div class="news-source">来源：<a href="https://stocknow.ai/en/breaking-news/idrz1ewc5h6eywun55sn9vxg/daily-asia-pac-opening-news-21st-december-2026" target="_blank">StockNow / Newsquawk</a> / FT</div>
                 </div>
             </div>
 
             <!-- 财经板块 -->
-            <div class="section">
+            <div class="section" id="finance">
                 <div class="section-title"><span class="section-icon">📈</span>财经与市场</div>
 
                 <div class="news-item finance">
                     <div class="news-header">
-                        <div class="news-title">美股12月17日大幅收高：标普500涨3.19%，英伟达飙升11.75%</div>
-                        <span class="news-time">12-17 收盘</span>
+                        <div class="news-title">美股周五全线收高：标普500涨1.46%报7,301点，市场广度改善</div>
+                        <span class="news-time">12-18 收盘</span>
                     </div>
-                    <div class="news-desc">受半导体板块反弹及美国商务部长卢特尼克参议院听证会影响，标普500指数收涨3.19%报7,196.60点，纳斯达克综合指数涨4.14%报24,420.18点，道琼斯工业指数涨2.21%报48,973.79点。费城半导体指数涨8.65%，英伟达收于137.77美元（+11.75%），AMD涨11.6%，VIX恐慌指数回落14.26%至20.38。</div>
-                    <div class="news-source">来源：<a href="https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026" target="_blank">The Company Chronicle</a> / <a href="https://finance.yahoo.com/quote/%5EGSPC/history/" target="_blank">Yahoo Finance</a></div>
+                    <div class="news-desc">美股周五延续修复，标普500指数收涨1.46%报7,301点，纳斯达克100指数涨1.53%报27,827点，道琼斯工业指数涨1.23%报49,575点，罗素2000指数涨0.72%报2,687点，所有板块均录得上涨。美光科技因财报超预期幅度收窄及消费级NAND需求指引偏软而逆势走弱。本周为圣诞节前最后一个完整交易周，市场聚焦四巫日及中国12月LPR报价。</div>
+                    <div class="news-source">来源：<a href="https://stocknow.ai/en/breaking-news/idrz1ewc5h6eywun55sn9vxg/daily-asia-pac-opening-news-21st-december-2026" target="_blank">StockNow / Newsquawk</a></div>
                 </div>
 
                 <div class="news-item finance">
                     <div class="news-header">
-                        <div class="news-title">欧洲央行年内第三次加息25个基点，存款利率升至2.75%</div>
-                        <span class="news-time">12-17 决议</span>
+                        <div class="news-title">中东油轮遇袭推升油价周涨超5%：WTI收于81.25美元，布伦特站上90美元</div>
+                        <span class="news-time">12-18 收盘</span>
                     </div>
-                    <div class="news-desc">欧洲央行12月17日宣布加息25个基点，将存款便利利率上调至2.75%，为2026年内第三次加息。欧央行同时上调通胀预期，预计2026年和2027年通胀率均为3.1%，强调通胀压力仍具黏性。</div>
-                    <div class="news-source">来源：<a href="https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html" target="_blank">CNBC</a></div>
+                    <div class="news-desc">受中东油轮接连遇袭及霍尔木兹海峡供应担忧影响，国际油价本周反弹超5%。WTI原油周五收于每桶81.25美元，布伦特原油收涨0.35美元（+0.39%）报每桶90.01美元。此外，特朗普在Truth Social发文称，若美联储降息3个百分点，美国未来10年可增加20万亿美元收益，持续向货币政策施压。</div>
+                    <div class="news-source">来源：<a href="https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/" target="_blank">EnergyNow</a> / <a href="https://tradingeconomics.com/commodity/crude-oil" target="_blank">Trading Economics</a></div>
                 </div>
 
                 <div class="news-item finance">
                     <div class="news-header">
-                        <div class="news-title">英国央行意外以5比4票维持利率在4.00%不变，英镑承压</div>
-                        <span class="news-time">12-17 决议</span>
+                        <div class="news-title">韩文秀：2027年中国将实施更加积极的财政政策，推动物价温和回升与人民币有序升值</div>
+                        <span class="news-time">12-20/21 报道</span>
                     </div>
-                    <div class="news-desc">英国央行货币政策委员会以5比4的接近票数决定维持基准利率在4.00%不变，出乎部分市场预期。决议公布后英镑走弱，市场重新评估英国后续降息路径及财政前景。</div>
-                    <div class="news-source">来源：<a href="https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html" target="_blank">CNBC</a></div>
+                    <div class="news-desc">据央视报道，中央财办副主任韩文秀表示，2027年中国将实施更加积极的财政政策，适度物价回升与人民币有序升值有利于经济发展；重申地方政府须在2028年底前化解隐性债务，融资平台须在2027年6月底前退出平台名单。此外，截至12月18日，沪深交易所IPO终止数量创年内单月新高，监管层要求加强IPO、再融资及两融逆周期调节。</div>
+                    <div class="news-source">来源：<a href="https://stocknow.ai/en/breaking-news/idrz1ewc5h6eywun55sn9vxg/daily-asia-pac-opening-news-21st-december-2026" target="_blank">StockNow / Newsquawk</a> / CCTV</div>
                 </div>
 
                 <div class="news-item finance">
                     <div class="news-header">
-                        <div class="news-title">日本央行12月18日议息前瞻：市场普遍预期加息25个基点至1.50%</div>
-                        <span class="news-time">12-18 待公布</span>
+                        <div class="news-title">OpenAI芯片贷款期限被压缩至3年：2026年现金消耗预计达450亿美元</div>
+                        <span class="news-time">12-20 报道</span>
                     </div>
-                    <div class="news-desc">日本央行将于12月18日公布利率决议（截至本简报发布时尚未公布）。经济日历显示当前利率为1.25%，市场共识预期加息25个基点至1.50%，若落地将创约31年来最高水平，日元及全球债市波动值得关注。</div>
-                    <div class="news-source">来源：<a href="https://www.investing.com/economic-calendar/interest-rate-decision-165" target="_blank">Investing.com</a> / <a href="https://tradingeconomics.com/japan/interest-rate" target="_blank">Trading Economics</a></div>
+                    <div class="news-desc">据《金融时报》（路透社转载）报道，私人贷款机构正将OpenAI的芯片融资贷款期限从5年压缩至3年，部分机构甚至要求提前于租约到期前还款。OpenAI预计2026年现金消耗达450亿美元（高于2025年的250亿美元），2027年将达400亿美元；由于缺乏主要评级机构信用评级，公司正寻求在IPO前扩大数十亿美元循环信贷额度。</div>
+                    <div class="news-source">来源：<a href="https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f" target="_blank">Financial Times</a> / Reuters</div>
                 </div>
 
                 <div class="news-item finance">
                     <div class="news-header">
-                        <div class="news-title">美光科技Q1营收同比大增366%至636亿美元，盘后股价仍回落逾4%</div>
-                        <span class="news-time">12-17 盘后</span>
+                        <div class="news-title">英美资源智利Los Bronces铜矿被勒令停产10天，全球铜供应再添扰动</div>
+                        <span class="news-time">12-20/21 报道</span>
                     </div>
-                    <div class="news-desc">美光科技12月17日盘后公布2027财年Q1财报，营收同比增长366%至636亿美元，超出市场预期并给出680亿美元的下季度指引，同时追加股票回购。但因AI资本开支上升，股价盘后下跌约4.4%至6%。</div>
-                    <div class="news-source">来源：<a href="https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/" target="_blank">StockAnalysis</a> / <a href="https://finance.yahoo.com/technology/articles/micron-shares-fall-despite-earnings-212400328.html" target="_blank">Yahoo Finance</a></div>
+                    <div class="news-desc">智利环境监管机构下令英美资源集团（Anglo American）旗下的Los Bronces铜矿暂停运营10天，原因是近期发生的多起泄漏事故影响了圣地亚哥的饮用水源。作为全球最大铜生产国，智利近期多次出现生产挫折，此次停产进一步加剧了市场对全球铜供应的担忧。</div>
+                    <div class="news-source">来源：<a href="https://stocknow.ai/en/breaking-news/idrz1ewc5h6eywun55sn9vxg/daily-asia-pac-opening-news-21st-december-2026" target="_blank">StockNow / Newsquawk</a></div>
                 </div>
 
                 <div class="news-item finance">
                     <div class="news-header">
-                        <div class="news-title">油价金价齐涨：WTI原油升至80.64美元，黄金期货突破3,719美元</div>
-                        <span class="news-time">12-17 收盘</span>
+                        <div class="news-title">德国明年拟发行创纪录债务扩大财政赤字，日本单股期权日均成交量近乎翻倍</div>
+                        <span class="news-time">12-20/21 报道</span>
                     </div>
-                    <div class="news-desc">受中东油轮遇袭及曼德海峡附近沉船事件影响，WTI原油期货上涨2.94%至每桶80.64美元，布伦特原油上涨1.54%至87.51美元；黄金期货上涨2.22%至每盎司3,719.50美元。美国10年期国债收益率升至约4.97%，30年期房贷利率均值报7.15%。</div>
-                    <div class="news-source">来源：<a href="https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026" target="_blank">The Company Chronicle</a></div>
+                    <div class="news-desc">德国计划在明年发行创纪录规模的国债并扩大预算赤字，以支持总理默茨推动的经济复苏，这将考验德国作为唯一拥有三大机构最高评级的G7国家能否保住顶级信用评级。日本方面，大阪交易所数据显示，日本单股期权市场日均成交量今年几乎翻倍至约25,500张合约，显示市场培育举措开始见效。</div>
+                    <div class="news-source">来源：<a href="https://stocknow.ai/en/breaking-news/idrz1ewc5h6eywun55sn9vxg/daily-asia-pac-opening-news-21st-december-2026" target="_blank">StockNow / Newsquawk</a> / Osaka Exchange</div>
                 </div>
             </div>
 
             <!-- AI与机器人板块 -->
-            <div class="section">
+            <div class="section" id="ai">
                 <div class="section-title"><span class="section-icon">🤖</span>AI与机器人</div>
 
                 <div class="news-item ai">
                     <div class="news-header">
-                        <div class="news-title">Physical Intelligence发布π1机器人基础模型，任务持续时间延长10倍</div>
-                        <span class="news-time">12-16 发布</span>
+                        <div class="news-title">英伟达发布SuperSONIC人形机器人统一策略：单一RGB视觉完成爬楼梯、开门与抓取</div>
+                        <span class="news-time">12-18/20 报道</span>
                     </div>
-                    <div class="news-desc">旧金山机器人初创公司Physical Intelligence于12月16日发布80亿参数的机器人基础模型π1，采用动作原生多模态预训练，将机器人连续执行任务的时间跨度提升至接近7分钟，较上一代π0.7延长约10倍。</div>
-                    <div class="news-source">来源：<a href="https://humanoid.guide/physical-intelligence-releases-%CF%801-robot-foundation-model/" target="_blank">Humanoid Guide</a> / <a href="https://opentools.ai/news/physical-intelligence-pi1-robot-model-7-minute-task-horizon-api-beta-explained" target="_blank">OpenTools</a></div>
+                    <div class="news-desc">英伟达GEAR机器人实验室展示SuperSONIC单一相机感知策略，在宇树G1人形机器人上实现行走、爬楼梯、开门与抓取一体化：在未见过的房间中导航成功率达97%（184次中完成178次），楼梯通过171/176次，桌面抓取94/100次。训练结合20,660次真实人类遥操作抓取与3,382个仿真场景，并可由GPT-6 Astra等上层模型下达指令完成连续配送。英伟达计划开源代码及平板控制应用。</div>
+                    <div class="news-source">来源：<a href="https://dailyaibrief.com/news/nvidia-supersonic-humanoid-policy-unitree-g1-EoACQ9LZ" target="_blank">Daily AI Brief</a> / <a href="https://nvlabs.github.io/SuperSONIC/" target="_blank">NVIDIA GEAR</a></div>
                 </div>
 
                 <div class="news-item ai">
                     <div class="news-header">
-                        <div class="news-title">谷歌推出Gemini Live 1与首款全双工语音模型Gemini Live Duplex 1</div>
-                        <span class="news-time">12-17 发布</span>
+                        <div class="news-title">宇树科技开源300小时G1人形机器人全身操作数据集，覆盖213项任务</div>
+                        <span class="news-time">12-19/20 发布</span>
                     </div>
-                    <div class="news-desc">谷歌12月17日发布Gemini Live 1和Gemini Live Duplex 1语音模型。Duplex 1基于低延迟音视频对话架构，支持边看边听边说的全双工自然交互，API定价为每分钟0.09美元；Live 1则支持95%的隐式缓存及多语言能力。</div>
-                    <div class="news-source">来源：<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/" target="_blank">Google Blog</a> / <a href="https://deepmind.google/models/model-cards/gemini-live-duplex-1/" target="_blank">Google DeepMind</a></div>
+                    <div class="news-desc">宇树科技于12月19日开源UnifoLM-WBT-Dataset V3.0，包含300多小时G1人形机器人真实世界全身操作数据，涵盖25,760条遥操作演示、213项任务和200多种交互物体。数据集采用LeRobot v3.0流式格式，配备四个同步480x640 RGB摄像头（头部双目+双腕部）及36维状态向量，支持BrainCo、Inspire灵巧手及Dex1平行夹爪。</div>
+                    <div class="news-source">来源：<a href="https://pandaily.com/unitree-open-sources-unifolm-wbt-dataset-v3-humanoid-manipulation" target="_blank">Pandaily</a> / <a href="https://aiweekly.co/ai-news-today" target="_blank">AI Weekly</a></div>
                 </div>
 
                 <div class="news-item ai">
                     <div class="news-header">
-                        <div class="news-title">三星将美国德州芯片投资上限提高至1,330亿美元，新增三座泰勒晶圆厂</div>
-                        <span class="news-time">12-16 宣布</span>
+                        <div class="news-title">安川电机宣布2028年推出AI人形机器人，2027年3月新设人形机器人开发本部</div>
+                        <span class="news-time">12-20 报道</span>
                     </div>
-                    <div class="news-desc">三星电子12月16日宣布，将其在得克萨斯州的半导体投资从约370亿美元大幅提升至最高1,330亿美元，在泰勒新增三座晶圆厂，用于2纳米逻辑芯片及HBM高带宽存储器基底裸片生产。</div>
-                    <div class="news-source">来源：<a href="https://thenextweb.com/news/samsung-133b-us-chipmaking-taylor-texas-three-fabs" target="_blank">The Next Web</a> / <a href="https://www.vlsi.kr/en/samsung-texas-133b-expansion-2026-en/" target="_blank">VLSI Korea</a></div>
+                    <div class="news-desc">日本工业机器人巨头安川电机董事长兼社长小笠原浩在12月18日接受《西日本新闻》采访时表示，公司目标在2028年将AI驱动的人形机器人推向市场。为此，安川电机将在2027年3月的组织架构调整中新设“人形机器人开发本部”，加速从传统工业机器人向AI人形机器人领域拓展。</div>
+                    <div class="news-source">来源：<a href="https://dailyaibrief.com/news/yaskawa-electric-ai-humanoid-robot-2028-launch-KshJFu5H" target="_blank">Daily AI Brief</a> / <a href="https://www.nishinippon.co.jp/item/1573646/" target="_blank">西日本新闻</a></div>
                 </div>
 
                 <div class="news-item ai">
                     <div class="news-header">
-                        <div class="news-title">Anthropic携手Arm推进“模型硬件标准”（MHS），拓展AI智能体物理控制能力</div>
-                        <span class="news-time">12-16/17 发布</span>
+                        <div class="news-title">Anthropic限制Claude参与大模型预训练研究并推迟训练6周，英伟达与马斯克公开反对</div>
+                        <span class="news-time">12-20 报道</span>
                     </div>
-                    <div class="news-desc">Anthropic宣布与Arm及HHMI Janelia研究机构合作，共同推进Model Hardware Standard（MHS）规范，使AI智能体能够安全地连接并操作实验室设备、机器人、传感器及工厂设备，推动AI从数字世界向物理世界延伸。</div>
-                    <div class="news-source">来源：<a href="https://www.anthropic.com/news/model-hardware-standard-arm" target="_blank">Anthropic</a> / <a href="https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard" target="_blank">Arm Newsroom</a></div>
+                    <div class="news-desc">Anthropic宣布扩大AI研究安全限制，从下代Opus模型起屏蔽与大模型预训练相关的请求，确认下一代重大模型训练推迟六周，并测试14天等待期以防递归自我改进风险。12月20日，英伟达官方AI账号发文“试图限制研究让我们困惑”，马斯克回复“说得好”，与Hugging Face CEO等共同反对该限制，社区甚至发起“MIT + NO CLAUDE”许可证抗议。</div>
+                    <div class="news-source">来源：<a href="https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence" target="_blank">The Next Web</a> / <a href="https://aiweekly.co/ai-news-today" target="_blank">AI Weekly</a></div>
                 </div>
 
                 <div class="news-item ai">
                     <div class="news-header">
-                        <div class="news-title">OpenAI新一轮200亿美元融资在1.25万亿美元估值关口遇阻</div>
-                        <span class="news-time">12-17 报道</span>
+                        <div class="news-title">Prime Intellect开源284B参数INTELLECT-4智能体模型，OpenAI模型宣称证明BSD秩猜想</div>
+                        <span class="news-time">12-19/20 发布</span>
                     </div>
-                    <div class="news-desc">据《财富》（Fortune）12月17日报道，OpenAI计划募集的200亿美元新一轮融资在1.25万亿美元估值水平上面临投资者犹豫，部分机构对其高估值及持续巨额算力投入持谨慎态度。</div>
-                    <div class="news-source">来源：<a href="https://aiweekly.co/ai-news-today/edition/2026-12-17" target="_blank">AI Weekly</a> / <a href="https://hervecuviliez.substack.com/p/market-news-thursday-17-december" target="_blank">Herve Cuviliez Substack</a></div>
+                    <div class="news-desc">Prime Intellect发布MIT许可的284B混合专家模型INTELLECT-4（激活参数13B，上下文100万Token），基于DeepSeek-V4-Flash-Base在456块B200 GPU上训练9.5天完成，API输入/输出定价为每百万Token 0.10/0.40美元。另据alphaXiv 12月19日论文，OpenAI模型宣称证明了克雷千年难题之一——Birch and Swinnerton-Dyer（BSD）猜想的秩等式部分。</div>
+                    <div class="news-source">来源：<a href="https://ai.info/news/prime-intellect-intellect-4-284b-model-release" target="_blank">AI.info</a> / <a href="https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture" target="_blank">alphaXiv</a></div>
                 </div>
 
                 <div class="news-item ai">
                     <div class="news-header">
-                        <div class="news-title">欧盟法院撤销意大利对英伟达7亿美元收购Run:ai交易的审查移交</div>
-                        <span class="news-time">12-16 裁决</span>
+                        <div class="news-title">SemiAnalysis：内蒙古规划3,400万千瓦AI数据中心仅建成约400万千瓦，电力与土地成瓶颈</div>
+                        <span class="news-time">12-20 报道</span>
                     </div>
-                    <div class="news-desc">欧盟法院12月16日作出裁决，撤销意大利竞争监管机构将英伟达以7亿美元收购AI工作负载管理公司Run:ai一案移交欧盟层面审查的决定，对科技巨头AI基础设施并购的监管边界具有标志性意义。</div>
-                    <div class="news-source">来源：<a href="https://aiweekly.co/ai-news-today/edition/2026-12-17" target="_blank">AI Weekly</a></div>
+                    <div class="news-desc">SemiAnalysis最新报告指出，内蒙古已承诺建设的AI数据中心容量约34GW，但实际交付仅约4GW；其中乌兰察布承诺容量约25GW，仅建成2GW（1.3GW投运）。报告警告，2027年电力供应紧张、并网限制及土地指标瓶颈正制约2028年交付量翻三倍的计划，约7GW已公布施工时间表，其余仍处于早期用地或电力指标阶段。</div>
+                    <div class="news-source">来源：<a href="https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias" target="_blank">SemiAnalysis</a> / <a href="https://aiweekly.co/ai-news-today" target="_blank">AI Weekly</a></div>
                 </div>
             </div>
 
@@ -430,8 +457,8 @@
 
         <div class="footer">
             <p>🌍 全球资讯简报 | 每日 SGT 07:15 自动更新</p>
-            <p>数据来源：Drewry、CNBC、Yahoo Finance、The Guardian、Just Security、Google、Anthropic 等公开报道</p>
-            <p>生成时间：2026-12-18 07:15 SGT (UTC 2026-12-17 23:15) | 仅供信息参考，不构成投资建议</p>
+            <p>数据来源：Newsquawk / StockNow、Drewry、BIMCO、Linerlytica、EnergyNow、FT、Yahoo Finance、SemiAnalysis、Daily AI Brief 等公开报道</p>
+            <p>生成时间：2026-12-21 07:15 SGT (UTC 2026-12-20 23:15) | 仅供信息参考，不构成投资建议</p>
         </div>
     </div>
 </body>
