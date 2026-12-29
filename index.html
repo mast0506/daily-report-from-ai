@@ -3,9 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>全球资讯简报 - 2026年12月29日</title>
+    <title>全球资讯简报 - 2026年12月30日</title>
     <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
             line-height: 1.6;
@@ -17,25 +21,37 @@
         .container {
             max-width: 1200px;
             margin: 0 auto;
-            background: #fff;
+            background: white;
             border-radius: 12px;
             box-shadow: 0 20px 60px rgba(0,0,0,0.3);
             overflow: hidden;
         }
         .header {
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: #fff;
+            color: white;
             padding: 40px;
             text-align: center;
         }
-        .header h1 { font-size: 2.5em; margin-bottom: 10px; font-weight: 700; }
-        .header .date { font-size: 1.2em; opacity: 0.9; }
-        .header .time { font-size: 0.9em; opacity: 0.8; margin-top: 5px; }
-        .section {
-            padding: 30px 40px;
-            border-bottom: 1px solid #eee;
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 700;
         }
-        .section:last-child { border-bottom: none; }
+        .header .date {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        .header .time {
+            font-size: 0.9em;
+            opacity: 0.8;
+            margin-top: 5px;
+        }
+        .content {
+            padding: 40px;
+        }
+        .section {
+            margin-bottom: 40px;
+        }
         .section-title {
             font-size: 1.8em;
             color: #667eea;
@@ -46,11 +62,14 @@
             align-items: center;
             gap: 10px;
         }
+        .section-icon {
+            font-size: 1.2em;
+        }
         .news-item {
-            padding: 15px 20px;
-            margin-bottom: 12px;
             background: #f8f9fa;
             border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 15px;
             border-left: 4px solid #667eea;
             transition: transform 0.2s, box-shadow 0.2s;
         }
@@ -59,10 +78,10 @@
             box-shadow: 0 4px 12px rgba(0,0,0,0.1);
         }
         .news-title {
+            font-size: 1.1em;
             font-weight: 600;
             color: #2d3748;
             margin-bottom: 8px;
-            font-size: 1.05em;
         }
         .news-meta {
             font-size: 0.85em;
@@ -71,46 +90,30 @@
             flex-wrap: wrap;
             gap: 15px;
         }
-        .news-meta a {
+        .news-meta span {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .news-link {
             color: #667eea;
             text-decoration: none;
         }
-        .news-meta a:hover { text-decoration: underline; }
-        .category-badge {
-            display: inline-block;
-            padding: 2px 8px;
-            border-radius: 4px;
-            font-size: 0.75em;
-            font-weight: 600;
-            text-transform: uppercase;
+        .news-link:hover {
+            text-decoration: underline;
         }
-        .badge-shipping { background: #e6f7ff; color: #0066cc; }
-        .badge-politics { background: #fff0f0; color: #cc0000; }
-        .badge-finance { background: #f0fff4; color: #006600; }
-        .badge-ai { background: #fff7ed; color: #cc6600; }
         .footer {
-            padding: 30px 40px;
+            background: #f8f9fa;
+            padding: 20px 40px;
             text-align: center;
             color: #718096;
             font-size: 0.9em;
-            background: #f7fafc;
-        }
-        .highlight-box {
-            background: linear-gradient(135deg, #667eea15 0%, #764ba215 100%);
-            border: 1px solid #667eea30;
-            border-radius: 8px;
-            padding: 20px;
-            margin-bottom: 20px;
-        }
-        .highlight-box h3 {
-            color: #667eea;
-            margin-bottom: 10px;
-            font-size: 1.1em;
+            border-top: 1px solid #e2e8f0;
         }
         @media (max-width: 768px) {
             .header h1 { font-size: 1.8em; }
-            .section { padding: 20px; }
-            .news-meta { flex-direction: column; gap: 5px; }
+            .content { padding: 20px; }
+            .section-title { font-size: 1.4em; }
         }
     </style>
 </head>
@@ -118,265 +121,272 @@
     <div class="container">
         <div class="header">
             <h1>🌍 全球资讯简报</h1>
-            <div class="date">2026年12月29日 星期二</div>
-            <div class="time">新加坡时间 07:15 | UTC 23:15</div>
+            <div class="date">2026年12月30日 星期三</div>
+            <div class="time">SGT 07:15 | UTC 2026-12-29 23:15</div>
         </div>
 
-        <div class="section">
-            <div class="highlight-box">
-                <h3>📌 今日焦点</h3>
-                <ul style="margin-left: 20px; margin-top: 10px;">
-                    <li>美国对古巴发动"精确打击"，古巴宣布断交并驱逐美外交官</li>
-                    <li>霍尔木兹海峡接连发生油轮遇袭事件，中东航运危机升级</li>
-                    <li>韩国济州岛附近两油轮相撞引发三级溢油应急响应</li>
-                    <li>美国将长鑫存储(CXMT)移出五角大楼涉军企业黑名单</li>
-                    <li>Google DeepMind为Gemini模型添加密码学保护护栏</li>
-                </ul>
-            </div>
-        </div>
+        <div class="content">
+            <!-- 航运板块 -->
+            <div class="section">
+                <h2 class="section-title">
+                    <span class="section-icon">🚢</span>
+                    航运资讯
+                </h2>
+                
+                <div class="news-item">
+                    <div class="news-title">Xclusiv Shipbrokers：2026年油轮投资翻倍增长</div>
+                    <div class="news-meta">
+                        <span>📰 来源：Balitang Marino</span>
+                        <span>🕐 2小时前</span>
+                        <span>🔗 <a class="news-link" href="https://www.balitangmarino.com/post/xclusiv-shipbrokers-tanker-investment-more-than-doubles-in-2026" target="_blank">查看原文</a></span>
+                    </div>
+                </div>
 
-        <!-- 航运板块 -->
-        <div class="section">
-            <div class="section-title">🚢 航运海事</div>
-            
-            <div class="news-item">
-                <div class="news-title">1. 霍尔木兹海峡油轮遭不明抛射物袭击，1名船员受伤</div>
-                <div class="news-meta">
-                    <span class="category-badge badge-shipping">航运</span>
-                    <span>来源: <a href="https://piqmarkets.com/story/tanker-struck-in-strait-of-hormuz-seventh-vessel-hit-since-december-24" target="_blank">PiQ Markets</a></span>
-                    <span>时间: 2026-12-28</span>
+                <div class="news-item">
+                    <div class="news-title">亚洲-美西集装箱运价因农历新年前需求和关税担忧连续第二周上涨</div>
+                    <div class="news-meta">
+                        <span>📰 来源：FreightWaves</span>
+                        <span>🕐 7小时前</span>
+                        <span>🔗 <a class="news-link" href="https://www.freightwaves.com/news/asia-us-west-coast-container-rates-climb-for-second-week-on-pre-lunar-new-year-demand-tariff-fears" target="_blank">查看原文</a></span>
+                    </div>
                 </div>
-            </div>
-            
-            <div class="news-item">
-                <div class="news-title">2. 韩国济州岛附近两油轮相撞，触发三级溢油应急响应</div>
-                <div class="news-meta">
-                    <span class="category-badge badge-shipping">航运</span>
-                    <span>来源: <a href="https://shippingtelegraph.com/" target="_blank">Shipping Telegraph</a></span>
-                    <span>时间: 2026-12-28</span>
-                </div>
-            </div>
-            
-            <div class="news-item">
-                <div class="news-title">3. 韩国海域溢油扩散至济州水域，内政安全部确认</div>
-                <div class="news-meta">
-                    <span class="category-badge badge-shipping">航运</span>
-                    <span>来源: <a href="https://safety4sea.com/oil-spill-from-tanker-collision-off-south-korea-reaches-jeju-waters/" target="_blank">SAFETY4SEA</a></span>
-                    <span>时间: 2026-12-28</span>
-                </div>
-            </div>
-            
-            <div class="news-item">
-                <div class="news-title">4. 霍尔木兹海峡一天内两艘油轮遭不明抛射物袭击</div>
-                <div class="news-meta">
-                    <span class="category-badge badge-shipping">航运</span>
-                    <span>来源: <a href="https://tafs.uz/en/2026/12/29/tankers-in-the-strait-of-hormuz-two-hits-by-unidentified-projectiles-in-one-day" target="_blank">TAFS</a></span>
-                    <span>时间: 2026-12-29</span>
-                </div>
-            </div>
-            
-            <div class="news-item">
-                <div class="news-title">5. 伊朗受制裁集装箱船BARZIN抵达斯里兰卡水域</div>
-                <div class="news-meta">
-                    <span class="category-badge badge-shipping">航运</span>
-                    <span>来源: <a href="https://www.unitedagainstnucleariran.com/analysis/iran-shipping-update-december-28-2026" target="_blank">UANI</a></span>
-                    <span>时间: 2026-12-28</span>
-                </div>
-            </div>
-            
-            <div class="news-item">
-                <div class="news-title">6. 2026年航运界五大震撼事件回顾</div>
-                <div class="news-meta">
-                    <span class="category-badge badge-shipping">航运</span>
-                    <span>来源: <a href="https://www.europesays.com/3472859/" target="_blank">Europe Says</a></span>
-                    <span>时间: 2026-12-28</span>
-                </div>
-            </div>
-        </div>
 
-        <!-- 时政板块 -->
-        <div class="section">
-            <div class="section-title">🌐 时政要闻</div>
-            
-            <div class="news-item">
-                <div class="news-title">7. 美国对古巴发动"精确打击"，特朗普称"还没完"</div>
-                <div class="news-meta">
-                    <span class="category-badge badge-politics">时政</span>
-                    <span>来源: <a href="https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike" target="_blank">NPR</a></span>
-                    <span>时间: 2026-12-28</span>
+                <div class="news-item">
+                    <div class="news-title">霍尔木兹海峡两艘油轮遇袭，一名船员受伤</div>
+                    <div class="news-meta">
+                        <span>📰 来源：MarineLink</span>
+                        <span>🕐 18小时前</span>
+                        <span>🔗 <a class="news-link" href="https://www.marinelink.com/news/two-tankers-hit-strait-hormuz-one-crew-545379" target="_blank">查看原文</a></span>
+                    </div>
                 </div>
-            </div>
-            
-            <div class="news-item">
-                <div class="news-title">8. 古巴宣布与美国断交，驱逐美国外交官</div>
-                <div class="news-meta">
-                    <span class="category-badge badge-politics">时政</span>
-                    <span>来源: <a href="https://www.politico.com/news/2026/12/28/cuba-suspends-diplomatic-relations-with-the-us-01228251" target="_blank">POLITICO</a></span>
-                    <span>时间: 2026-12-28</span>
-                </div>
-            </div>
-            
-            <div class="news-item">
-                <div class="news-title">9. 联合国安理会就古巴问题召开紧急会议</div>
-                <div class="news-meta">
-                    <span class="category-badge badge-politics">时政</span>
-                    <span>来源: <a href="https://www.timesofisrael.com/liveblog-december-28-2026/" target="_blank">Times of Israel</a></span>
-                    <span>时间: 2026-12-28</span>
-                </div>
-            </div>
-            
-            <div class="news-item">
-                <div class="news-title">10. 以色列对黎巴嫩贝卡谷地发动空袭</div>
-                <div class="news-meta">
-                    <span class="category-badge badge-politics">时政</span>
-                    <span>来源: <a href="https://havanatimes.org/news/international-news-briefs-for-monday-december-28-2026/" target="_blank">Havana Times</a></span>
-                    <span>时间: 2026-12-28</span>
-                </div>
-            </div>
-            
-            <div class="news-item">
-                <div class="news-title">11. 孟加拉国阻止谢赫·哈西娜回国，冲突致人死亡</div>
-                <div class="news-meta">
-                    <span class="category-badge badge-politics">时政</span>
-                    <span>来源: <a href="https://themoderatecase.substack.com/p/news-brief-monday-december-28-2026" target="_blank">The Moderate Case</a></span>
-                    <span>时间: 2026-12-28</span>
-                </div>
-            </div>
-            
-            <div class="news-item">
-                <div class="news-title">12. 加拿大总理卡尼呼吁全球AI监管"行动时刻"</div>
-                <div class="news-meta">
-                    <span class="category-badge badge-politics">时政</span>
-                    <span>来源: <a href="https://everythingbriefing.substack.com/p/new-year-news-developments-and-todays" target="_blank">Everything Briefing</a></span>
-                    <span>时间: 2026-12-28</span>
-                </div>
-            </div>
-        </div>
 
-        <!-- 财经板块 -->
-        <div class="section">
-            <div class="section-title">💰 财经市场</div>
-            
-            <div class="news-item">
-                <div class="news-title">13. 美古冲突致全球股市下跌，美元走强</div>
-                <div class="news-meta">
-                    <span class="category-badge badge-finance">财经</span>
-                    <span>来源: <a href="https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/" target="_blank">Reuters</a></span>
-                    <span>时间: 2026-12-28</span>
+                <div class="news-item">
+                    <div class="news-title">海湾市场在地缘紧张局势下仍上涨</div>
+                    <div class="news-meta">
+                        <span>📰 来源：MarineLink</span>
+                        <span>🕐 12小时前</span>
+                        <span>🔗 <a class="news-link" href="https://www.marinelink.com/news/gulf-markets-rise-despite-increased-545392" target="_blank">查看原文</a></span>
+                    </div>
                 </div>
-            </div>
-            
-            <div class="news-item">
-                <div class="news-title">14. 美股收跌：纳指跌0.38%，标普500跌0.16%</div>
-                <div class="news-meta">
-                    <span class="category-badge badge-finance">财经</span>
-                    <span>来源: <a href="https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html" target="_blank">CNBC</a></span>
-                    <span>时间: 2026-12-28</span>
-                </div>
-            </div>
-            
-            <div class="news-item">
-                <div class="news-title">15. 美元指数上涨0.3%至106.45，10年期美债收益率持稳于5.03%</div>
-                <div class="news-meta">
-                    <span class="category-badge badge-finance">财经</span>
-                    <span>来源: <a href="https://pro.thestreet.com/stock-market-today/2026-12-28" target="_blank">TheStreet Pro</a></span>
-                    <span>时间: 2026-12-28</span>
-                </div>
-            </div>
-            
-            <div class="news-item">
-                <div class="news-title">16. 美国将长鑫存储(CXMT)移出五角大楼涉军企业黑名单</div>
-                <div class="news-meta">
-                    <span class="category-badge badge-finance">财经</span>
-                    <span>来源: <a href="https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/" target="_blank">Reuters</a></span>
-                    <span>时间: 2026-12-28</span>
-                </div>
-            </div>
-            
-            <div class="news-item">
-                <div class="news-title">17. 特朗普允许芯片出口法案生效，市场趋于谨慎</div>
-                <div class="news-meta">
-                    <span class="category-badge badge-finance">财经</span>
-                    <span>来源: <a href="https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-28" target="_blank">Babypips</a></span>
-                    <span>时间: 2026-12-28</span>
-                </div>
-            </div>
-            
-            <div class="news-item">
-                <div class="news-title">18. 美国30年期国债收益率接近5.436%</div>
-                <div class="news-meta">
-                    <span class="category-badge badge-finance">财经</span>
-                    <span>来源: <a href="https://intelligenceoriginal.com/2026/12/28/investment-daily-28-december-2026/" target="_blank">Intelligence Original</a></span>
-                    <span>时间: 2026-12-28</span>
-                </div>
-            </div>
-        </div>
 
-        <!-- AI&机器人板块 -->
-        <div class="section">
-            <div class="section-title">🤖 AI & 机器人</div>
-            
-            <div class="news-item">
-                <div class="news-title">19. Google DeepMind为Gemini模型添加密码学保护护栏</div>
-                <div class="news-meta">
-                    <span class="category-badge badge-ai">AI</span>
-                    <span>来源: <a href="https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/" target="_blank">TechCrunch</a></span>
-                    <span>时间: 2026-12-27</span>
+                <div class="news-item">
+                    <div class="news-title">中国船厂下水两艘电动内河货船</div>
+                    <div class="news-meta">
+                        <span>📰 来源：Baird Maritime</span>
+                        <span>🕐 15小时前</span>
+                        <span>🔗 <a class="news-link" href="https://www.bairdmaritime.com/shipping/dry-cargo/shandong-xineng-electric-vessel-launches" target="_blank">查看原文</a></span>
+                    </div>
+                </div>
+
+                <div class="news-item">
+                    <div class="news-title">美国打击古巴对海运和航运的影响分析</div>
+                    <div class="news-meta">
+                        <span>📰 来源：Conveyco</span>
+                        <span>🕐 1天前</span>
+                        <span>🔗 <a class="news-link" href="https://www.theconveyco.com/insights/us-strike-havana-cuba-ocean-freight" target="_blank">查看原文</a></span>
+                    </div>
                 </div>
             </div>
-            
-            <div class="news-item">
-                <div class="news-title">20. Mistral AI披露沙盒安全漏洞，用户需轮换凭证</div>
-                <div class="news-meta">
-                    <span class="category-badge badge-ai">AI</span>
-                    <span>来源: <a href="https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/" target="_blank">BleepingComputer</a></span>
-                    <span>时间: 2026-12-27</span>
+
+            <!-- 时政板块 -->
+            <div class="section">
+                <h2 class="section-title">
+                    <span class="section-icon">🌐</span>
+                    时政要闻
+                </h2>
+                
+                <div class="news-item">
+                    <div class="news-title">特朗普为打击古巴辩护，哈瓦那誓言反抗</div>
+                    <div class="news-meta">
+                        <span>📰 来源：NPR</span>
+                        <span>🕐 3小时前</span>
+                        <span>🔗 <a class="news-link" href="https://www.npr.org/sections/world/" target="_blank">查看原文</a></span>
+                    </div>
+                </div>
+
+                <div class="news-item">
+                    <div class="news-title">美古在联合国安理会紧急会议上发生冲突</div>
+                    <div class="news-meta">
+                        <span>📰 来源：SBS News</span>
+                        <span>🕐 2小时前</span>
+                        <span>🔗 <a class="news-link" href="https://news.sbs.co.kr/english/article.do?news_id=N1008915482" target="_blank">查看原文</a></span>
+                    </div>
+                </div>
+
+                <div class="news-item">
+                    <div class="news-title">古巴宣布与美国断交</div>
+                    <div class="news-meta">
+                        <span>📰 来源：Democracy Now!</span>
+                        <span>🕐 10小时前</span>
+                        <span>🔗 <a class="news-link" href="https://www.democracynow.org/2026/12/29/headlines" target="_blank">查看原文</a></span>
+                    </div>
+                </div>
+
+                <div class="news-item">
+                    <div class="news-title">2026年十大国际新闻：从美以打击伊朗到特朗普的门罗主义</div>
+                    <div class="news-meta">
+                        <span>📰 来源：Chosun Ilbo</span>
+                        <span>🕐 7小时前</span>
+                        <span>🔗 <a class="news-link" href="https://www.chosun.com/english/world-en/2026/12/30/JTM2WK2JUBHFLPV2PV2QIUTJGQ/" target="_blank">查看原文</a></span>
+                    </div>
+                </div>
+
+                <div class="news-item">
+                    <div class="news-title">美国驻联合国大使沃尔兹：特朗普行动是"保护美国本土"</div>
+                    <div class="news-meta">
+                        <span>📰 来源：NPR</span>
+                        <span>🕐 1小时前</span>
+                        <span>🔗 <a class="news-link" href="https://www.npr.org/sections/news/" target="_blank">查看原文</a></span>
+                    </div>
+                </div>
+
+                <div class="news-item">
+                    <div class="news-title">台湾海巡署：中国对台湾以东水域无权利</div>
+                    <div class="news-meta">
+                        <span>📰 来源：Taipei Times</span>
+                        <span>🕐 8小时前</span>
+                        <span>🔗 <a class="news-link" href="https://www.taipeitimes.com/News/world/archives/2026/12/30/2003870343" target="_blank">查看原文</a></span>
+                    </div>
                 </div>
             </div>
-            
-            <div class="news-item">
-                <div class="news-title">21. 中国工信部发布2027年工业AI、机器人与6G发展议程</div>
-                <div class="news-meta">
-                    <span class="category-badge badge-ai">AI</span>
-                    <span>来源: <a href="https://technode.global/2026/12/28/china-2027-industrial-ai-robotics-6g/" target="_blank">TechNode Global</a></span>
-                    <span>时间: 2026-12-28</span>
+
+            <!-- 财经板块 -->
+            <div class="section">
+                <h2 class="section-title">
+                    <span class="section-icon">💰</span>
+                    财经动态
+                </h2>
+                
+                <div class="news-item">
+                    <div class="news-title">FOMC会议纪要将于今日公布，美股迎来2026年最后一周</div>
+                    <div class="news-meta">
+                        <span>📰 来源：Gotrade</span>
+                        <span>🕐 2天前</span>
+                        <span>🔗 <a class="news-link" href="https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-28/" target="_blank">查看原文</a></span>
+                    </div>
+                </div>
+
+                <div class="news-item">
+                    <div class="news-title">10年期美债收益率收于5%以上</div>
+                    <div class="news-meta">
+                        <span>📰 来源：Washington Post</span>
+                        <span>🕐 2小时前</span>
+                        <span>🔗 <a class="news-link" href="https://www.washingtonpost.com/business/2026/12/29/10-year-treasury-yield-set-end-2026-above-5-percent/" target="_blank">查看原文</a></span>
+                    </div>
+                </div>
+
+                <div class="news-item">
+                    <div class="news-title">美国打击古巴施压全球股市，美元上涨</div>
+                    <div class="news-meta">
+                        <span>📰 来源：Reuters</span>
+                        <span>🕐 1天前</span>
+                        <span>🔗 <a class="news-link" href="https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/" target="_blank">查看原文</a></span>
+                    </div>
+                </div>
+
+                <div class="news-item">
+                    <div class="news-title">全球金融业应对网络攻击激增</div>
+                    <div class="news-meta">
+                        <span>📰 来源：Reuters / Investing.com</span>
+                        <span>🕐 10小时前</span>
+                        <span>🔗 <a class="news-link" href="https://www.investing.com/news/stock-market-news/factboxglobal-finance-industry-grapples-with-surge-in-cyberattacks-5106010" target="_blank">查看原文</a></span>
+                    </div>
+                </div>
+
+                <div class="news-item">
+                    <div class="news-title">2026年美国经济表现回顾</div>
+                    <div class="news-meta">
+                        <span>📰 来源：Deseret News</span>
+                        <span>🕐 12小时前</span>
+                        <span>🔗 <a class="news-link" href="https://www.deseret.com/business/2026/12/29/donald-trump-us-economy-affordability-crisis-housing-inflation-gas-prices-jobs-groceries-iran-war/" target="_blank">查看原文</a></span>
+                    </div>
+                </div>
+
+                <div class="news-item">
+                    <div class="news-title">今日经济日历：FOMC会议纪要、芝加哥PMI</div>
+                    <div class="news-meta">
+                        <span>📰 来源：FXNX</span>
+                        <span>🕐 1天前</span>
+                        <span>🔗 <a class="news-link" href="https://fxnx.com/en/blog/economic-calendar-wednesday-30-december-2026-usd-fomc" target="_blank">查看原文</a></span>
+                    </div>
                 </div>
             </div>
-            
-            <div class="news-item">
-                <div class="news-title">22. 韩国PIPC发布Agentic AI个人信息处理指南</div>
-                <div class="news-meta">
-                    <span class="category-badge badge-ai">AI</span>
-                    <span>来源: <a href="https://www.unite.ai/south-koreas-pipc-issues-privacy-guidance-for-agentic-ai/" target="_blank">Unite.AI</a></span>
-                    <span>时间: 2026-12-28</span>
+
+            <!-- AI&机器人板块 -->
+            <div class="section">
+                <h2 class="section-title">
+                    <span class="section-icon">🤖</span>
+                    AI & 机器人
+                </h2>
+                
+                <div class="news-item">
+                    <div class="news-title">2026年机器人顶级故事：人形机器人与智能体AI</div>
+                    <div class="news-meta">
+                        <span>📰 来源：IEEE Spectrum</span>
+                        <span>🕐 1天前</span>
+                        <span>🔗 <a class="news-link" href="https://spectrum.ieee.org/top-robots-stories-2026" target="_blank">查看原文</a></span>
+                    </div>
                 </div>
-            </div>
-            
-            <div class="news-item">
-                <div class="news-title">23. 加拿大对Cohere高达16亿加元投资引发争议</div>
-                <div class="news-meta">
-                    <span class="category-badge badge-ai">AI</span>
-                    <span>来源: <a href="https://www.ctvnews.ca/politics/article/ottawas-made-a-big-bet-on-cohere-but-some-say-its-raising-red-flags/" target="_blank">CTV News</a></span>
-                    <span>时间: 2026-12-27</span>
+
+                <div class="news-item">
+                    <div class="news-title">机器人行业必须在2027年超越AI才能扩大自动化规模</div>
+                    <div class="news-meta">
+                        <span>📰 来源：iTech Post</span>
+                        <span>🕐 8小时前</span>
+                        <span>🔗 <a class="news-link" href="https://www.itechpost.com/articles/238176/20261229/why-robotics-industry-must-look-beyond-ai-scale-automation-2027.htm" target="_blank">查看原文</a></span>
+                    </div>
                 </div>
-            </div>
-            
-            <div class="news-item">
-                <div class="news-title">24. 2026年机器人、汽车与工厂物理AI发展回顾</div>
-                <div class="news-meta">
-                    <span class="category-badge badge-ai">AI</span>
-                    <span>来源: <a href="https://charonhub.deeplearning.ai/ai-met-the-physical-world-2026-in-robotics-cars-and-factories-worldwide/" target="_blank">DeepLearning.AI</a></span>
-                    <span>时间: 2026-12-28</span>
+
+                <div class="news-item">
+                    <div class="news-title">小鹏CEO预计人形机器人收入将超过汽车</div>
+                    <div class="news-meta">
+                        <span>📰 来源：Emergent / TechCrunch</span>
+                        <span>🕐 2小时前</span>
+                        <span>🔗 <a class="news-link" href="https://emergent.sh/news/xpeng-ceo-humanoid-robots-out-earn-cars" target="_blank">查看原文</a></span>
+                    </div>
+                </div>
+
+                <div class="news-item">
+                    <div class="news-title">蚂蚁集团旗下Robbyant完成60亿元A轮融资，用于机器人基础模型</div>
+                    <div class="news-meta">
+                        <span>📰 来源：AI Brief</span>
+                        <span>🕐 18小时前</span>
+                        <span>🔗 <a class="news-link" href="https://dailyaibrief.com/news/robbyant-raises-6-billion-yuan-series-a-eLSLuuSE" target="_blank">查看原文</a></span>
+                    </div>
+                </div>
+
+                <div class="news-item">
+                    <div class="news-title">2026年AI万亿美元繁荣面临现实检验</div>
+                    <div class="news-meta">
+                        <span>📰 来源：Caixin Global</span>
+                        <span>🕐 2天前</span>
+                        <span>🔗 <a class="news-link" href="https://www.caixinglobal.com/2026-12-28/year-in-review-ais-trillion-dollar-boom-faces-a-reality-check-102519784.html" target="_blank">查看原文</a></span>
+                    </div>
+                </div>
+
+                <div class="news-item">
+                    <div class="news-title">9位风投展望2027年机器人热潮：OpenAI和Anthropic模型改进机器人控制</div>
+                    <div class="news-meta">
+                        <span>📰 来源：Business Insider</span>
+                        <span>🕐 13小时前</span>
+                        <span>🔗 <a class="news-link" href="https://www.businessinsider.com/7-robotics-and-physical-ai-trends-watch-2027-according-vcs-2026-12" target="_blank">查看原文</a></span>
+                    </div>
+                </div>
+
+                <div class="news-item">
+                    <div class="news-title">2026年机器人、汽车与工厂物理AI发展回顾</div>
+                    <div class="news-meta">
+                        <span>📰 来源：DeepLearning.AI</span>
+                        <span>🕐 1天前</span>
+                        <span>🔗 <a class="news-link" href="https://www.deeplearning.ai/the-batch/ai-met-the-physical-world-2026-in-robotics-cars-and-factories-worldwide" target="_blank">查看原文</a></span>
+                    </div>
                 </div>
             </div>
         </div>
 
         <div class="footer">
-            <p>📰 全球资讯简报 | 每日更新</p>
-            <p>生成时间: 2026年12月29日 07:15 SGT | 数据来源: 公开网络</p>
-            <p style="margin-top: 10px; font-size: 0.85em; color: #a0aec0;">
-                本简报仅供参考，不构成任何投资建议。新闻来源已标注，版权归原媒体所有。
-            </p>
+            <p>📊 本简报共收录 25 条资讯 | 生成时间：2026-12-30 07:15 SGT</p>
+            <p>来源：网络公开资讯 | 由 AI 自动生成</p>
         </div>
     </div>
 </body>
