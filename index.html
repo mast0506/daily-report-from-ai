@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>全球资讯简报 - 2027年1月1日</title>
+    <title>全球资讯简报 - 2027年1月2日</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
@@ -11,9 +11,10 @@
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
             min-height: 100vh;
             padding: 20px;
+            color: #333;
         }
         .container {
-            max-width: 1200px;
+            max-width: 900px;
             margin: 0 auto;
             background: #fff;
             border-radius: 16px;
@@ -27,129 +28,72 @@
             text-align: center;
         }
         .header h1 { font-size: 2.5em; margin-bottom: 10px; font-weight: 700; }
-        .header .subtitle { font-size: 1.2em; opacity: 0.9; }
-        .header .date { font-size: 1em; margin-top: 15px; opacity: 0.8; }
+        .header .subtitle { font-size: 1.1em; opacity: 0.9; }
+        .header .date { font-size: 0.95em; opacity: 0.8; margin-top: 8px; }
         .stats {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 20px;
-            padding: 30px 40px;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            padding: 20px;
             background: #f8f9fa;
             border-bottom: 1px solid #e9ecef;
         }
-        .stat-card {
-            background: #fff;
-            padding: 20px;
-            border-radius: 12px;
-            text-align: center;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
-        }
-        .stat-card .number { font-size: 2em; font-weight: 700; color: #667eea; }
-        .stat-card .label { color: #6c757d; margin-top: 5px; }
+        .stat { text-align: center; }
+        .stat-number { font-size: 2em; font-weight: 700; color: #667eea; }
+        .stat-label { font-size: 0.9em; color: #666; margin-top: 4px; }
         .section {
             padding: 30px 40px;
             border-bottom: 1px solid #e9ecef;
         }
         .section:last-child { border-bottom: none; }
-        .section-title {
-            font-size: 1.8em;
-            color: #333;
-            margin-bottom: 20px;
-            padding-bottom: 15px;
-            border-bottom: 3px solid #667eea;
+        .section-header {
             display: flex;
             align-items: center;
-            gap: 10px;
+            margin-bottom: 20px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid #667eea;
         }
-        .section-title .icon { font-size: 1.2em; }
-        .news-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
-            gap: 20px;
-        }
-        .news-card {
+        .section-icon { font-size: 1.8em; margin-right: 12px; }
+        .section-title { font-size: 1.4em; font-weight: 700; color: #2d3748; }
+        .news-item {
+            padding: 16px 20px;
+            margin-bottom: 12px;
             background: #f8f9fa;
-            border-radius: 12px;
-            padding: 20px;
+            border-radius: 10px;
             border-left: 4px solid #667eea;
             transition: transform 0.2s, box-shadow 0.2s;
         }
-        .news-card:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        .news-item:hover {
+            transform: translateX(4px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
         }
-        .news-card.shipping { border-left-color: #007bff; }
-        .news-card.politics { border-left-color: #dc3545; }
-        .news-card.finance { border-left-color: #28a745; }
-        .news-card.tech { border-left-color: #ffc107; }
-        .news-card h3 {
-            font-size: 1.1em;
-            color: #333;
-            margin-bottom: 10px;
+        .news-title {
+            font-size: 1.05em;
+            font-weight: 600;
+            color: #2d3748;
+            margin-bottom: 6px;
             line-height: 1.4;
         }
-        .news-card .meta {
+        .news-meta {
             display: flex;
             flex-wrap: wrap;
-            gap: 10px;
+            gap: 12px;
             font-size: 0.85em;
-            color: #6c757d;
-            margin-top: 10px;
+            color: #718096;
         }
-        .news-card .source {
-            background: #e9ecef;
-            padding: 2px 8px;
-            border-radius: 4px;
-            font-weight: 600;
-        }
-        .news-card .time {
-            color: #adb5bd;
-        }
-        .news-card a {
+        .news-source { color: #667eea; font-weight: 600; }
+        .news-time { color: #a0aec0; }
+        .news-link {
             color: #667eea;
             text-decoration: none;
-            font-size: 0.9em;
-            margin-top: 8px;
-            display: inline-block;
+            word-break: break-all;
         }
-        .news-card a:hover { text-decoration: underline; }
-        .news-card p {
-            color: #555;
-            line-height: 1.6;
-            font-size: 0.95em;
-        }
-        .highlight-box {
-            background: linear-gradient(135deg, #667eea15 0%, #764ba215 100%);
-            border: 1px solid #667eea30;
-            border-radius: 12px;
-            padding: 20px;
-            margin-bottom: 20px;
-        }
-        .highlight-box h4 {
-            color: #667eea;
-            margin-bottom: 10px;
-            font-size: 1.1em;
-        }
-        .highlight-box ul {
-            list-style: none;
-            padding-left: 0;
-        }
-        .highlight-box li {
-            padding: 8px 0;
-            border-bottom: 1px dashed #e9ecef;
-            color: #555;
-        }
-        .highlight-box li:last-child { border-bottom: none; }
-        .highlight-box li::before {
-            content: "▸ ";
-            color: #667eea;
-            font-weight: bold;
-        }
+        .news-link:hover { text-decoration: underline; }
         .footer {
-            background: #f8f9fa;
             padding: 30px 40px;
             text-align: center;
-            color: #6c757d;
+            background: #f8f9fa;
+            color: #718096;
             font-size: 0.9em;
         }
         .badge {
@@ -160,13 +104,14 @@
             font-weight: 600;
             margin-left: 8px;
         }
-        .badge-breaking { background: #dc3545; color: #fff; }
-        .badge-important { background: #ffc107; color: #333; }
-        .badge-new { background: #28a745; color: #fff; }
-        @media (max-width: 768px) {
+        .badge-shipping { background: #e6f7ff; color: #1890ff; }
+        .badge-politics { background: #fff7e6; color: #fa8c16; }
+        .badge-finance { background: #f6ffed; color: #52c41a; }
+        .badge-ai { background: #f9f0ff; color: #722ed1; }
+        @media (max-width: 600px) {
             .header h1 { font-size: 1.8em; }
             .section { padding: 20px; }
-            .news-grid { grid-template-columns: 1fr; }
+            .stats { gap: 20px; }
         }
     </style>
 </head>
@@ -175,372 +120,276 @@
         <div class="header">
             <h1>🌍 全球资讯简报</h1>
             <div class="subtitle">Daily Global Briefing</div>
-            <div class="date">📅 2027年1月1日 星期五 | SGT 07:15 | UTC 2026-12-31 23:15</div>
+            <div class="date">2027年1月2日 星期六 · 新加坡时间 07:15 · UTC 23:15</div>
         </div>
 
         <div class="stats">
-            <div class="stat-card">
-                <div class="number">24</div>
-                <div class="label">总新闻条数</div>
+            <div class="stat">
+                <div class="stat-number">20+</div>
+                <div class="stat-label">精选新闻</div>
             </div>
-            <div class="stat-card">
-                <div class="number">4</div>
-                <div class="label">资讯板块</div>
+            <div class="stat">
+                <div class="stat-number">4</div>
+                <div class="stat-label">核心板块</div>
             </div>
-            <div class="stat-card">
-                <div class="number">20+</div>
-                <div class="label">来源媒体</div>
-            </div>
-            <div class="stat-card">
-                <div class="number">实时</div>
-                <div class="label">更新状态</div>
+            <div class="stat">
+                <div class="stat-number">8h</div>
+                <div class="stat-label">资讯时效</div>
             </div>
         </div>
 
         <!-- 航运板块 -->
         <div class="section">
-            <div class="section-title">
-                <span class="icon">🚢</span>
-                航运资讯
+            <div class="section-header">
+                <span class="section-icon">🚢</span>
+                <span class="section-title">航运海事</span>
             </div>
-            <div class="highlight-box">
-                <h4>📌 板块要点</h4>
-                <ul>
-                    <li>上海-鹿特丹航线运费单月飙升39%，港口拥堵与提前预订推高需求</li>
-                    <li>多家船公司宣布2027年1月FAK费率及PSS旺季附加费上调</li>
-                    <li>预计2027年集装箱现货运价将下跌约25%，但船期不确定性持续</li>
-                </ul>
+
+            <div class="news-item">
+                <div class="news-title">[航运] 2027年全球航运业面临九大关键议题：地缘政治不确定性持续</div>
+                <div class="news-meta">
+                    <span class="news-source">Global Trade Magazine</span>
+                    <span class="news-time">14小时前</span>
+                    <a href="https://www.globaltrademag.com/9-maritime-issues-to-watch-as-global-shipping-enters-2027/" class="news-link" target="_blank">阅读原文</a>
+                </div>
             </div>
-            <div class="news-grid">
-                <div class="news-card shipping">
-                    <h3>上海-鹿特丹运费飙升39% 港口拥堵与提前预订推高需求<span class="badge badge-breaking">热门</span></h3>
-                    <p>截至2026年12月17日，上海至鹿特丹航线集装箱运费一个月内上涨39%，主要受货物需求强劲、港口拥堵及农历新年前提前预订推动。</p>
-                    <div class="meta">
-                        <span class="source">Maritime Gateway</span>
-                        <span class="time">6天前</span>
-                    </div>
-                    <a href="https://www.maritimegateway.com/shanghai-rotterdam-freight-rates-surge-39-as-port-congestion-and-early-bookings-drive-demand/" target="_blank">阅读原文 →</a>
+
+            <div class="news-item">
+                <div class="news-title">[航运] 圣诞航运袭击事件推动海湾海事事故突破250起</div>
+                <div class="news-meta">
+                    <span class="news-source">Global Trade Magazine</span>
+                    <span class="news-time">14小时前</span>
+                    <a href="https://www.globaltrademag.com/9-maritime-issues-to-watch-as-global-shipping-enters-2027/" class="news-link" target="_blank">阅读原文</a>
                 </div>
-                <div class="news-card shipping">
-                    <h3>亚洲-美国集装箱运费反弹 关税不确定性推动需求</h3>
-                    <p>多家集装箱承运商宣布2027年1月起每FEU运费上调1,000美元以上，关税不确定性和提前出货推动需求增长。</p>
-                    <div class="meta">
-                        <span class="source">Maritime Gateway</span>
-                        <span class="time">1周前</span>
-                    </div>
-                    <a href="https://www.maritimegateway.com/asia-us-container-freight-rates-rebound-as-tariff-uncertainty-and-early-shipments-drive-demand/" target="_blank">阅读原文 →</a>
+            </div>
+
+            <div class="news-item">
+                <div class="news-title">[航运] 红海航运袭击实时地图：胡塞武装袭击、也门局势与曼德海峡动态</div>
+                <div class="news-meta">
+                    <span class="news-source">Intel Mapper</span>
+                    <span class="news-time">11分钟前</span>
+                    <a href="https://intelmapper.com/red-sea-shipping-attacks/" class="news-link" target="_blank">阅读原文</a>
                 </div>
-                <div class="news-card shipping">
-                    <h3>2027年集装箱运价预计下跌25% 但航运延误可能持续</h3>
-                    <p>分析师预计2027年集装箱现货运价将下跌约25%，因运力增长超过货运量，但到达时间仍将不确定。</p>
-                    <div class="meta">
-                        <span class="source">DC Velocity</span>
-                        <span class="time">1周前</span>
-                    </div>
-                    <a href="https://www.dcvelocity.com/transportation/ocean/container-rates-could-fall-25-in-2027" target="_blank">阅读原文 →</a>
+            </div>
+
+            <div class="news-item">
+                <div class="news-title">[航运] 沙特领导的联军清除红海航运路线26枚疑似胡塞水雷</div>
+                <div class="news-meta">
+                    <span class="news-source">SRN News</span>
+                    <span class="news-time">7小时前</span>
+                    <a href="https://srnnews.com/the-media-line-saudi-led-coalition-clears-26-suspected-houthi-naval-mines-from-red-sea-shipping-routes/" class="news-link" target="_blank">阅读原文</a>
                 </div>
-                <div class="news-card shipping">
-                    <h3>吉大港拥堵加剧 堆场占用率达80%<span class="badge badge-important">关注</span></h3>
-                    <p>吉大港集装箱堆场占用率达到80%，港口管理局警告自2027年1月1日起将加收额外仓储费。</p>
-                    <div class="meta">
-                        <span class="source">Maritime Gateway</span>
-                        <span class="time">4天前</span>
-                    </div>
-                    <a href="https://www.maritimegateway.com/chattogram-port-congestion-raises-surcharge-concerns-as-container-yard-occupancy-hits-80/" target="_blank">阅读原文 →</a>
+            </div>
+
+            <div class="news-item">
+                <div class="news-title">[航运] 马士基蓝尼罗河服务1月6日启航：连接印度与中东新航线</div>
+                <div class="news-meta">
+                    <span class="news-source">Ship Universe</span>
+                    <span class="news-time">1月1日</span>
+                    <a href="https://www.shipuniverse.com/emerging-maritime-trade-routes-worth-watching-in-2027/" class="news-link" target="_blank">阅读原文</a>
                 </div>
-                <div class="news-card shipping">
-                    <h3>上海至北美西海岸运费$6,332 周涨1.23%</h3>
-                    <p>最新数据显示，上海至北美西海岸集装箱运费为6,332美元，较前一周上涨1.23%。</p>
-                    <div class="meta">
-                        <span class="source">Shippio Trade News</span>
-                        <span class="time">4天前</span>
-                    </div>
-                    <a href="https://note.com/shippiotradenews/n/n9e5792391e43?hl=en" target="_blank">阅读原文 →</a>
-                </div>
-                <div class="news-card shipping">
-                    <h3>CMA CGM发布2027年1月1日起亚洲-北欧FAK费率$7,000</h3>
-                    <p>CMA CGM公布2027年1月1日起，亚洲至北欧航线40英尺集装箱FAK费率为7,000美元。</p>
-                    <div class="meta">
-                        <span class="source">TechHelp.ca</span>
-                        <span class="time">5天前</span>
-                    </div>
-                    <a href="https://techhelp.ca/shanghai-container-freight-rates-fifth-week-december-2026/" target="_blank">阅读原文 →</a>
+            </div>
+
+            <div class="news-item">
+                <div class="news-title">[航运] 胡塞武装袭击为集装箱运价增添地缘政治风险</div>
+                <div class="news-meta">
+                    <span class="news-source">FreightWaves</span>
+                    <span class="news-time">2026年10月14日</span>
+                    <a href="https://www.freightwaves.com/news/houthi-attacks-add-new-geopolitical-risk-to-softening-container-rates" class="news-link" target="_blank">阅读原文</a>
                 </div>
             </div>
         </div>
 
         <!-- 时政板块 -->
         <div class="section">
-            <div class="section-title">
-                <span class="icon">🌐</span>
-                时政资讯
+            <div class="section-header">
+                <span class="section-icon">🌐</span>
+                <span class="section-title">时政要闻</span>
             </div>
-            <div class="highlight-box">
-                <h4>📌 板块要点</h4>
-                <ul>
-                    <li>全球迎来2027新年，基里巴斯率先进入新年</li>
-                    <li>俄乌开始48小时新年停火，交换700名战俘</li>
-                    <li>特朗普权衡对伊朗新打击，中东紧张局势升级</li>
-                    <li>习近平发表新年贺词，中国2026年GDP增长约4.6%</li>
-                </ul>
+
+            <div class="news-item">
+                <div class="news-title">[时政] 习近平新年贺词重申台湾统一，外界关注2027年是否设定统一时间表</div>
+                <div class="news-meta">
+                    <span class="news-source">Firstpost</span>
+                    <span class="news-time">12小时前</span>
+                    <a href="https://www.firstpost.com/world/xi-jinping-taiwan-message-2027-deadline-trump-china-14070365.html" class="news-link" target="_blank">阅读原文</a>
+                </div>
             </div>
-            <div class="news-grid">
-                <div class="news-card politics">
-                    <h3>全球迎来2027新年 世界各地燃放烟花庆祝<span class="badge badge-new">最新</span></h3>
-                    <p>全球各地人们告别2026年，迎接2027年到来，太平洋岛国基里巴斯率先进入新年，世界各地举行烟花表演和庆祝活动。</p>
-                    <div class="meta">
-                        <span class="source">Reuters</span>
-                        <span class="time">6小时前</span>
-                    </div>
-                    <a href="https://www.reuters.com/world/china/world-welcome-2027-with-fireworks-hopes-peace-2026-12-31/" target="_blank">阅读原文 →</a>
+
+            <div class="news-item">
+                <div class="news-title">[时政] 台湾总统赖清德回应特朗普言论："台湾是台湾，中国是中国"</div>
+                <div class="news-meta">
+                    <span class="news-source">Reuters</span>
+                    <span class="news-time">20小时前</span>
+                    <a href="https://www.reuters.com/world/china/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark-2027-01-01/" class="news-link" target="_blank">阅读原文</a>
                 </div>
-                <div class="news-card politics">
-                    <h3>俄乌开始48小时新年停火 交换700名战俘<span class="badge badge-breaking">重要</span></h3>
-                    <p>俄罗斯和乌克兰开始为期48小时的新年停火，并作为大规模战俘交换计划的一部分，交换了700名战俘。</p>
-                    <div class="meta">
-                        <span class="source">Washington Times</span>
-                        <span class="time">7小时前</span>
-                    </div>
-                    <a href="https://www.washingtontimes.com/news/2026/dec/31/russia-ukraine-enter-two-day-new-years-ceasefire-swap-hundreds/" target="_blank">阅读原文 →</a>
+            </div>
+
+            <div class="news-item">
+                <div class="news-title">[时政] 2027年全球展望：法国、意大利、波兰、芬兰、希腊、爱沙尼亚和瑞士将举行大选</div>
+                <div class="news-meta">
+                    <span class="news-source">NPR</span>
+                    <span class="news-time">18小时前</span>
+                    <a href="https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027" class="news-link" target="_blank">阅读原文</a>
                 </div>
-                <div class="news-card politics">
-                    <h3>特朗普权衡对伊朗新打击 以色列召开安全内阁会议</h3>
-                    <p>据报道，美国正在权衡对伊朗的新一轮打击，包括疑似核设施目标，以色列召开安全内阁会议讨论伊朗问题。</p>
-                    <div class="meta">
-                        <span class="source">Bloomberg</span>
-                        <span class="time">6小时前</span>
-                    </div>
-                    <a href="https://www.bloomberg.com/news/articles/2026-12-31/israel-convenes-security-cabinet-amid-risk-of-fresh-iran-strikes" target="_blank">阅读原文 →</a>
+            </div>
+
+            <div class="news-item">
+                <div class="news-title">[时政] 中东局势：特朗普考虑对伊朗新打击，外交谈判不确定性增加</div>
+                <div class="news-meta">
+                    <span class="news-source">NPR</span>
+                    <span class="news-time">6小时前</span>
+                    <a href="https://www.npr.org/sections/world/" class="news-link" target="_blank">阅读原文</a>
                 </div>
-                <div class="news-card politics">
-                    <h3>习近平：中国实现2026年主要经济目标 预期增长约4.6%<span class="badge badge-important">关注</span></h3>
-                    <p>习近平在新年贺词中表示，中国成功完成2026年经济社会发展主要目标任务，预期全年经济增长约4.6%。</p>
-                    <div class="meta">
-                        <span class="source">Reuters</span>
-                        <span class="time">13小时前</span>
-                    </div>
-                    <a href="https://www.reuters.com/world/china/xi-says-china-attains-years-major-economic-goals-expects-growth-about-46-2026-12-31/" target="_blank">阅读原文 →</a>
+            </div>
+
+            <div class="news-item">
+                <div class="news-title">[时政] 尼日利亚1月举行大选：非洲人口最多民主国家面临高生活成本挑战</div>
+                <div class="news-meta">
+                    <span class="news-source">NPR</span>
+                    <span class="news-time">12小时前</span>
+                    <a href="https://www.europesays.com/us/1293594/" class="news-link" target="_blank">阅读原文</a>
                 </div>
-                <div class="news-card politics">
-                    <h3>特朗普对精炼铜进口征收15%关税</h3>
-                    <p>美国总统特朗普宣布对精炼铜进口征收15%的关税，自12月31日起生效。</p>
-                    <div class="meta">
-                        <span class="source">Yahoo News Singapore</span>
-                        <span class="time">12小时前</span>
-                    </div>
-                    <a href="https://sg.news.yahoo.com/latest-news-bulletin-december-31st-110015011.html" target="_blank">阅读原文 →</a>
-                </div>
-                <div class="news-card politics">
-                    <h3>土耳其宣布所有俄罗斯S-400已离境 为F-35扫清障碍</h3>
-                    <p>土耳其宣布所有俄罗斯制造的S-400防空导弹系统已离开该国，为重新加入F-35战斗机项目扫清关键障碍。</p>
-                    <div class="meta">
-                        <span class="source">Euronews</span>
-                        <span class="time">17小时前</span>
-                    </div>
-                    <a href="https://www.euronews.com/video/2026/12/31/latest-news-bulletin-december-31st-2026-morning" target="_blank">阅读原文 →</a>
-                </div>
-                <div class="news-card politics">
-                    <h3>2026年全球政治转折点：美国中期选举、多国政权更迭</h3>
-                    <p>2026年是全球政治动荡的一年，美国中期选举、日本、孟加拉国、尼泊尔、匈牙利、巴西和西班牙等国选举改变了政治格局。</p>
-                    <div class="meta">
-                        <span class="source">Business Standard</span>
-                        <span class="time">19小时前</span>
-                    </div>
-                    <a href="https://www.business-standard.com/world-news/global-politics-year-ender-2026-elections-leadership-changes-world-126123100054_1.html" target="_blank">阅读原文 →</a>
+            </div>
+
+            <div class="news-item">
+                <div class="news-title">[时政] 中国扩大在台湾周边"灰色地带"活动，水下与远海威胁增加</div>
+                <div class="news-meta">
+                    <span class="news-source">Taipei Times</span>
+                    <span class="news-time">14小时前</span>
+                    <a href="https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870464" class="news-link" target="_blank">阅读原文</a>
                 </div>
             </div>
         </div>
 
         <!-- 财经板块 -->
         <div class="section">
-            <div class="section-title">
-                <span class="icon">💰</span>
-                财经资讯
+            <div class="section-header">
+                <span class="section-icon">💰</span>
+                <span class="section-title">财经市场</span>
             </div>
-            <div class="highlight-box">
-                <h4>📌 板块要点</h4>
-                <ul>
-                    <li>美股2026年收官下跌，标普500全年仍涨6.7%</li>
-                    <li>油价单日暴涨6%，WTI突破$81，因地缘紧张</li>
-                    <li>美债10年期收益率收于5.20%，创25年新高</li>
-                    <li>比特币回落至$49,000下方，2027年或持续低迷</li>
-                </ul>
+
+            <div class="news-item">
+                <div class="news-title">[财经] 原油2026年大涨收官：WTI涨41%、布伦特涨48%，2027年开局承压</div>
+                <div class="news-meta">
+                    <span class="news-source">EnergyNow</span>
+                    <span class="news-time">10小时前</span>
+                    <a href="https://energynow.com/2027/01/oil-enters-2027-after-massive-year-end-rally-wti-gains-41-and-brent-48-in-2026/" class="news-link" target="_blank">阅读原文</a>
+                </div>
             </div>
-            <div class="news-grid">
-                <div class="news-card finance">
-                    <h3>美股2026年收官：标普500跌0.90% 全年上涨6.7%<span class="badge badge-important">收盘</span></h3>
-                    <p>2026年最后一个交易日，标普500下跌0.90%收于7,265.61点，纳斯达克下跌0.96%至24,493.17点，但全年仍录得6.7%涨幅。</p>
-                    <div class="meta">
-                        <span class="source">CNBC</span>
-                        <span class="time">2小时前</span>
-                    </div>
-                    <a href="https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html" target="_blank">阅读原文 →</a>
+
+            <div class="news-item">
+                <div class="news-title">[财经] 国际油价2027年开局突破90美元，投行预测将回落至75美元</div>
+                <div class="news-meta">
+                    <span class="news-source">UkrMedia</span>
+                    <span class="news-time">14小时前</span>
+                    <a href="https://ukrmedia.news/en/economics/oil-prices-january-1-2027-forecast/" class="news-link" target="_blank">阅读原文</a>
                 </div>
-                <div class="news-card finance">
-                    <h3>油价单日暴涨6% WTI突破$81 中东紧张推高供应担忧<span class="badge badge-breaking">异动</span></h3>
-                    <p>WTI原油上涨4.76美元至81.12美元/桶，涨幅6.2%；布伦特原油上涨5.14美元，因美国可能对伊朗发动打击引发供应担忧。</p>
-                    <div class="meta">
-                        <span class="source">Mansfield Energy</span>
-                        <span class="time">9小时前</span>
-                    </div>
-                    <a href="https://mansfield.energy/2026/12/31/oil-prices-jump-6-on-the-final-day-of-2026/" target="_blank">阅读原文 →</a>
+            </div>
+
+            <div class="news-item">
+                <div class="news-title">[财经] 华尔街进入2027年：面临油价、利率和新国会三重挑战</div>
+                <div class="news-meta">
+                    <span class="news-source">FAF Analysis</span>
+                    <span class="news-time">6小时前</span>
+                    <a href="https://www.faf.ae/home/2027/1/1/year-end-shock-wall-street-enters-2027-under-oil-rates-and-a-new-congress" class="news-link" target="_blank">阅读原文</a>
                 </div>
-                <div class="news-card finance">
-                    <h3>美债10年期收益率收于5.20% 创2001年以来年末新高</h3>
-                    <p>美国10年期国债收益率在2026年最后一个交易日上涨超过14个基点至5.20%，为25年来首次年末收于5%以上。</p>
-                    <div class="meta">
-                        <span class="source">CNBC</span>
-                        <span class="time">2小时前</span>
-                    </div>
-                    <a href="https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html" target="_blank">阅读原文 →</a>
+            </div>
+
+            <div class="news-item">
+                <div class="news-title">[财经] 美股展望：策略师看好牛市延续第五年，但1月或加息</div>
+                <div class="news-meta">
+                    <span class="news-source">CNBC</span>
+                    <span class="news-time">1天前</span>
+                    <a href="https://www.cnbc.com/2026/12/31/stock-market-next-week-outlook-for-jan-4-8-2027.html" class="news-link" target="_blank">阅读原文</a>
                 </div>
-                <div class="news-card finance">
-                    <h3>比特币回落至$49,000下方 2027年或持续低迷</h3>
-                    <p>比特币在12月31日晚些时候下跌1.46%至49,213.78美元，跌破50,000美元关口。分析师预计比特币在2027年可能持续低迷。</p>
-                    <div class="meta">
-                        <span class="source">Motley Fool</span>
-                        <span class="time">1小时前</span>
-                    </div>
-                    <a href="https://www.fool.com/coverage/stock-market-today/2026/12/31/crypto-market-today-dec-31-bitcoin-s-rally-fizzles-as-prices-slip-below-usd50-000-can-crypto-rebound-in-2027/" target="_blank">阅读原文 →</a>
+            </div>
+
+            <div class="news-item">
+                <div class="news-title">[财经] 全球经济2027年展望："持续扩张但繁荣受限"，英国增速放缓至1%以下</div>
+                <div class="news-meta">
+                    <span class="news-source">TalkMarkets</span>
+                    <span class="news-time">2天前</span>
+                    <a href="https://talkmarkets.com/article/january-2027-monthly" class="news-link" target="_blank">阅读原文</a>
                 </div>
-                <div class="news-card finance">
-                    <h3>美元创十多年来最大年度涨幅</h3>
-                    <p>美元指数在2026年录得十多年来最大年度涨幅，美联储政策转向和市场避险情绪推动美元走强。</p>
-                    <div class="meta">
-                        <span class="source">Reuters</span>
-                        <span class="time">6小时前</span>
-                    </div>
-                    <a href="https://www.reuters.com/world/china/global-markets-global-markets-2026-12-31/" target="_blank">阅读原文 →</a>
-                </div>
-                <div class="news-card finance">
-                    <h3>油价2027年预计回落 供应增长压制市场</h3>
-                    <p>路透社调查显示，随着中东出口恢复和全球产量增长，油价预计在2027年将有所回落。</p>
-                    <div class="meta">
-                        <span class="source">Reuters</span>
-                        <span class="time">12小时前</span>
-                    </div>
-                    <a href="https://www.reuters.com/business/energy/oil-prices-seen-easing-2027-supply-set-grow-2026-12-31/" target="_blank">阅读原文 →</a>
-                </div>
-                <div class="news-card finance">
-                    <h3>美股2026：四年来最佳年度表现 科技股领涨</h3>
-                    <p>尽管年末下跌，美股在2026年仍录得四年来最佳年度表现，完成自1990年代以来最好的四年连涨。</p>
-                    <div class="meta">
-                        <span class="source">CNN Business</span>
-                        <span class="time">43分钟前</span>
-                    </div>
-                    <a href="https://edition.cnn.com/2026/12/31/investing/us-stock-market-2026" target="_blank">阅读原文 →</a>
-                </div>
-                <div class="news-card finance">
-                    <h3>美联储会议纪要显示政策制定者立场偏鹰派</h3>
-                    <p>美联储12月会议纪要显示，政策制定者对通胀持续担忧，暗示2027年可能维持较高利率更长时间。</p>
-                    <div class="meta">
-                        <span class="source">Financial Sense</span>
-                        <span class="time">6小时前</span>
-                    </div>
-                    <a href="https://www.financialsense.com/blog/21909/surging-treasury-yields-hawkish-fed-reinforce-puplavas-warning-stocks-heading-2027" target="_blank">阅读原文 →</a>
+            </div>
+
+            <div class="news-item">
+                <div class="news-title">[财经] Amundi全球投资观点：看好欧洲和美国2年期及5年期国债利率</div>
+                <div class="news-meta">
+                    <span class="news-source">Amundi Research</span>
+                    <span class="news-time">3天前</span>
+                    <a href="https://research-center.amundi.com/article/global-investment-views-january-2027" class="news-link" target="_blank">阅读原文</a>
                 </div>
             </div>
         </div>
 
-        <!-- AI & 机器人板块 -->
+        <!-- AI&机器人板块 -->
         <div class="section">
-            <div class="section-title">
-                <span class="icon">🤖</span>
-                AI & 机器人资讯
+            <div class="section-header">
+                <span class="section-icon">🤖</span>
+                <span class="section-title">AI & 机器人</span>
             </div>
-            <div class="highlight-box">
-                <h4>📌 板块要点</h4>
-                <ul>
-                    <li>特斯拉发布Optimus Gen 3人形机器人，实现完全自主运行</li>
-                    <li>SpaceX被曝使用Anthropic Claude训练Grok，引发争议</li>
-                    <li>微软AI主管预测2027年AI将超越人类智能</li>
-                    <li>2027年预计出货超10万台人形机器人</li>
-                </ul>
+
+            <div class="news-item">
+                <div class="news-title">[AI] 特斯拉发布Optimus Gen 3人形机器人：展示踢足球、搬沙发、分拣水果</div>
+                <div class="news-meta">
+                    <span class="news-source">Seoul Economic Daily</span>
+                    <span class="news-time">18小时前</span>
+                    <a href="https://en.sedaily.com/world/2027/01/01/humanoids-that-play-soccer-tesla-unveils-optimus-gen-3" class="news-link" target="_blank">阅读原文</a>
+                </div>
             </div>
-            <div class="news-grid">
-                <div class="news-card tech">
-                    <h3>特斯拉发布Optimus Gen 3人形机器人 实现完全自主运行<span class="badge badge-breaking">重磅</span></h3>
-                    <p>特斯拉发布Optimus Gen 3，展示两台机器人在户外足球场自主踢足球3分钟，无需远程操控，可搬运沙发、整理物品。</p>
-                    <div class="meta">
-                        <span class="source">Forbes</span>
-                        <span class="time">5小时前</span>
-                    </div>
-                    <a href="https://www.forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/" target="_blank">阅读原文 →</a>
+
+            <div class="news-item">
+                <div class="news-title">[AI] 特斯拉Optimus Gen 3商业交付目标定于2027年底，售价2-3万美元</div>
+                <div class="news-meta">
+                    <span class="news-source">Benzinga</span>
+                    <span class="news-time">17小时前</span>
+                    <a href="https://www.benzinga.com/markets/tech/26/01/64547230/elon-musk-shows-off-teslas-optimus-gen-3-humanoid-robot-playing-soccer-carrying-couches-not-canned-demos-and-no-teleop" class="news-link" target="_blank">阅读原文</a>
                 </div>
-                <div class="news-card tech">
-                    <h3>SpaceX被曝使用Anthropic Claude训练Grok 引发争议<span class="badge badge-important">争议</span></h3>
-                    <p>《纽约时报》报道，SpaceX工程师使用Anthropic的Claude模型训练Grok超过一年，违反Anthropic服务条款，引发AI公司间争议。</p>
-                    <div class="meta">
-                        <span class="source">TechTimes</span>
-                        <span class="time">15小时前</span>
-                    </div>
-                    <a href="https://www.techtimes.com/articles/333209/20261231/grok-trained-claude-nyt-says-musk-calls-data-microscopic-anthropic-terms-set-no-minimum.htm" target="_blank">阅读原文 →</a>
+            </div>
+
+            <div class="news-item">
+                <div class="news-title">[AI] 专家预测2027年AI七大趋势：超10万台人形机器人出货，中国占主导</div>
+                <div class="news-meta">
+                    <span class="news-source">Euronews</span>
+                    <span class="news-time">10小时前</span>
+                    <a href="https://www.euronews.com/2027/01/01/from-job-losses-to-humanoid-robots-seven-things-experts-predict-for-ai-in-2027" class="news-link" target="_blank">阅读原文</a>
                 </div>
-                <div class="news-card tech">
-                    <h3>微软AI主管预测：2027年AI将超越人类智能<span class="badge badge-important">预测</span></h3>
-                    <p>微软AI主管预测，到2027年底AI将比人类更聪明，将导致大规模失业，预计2027年将出货超过10万台人形机器人。</p>
-                    <div class="meta">
-                        <span class="source">India Today</span>
-                        <span class="time">2天前</span>
-                    </div>
-                    <a href="https://www.indiatoday.in/technology/news/story/ai-takeover-in-2027-microsoft-ai-chief-predicts-ai-smarter-than-humans-massive-job-losses-and-robot-workers-3071401-2026-12-30" target="_blank">阅读原文 →</a>
+            </div>
+
+            <div class="news-item">
+                <div class="news-title">[AI] CES 2027将成为"物理AI"商业化战场：从人形机器人展示转向赚钱能力</div>
+                <div class="news-meta">
+                    <span class="news-source">BigGo Finance</span>
+                    <span class="news-time">5天前</span>
+                    <a href="https://finance.biggo.com/news/683b321e-2173-4230-beba-571dba5c48be" class="news-link" target="_blank">阅读原文</a>
                 </div>
-                <div class="news-card tech">
-                    <h3>Anthropic推出Claude Saved Logins测试版</h3>
-                    <p>Anthropic推出Claude Saved Logins测试版功能，允许付费美国用户将密码和登录信息交给模型管理。</p>
-                    <div class="meta">
-                        <span class="source">AI Weekly</span>
-                        <span class="time">1天前</span>
-                    </div>
-                    <a href="https://aiweekly.co/ai-news-today/anthropic-news" target="_blank">阅读原文 →</a>
+            </div>
+
+            <div class="news-item">
+                <div class="news-title">[AI] 2027年机器人产业面临证明之年：从技术展示转向实际价值验证</div>
+                <div class="news-meta">
+                    <span class="news-source">The Business of Automation</span>
+                    <span class="news-time">11小时前</span>
+                    <a href="https://thebusinessofautomation.substack.com/p/2027-the-year-robotics-has-to-prove" class="news-link" target="_blank">阅读原文</a>
                 </div>
-                <div class="news-card tech">
-                    <h3>Grok 5测试版发布 同时Claude扩展至办公软件领域</h3>
-                    <p>2026年12月31日AI新闻摘要：Grok 5测试版发布，Claude扩展至办公软件领域，AI代理安全成为关注焦点。</p>
-                    <div class="meta">
-                        <span class="source">AI News Brief</span>
-                        <span class="time">7分钟前</span>
-                    </div>
-                    <a href="https://www.ai-news-brief.info/ai-news-brief-roundup-2026-12-31-grok-5-beta-launches-as-claude-expands-into-office-software/" target="_blank">阅读原文 →</a>
-                </div>
-                <div class="news-card tech">
-                    <h3>2027年：机器人、加强安全和"自适应自主"将主导AI头条</h3>
-                    <p>Fast Company预测，2027年机器人技术、AI安全和"自适应自主"将成为AI领域的主要头条新闻。</p>
-                    <div class="meta">
-                        <span class="source">Fast Company</span>
-                        <span class="time">13小时前</span>
-                    </div>
-                    <a href="https://www.fastcompany.com/91664567/robots-stepped-up-security-and-adaptive-autonomy-will-dominate-the-ai-headlines-in-2027" target="_blank">阅读原文 →</a>
-                </div>
-                <div class="news-card tech">
-                    <h3>NVIDIA计划向三星电机投资67.5亿美元锁定AI芯片基板供应</h3>
-                    <p>据报道，NVIDIA计划向三星电机韩国工厂投资约67.5亿美元，以确保AI芯片基板供应。</p>
-                    <div class="meta">
-                        <span class="source">456x Research</span>
-                        <span class="time">12小时前</span>
-                    </div>
-                    <a href="https://456xresearch.substack.com/p/report-nvidia-eyes-675b-semco-bet" target="_blank">阅读原文 →</a>
-                </div>
-                <div class="news-card tech">
-                    <h3>Anyware Robotics结合基础模型与Instinct记忆系统实现工业应用</h3>
-                    <p>Anyware Robotics将基础模型与Instinct记忆和Pixmo机器人相结合，将90%的AI演示转化为99.9%可靠性的工业应用。</p>
-                    <div class="meta">
-                        <span class="source">The Robot Report</span>
-                        <span class="time">2周前</span>
-                    </div>
-                    <a href="https://www.therobotreport.com/" target="_blank">阅读原文 →</a>
+            </div>
+
+            <div class="news-item">
+                <div class="news-title">[AI] 特斯拉被指控用人形机器人服装冒充Optimus机器人演示</div>
+                <div class="news-meta">
+                    <span class="news-source">Yahoo Tech</span>
+                    <span class="news-time">5小时前</span>
+                    <a href="https://tech.yahoo.com/ai/meta-ai/articles/tesla-accused-passing-off-humans-184120689.html" class="news-link" target="_blank">阅读原文</a>
                 </div>
             </div>
         </div>
 
         <div class="footer">
-            <p>📰 全球资讯简报 | 每日更新 | 由 AI 自动生成</p>
-            <p style="margin-top: 10px; font-size: 0.85em; color: #adb5bd;">
-                信息来源：Reuters, Bloomberg, CNBC, Forbes, Maritime Gateway, Fast Company 等 | 
-                生成时间：2027-01-01 07:15 SGT
-            </p>
-            <p style="margin-top: 5px; font-size: 0.8em; color: #ced4da;">
-                免责声明：本简报仅供信息参考，不构成投资建议。请访问原始来源获取完整信息。
+            <p>📡 本简报由 AI 自动生成 · 资讯来源均为公开报道</p>
+            <p style="margin-top: 8px; font-size: 0.85em; color: #a0aec0;">
+                生成时间：2027-01-02 07:15 SGT · 数据来源：Global Trade Magazine, NPR, Reuters, CNBC, EnergyNow, Euronews 等
             </p>
         </div>
     </div>
